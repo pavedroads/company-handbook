@@ -16,6 +16,10 @@ You get one program, sign in, and see whether your laptop is ready. It takes abo
 
 Your shell says "command not found", or the file does not start? The same page has the line that helps.
 
+The address in an answer of `pave` leads nowhere? Version 1.0.0 still names the one that this site had before. Open [When Pave says no](../no/index.md), and choose your sentence.
+
+You only visit? None of our platforms answers on the internet, so nobody can sign you in. [Play it on your own computer](https://github.com/pavedroads#try-it): there a small program plays the platform.
+
 ## Sign in
 
 <!-- try: run -->
@@ -34,7 +38,7 @@ There is no password of ours, so there is none to forget. You sign in once a day
 
 ## Look at your laptop
 
-Fetch a repository of your team, go into it, and ask. This one belongs to Checkout. [The list of our apps](https://pavedroads.github.io/handbook/look-up/repositories/#apps) has the ones of your team:
+Fetch a repository of your team, go into it, and ask. This one belongs to Checkout. [The list of our apps](https://pavedroads.github.io/company-handbook/look-up/repositories/#apps) has the ones of your team:
 
 <!-- try: read, because it looks at your own laptop -->
 ```console
@@ -47,6 +51,10 @@ It reads what this repository needs, and says what is missing and how to get it.
 
 ## You are done when
 
-`pave doctor` ends without a "missing". If it says that GitHub or Pave does not answer, it is not you: go on reading, and try again in ten minutes.
+`pave doctor` ends with "This laptop is ready."
+
+- **It names "the way".** Open the way to the platform with the line that it prints, and sign in again.
+- **It ends with "Your side is well. The rest is not you."** Go on reading, and try again in ten minutes.
+- **It names anything else.** That one is yours to do first.
 
 [Next: build your practice app](2-build.md){ .next }

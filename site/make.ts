@@ -19,13 +19,13 @@ export const out = process.env.MADE || join(root, '.made')
 const github = 'https://github.com/pavedroads'
 
 /** The address comes from GitHub when it publishes, so nothing changes here on the day the site gets a name of its own. */
-const siteUrl = (process.env.SITE_URL || 'https://pavedroads.github.io/handbook').replace(/\/*$/, '/')
+const siteUrl = (process.env.SITE_URL || 'https://pavedroads.github.io/company-handbook').replace(/\/*$/, '/')
 const version = (process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' })).trim().slice(0, 7)
 
 export function onTop(page: Page): Record<string, string> {
   if (page.wiki || page.kind === 'team') return onTopOfWiki(page, page.wiki!)
   const report = new URLSearchParams({ template: 'wrong.yml', where: `${page.title}, ${addressOf(page.file)}`, version })
-  const { repository, file } = page.madeFrom ?? { repository: 'handbook', file: `docs/${page.file}` }
+  const { repository, file } = page.madeFrom ?? { repository: 'company-handbook', file: `docs/${page.file}` }
   return {
     title: page.title.replaceAll('`', ''),
     description: page.says,
@@ -34,7 +34,7 @@ export function onTop(page: Page): Record<string, string> {
     kind_says: page.file === 'index.md' ? '' : kinds[page.kind],
     edit: `${github}/${repository}/edit/main/${file}`,
     edit_says: page.madeFrom ? `Change the file behind this page: ${file} in ${repository}` : 'Change this page',
-    report: `${github}/handbook/issues/new?${report}`,
+    report: `${github}/company-handbook/issues/new?${report}`,
     facts: page.madeFrom
       ? `Made from ${file} in ${repository} each time the site is built. Version ${version}.`
       : `${page.owner![0]!.toUpperCase()}${page.owner!.slice(1)} answers for this page, and looks at it again on ${page.lookAgain}. Version ${version}.`
@@ -77,7 +77,7 @@ export const withDrawings = (text: string) =>
 
 /** A page that is made does not lie in docs/, so other pages name it by its whole address. That link works on GitHub too. Here it becomes a link inside the site, whatever address the site has. */
 export const withOurLinks = (page: Page, pages: Page[], text = page.body) =>
-  text.replace(/\]\(https:\/\/pavedroads\.github\.io\/handbook(\/[^)#\s]*)(#[^)\s]*)?\)/g, (_, address, part = '') => {
+  text.replace(/\]\(https:\/\/pavedroads\.github\.io\/company-handbook(\/[^)#\s]*)(#[^)\s]*)?\)/g, (_, address, part = '') => {
     const to = pages.find(one => addressOf(one.file) === address)
     if (!to) throw new Error(`docs/${page.file} leads to ${address}, and no page of ours has that address.`)
     return `](${posix.relative(posix.dirname(page.file), to.file)}${part})`

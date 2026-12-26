@@ -1,6 +1,6 @@
 ---
 kind: understand
-says: "Dependabot opens the pull requests, from one file in org. An agent helps when a test fails."
+says: "Dependabot opens the pull requests, from one file in company-org. An agent helps when a test fails."
 owner: platform
 look-again: 2027-06-24
 needs: [agents, model, dependabot]
@@ -10,7 +10,7 @@ needs: [agents, model, dependabot]
 
 ## What we do
 
-Dependabot opens a pull request for each new version of a package, an image or an action. One file in `org` sets it up for every repository. When a test fails with the new version, our agent `upkeep` proposes the mending.
+Dependabot opens a pull request for each new version of a package, an image or an action. One file in `company-org` sets it up for every repository. When a test fails with the new version, our agent `upkeep` proposes the mending.
 
 A new version waits seven days, unless it closes a flaw that we have.
 

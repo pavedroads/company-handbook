@@ -23,4 +23,4 @@ needs: [pave, alarms, by-hand]
 - Every app. Customers notice nothing.
 - [Going back or stopping by hand](../do/go-back-by-hand.md), for whoever is on call.
 
-**No number in the answer?** Then we do not know it yet. [Tell us](https://github.com/pavedroads/handbook/issues/new?template=wrong.yml).
+**No number in the answer?** Then we do not know it yet. [Tell us](https://github.com/pavedroads/company-handbook/issues/new?template=wrong.yml).

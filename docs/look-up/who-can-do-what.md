@@ -8,7 +8,7 @@ needs: [people, yes-page, release, rollback, stop, retire, logs, look-inside]
 
 # Who can do what
 
-Your role stands in one line of your team's file, in [org](https://github.com/pavedroads/org). Every right follows from it. On GitHub, a right that somebody gives by hand is gone within the hour.
+Your role stands in one line of your team's file, in [company-org](https://github.com/pavedroads/company-org). Every right follows from it. On GitHub, a right that somebody gives by hand is gone within the hour.
 
 | | Engineer | Approver | Product | On call |
 |---|---|---|---|---|

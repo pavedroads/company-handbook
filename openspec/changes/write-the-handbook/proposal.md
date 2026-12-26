@@ -28,8 +28,8 @@ None. This is the first change.
 
 ## Impact
 
-- Owner: Platform. The wikis belong to their teams (`org/wikis`), and this repository only shows them.
-- Leans on `specs/pave-api`, `specs/path-contract`, `specs/evidence`, `security-guardrails/rules`, `platform-archetypes/paths`, `platform-cli/github-link` and `platform-cli/command-line`.
+- Owner: Platform. The wikis belong to their teams (`company-org/wikis`), and this repository only shows them.
+- Leans on `company-specs/pave-api`, `company-specs/path-contract`, `company-specs/evidence`, `security-guardrails/rules`, `platform-archetypes/paths`, `platform-cli/github-link` and `platform-cli/command-line`.
 - The page of a refusal has to be there before a new version of Pave with that refusal goes out.
-- How the organisation itself is kept going is not here. That stands in Platform's own documents (`org/wikis`).
+- How the organisation itself is kept going is not here. That stands in Platform's own documents (`company-org/wikis`).
 - By hand, by an owner, once: the domain. Until then the site stands at the address that GitHub gives us.

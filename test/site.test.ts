@@ -10,7 +10,7 @@ import { wrongAt } from '../site/live.ts'
 import { serve } from '../site/serve.ts'
 
 const root = join(import.meta.dirname, '..')
-const own = ['https://pavedroads.github.io/handbook/', 'https://pavedroads.dev/']
+const own = ['https://pavedroads.github.io/company-handbook/', 'https://pavedroads.dev/']
 const folder = mkdtempSync(join(tmpdir(), 'handbook-'))
 after(() => rmSync(folder, { recursive: true }))
 
@@ -77,12 +77,12 @@ for (const address of own) {
 }
 
 test('each night the public site is asked: a page that is gone and a contract that is old are named', async () => {
-  const site = join(folder, new URL(own[0]!).hostname), { address, close } = await serve(site, '/handbook/'), quick = { strangers: false, waits: [0] }
+  const site = join(folder, new URL(own[0]!).hostname), { address, close } = await serve(site, '/company-handbook/'), quick = { strangers: false, waits: [0] }
   try {
     assert.deepEqual((await wrongAt(address, quick)).wrong, [])
     rmSync(join(site, 'no/our-turn/index.html'))
     writeFileSync(join(site, 'schemas/app-file/v1/app.schema.json'), '{}')
-    assert.deepEqual((await wrongAt(address, quick)).wrong, [`${address}no/our-turn/ answers 404`, `${address}schemas/app-file/v1/app.schema.json is not the file that specs has`])
+    assert.deepEqual((await wrongAt(address, quick)).wrong, [`${address}no/our-turn/ answers 404`, `${address}schemas/app-file/v1/app.schema.json is not the file that company-specs has`])
   } finally { close() }
 })
 

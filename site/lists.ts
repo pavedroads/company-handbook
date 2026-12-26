@@ -56,7 +56,7 @@ export function commandPage({ commands, common }: Pick<List, 'commands' | 'commo
 }
 
 // ---------------------------------------------------------------- exit codes
-/** What a code means for a person. The numbers come from specs, and a number without words here is refused. */
+/** What a code means for a person. The numbers come from company-specs, and a number without words here is refused. */
 const turns: Record<number, [string, string, string]> = {
   0: ['Nobody\'s', 'It is done.', ''],
   3: ['Yours', 'Mend what you typed or wrote, and try again. The answer names the line.', 'mend it'],
@@ -70,10 +70,10 @@ const turns: Record<number, [string, string, string]> = {
 function exitCodes(): Page {
   const codes = new Map<number, string[]>()
   for (const [status, exit] of Object.entries(words.exitCodes)) codes.set(exit, [...codes.get(exit) ?? [], status])
-  for (const exit of codes.keys()) if (!turns[exit]) throw new Error(`specs has a new exit code, ${exit}. Say in site/lists.ts whose turn it is.`)
+  for (const exit of codes.keys()) if (!turns[exit]) throw new Error(`company-specs has a new exit code, ${exit}. Say in site/lists.ts whose turn it is.`)
   const rows = [...codes].sort(([a], [b]) => a - b).map(([exit, status]) => [`**${exit}**`, turns[exit]![0], turns[exit]![1], status.map(code).join(', ')])
   return {
-    file: 'look-up/exit-codes.md', kind: 'look-up', title: 'Exit codes', says: 'Every command of pave ends with a number that says whose turn it is.', needs: ['command'], madeFrom: { repository: 'specs', file: 'words.js' },
+    file: 'look-up/exit-codes.md', kind: 'look-up', title: 'Exit codes', says: 'Every command of pave ends with a number that says whose turn it is.', needs: ['command'], madeFrom: { repository: 'company-specs', file: 'words.js' },
     body: ['# Exit codes', '', 'Every command of `pave` ends with a number that says whose turn it is. A script reads it with `$?`.', '', ...table(['Code', 'Whose turn', 'What it means', 'Pave answered with'], rows),
       'After every code but 9, a no means that nothing was made and nothing was changed.', '', 'Each no has a page of its own: [When Pave says no](../no/index.md).', ''].join('\n')
   }
@@ -85,7 +85,7 @@ function addresses(): Page {
   const all = Object.entries(words.addresses) as [string, { what: string, closed?: true }][]
   const row = ([name, { what, closed }]: typeof all[number]) => [code(`http://${name ? `${name}.` : ''}${words.address}`), `${what}${closed ? '. Nothing answers there yet: it opens only once a sign-in stands before it' : ''}`]
   return {
-    file: 'look-up/addresses.md', kind: 'look-up', title: 'Addresses', says: 'Every address of the demo. They all lead to one computer.', needs: ['portal', 'yes-page', 'create'], madeFrom: { repository: 'specs', file: 'words.js' },
+    file: 'look-up/addresses.md', kind: 'look-up', title: 'Addresses', says: 'Every address of the demo. They all lead to one computer.', needs: ['portal', 'yes-page', 'create'], madeFrom: { repository: 'company-specs', file: 'words.js' },
     body: ['# Addresses', '', `All pages of the demo stand on one computer, behind one door: ${code(words.address)}. A name that ends with \`.localhost\` always leads to the computer in front of you. So these links work on the machine of the demo only, or while you are connected to it.`, '',
       '## Your apps', '', ...table(['Address', 'What is there'], all.filter(([name]) => name.startsWith('<')).map(row)), 'An app without a page for the public has no address outside. `pave app open` knows where to go.', '',
       '## Ours', '', ...table(['Address', 'What is there'], all.filter(([name]) => people.has(name)).map(row)), 'The page for a yes is the only one that ever asks for your key.', '',
@@ -95,10 +95,10 @@ function addresses(): Page {
 }
 
 // ---------------------------------------------------------------- repositories
-/** What is in each repository, for somebody who looks for something. The list itself, with the teams, comes from org. */
+/** What is in each repository, for somebody who looks for something. The list itself, with the teams, comes from company-org. */
 const inside: Record<string, [group: 'use' | 'make', what: string]> = {
-  '.github': ['use', 'the first page of the organisation, the forms, and how to propose a change'], handbook: ['use', 'these pages'],
-  org: ['use', 'teams, people, budgets, and who is on call'], specs: ['use', 'the contracts: how each file looks, and what Pave answers'],
+  '.github': ['use', 'the first page of the organisation, the forms, and how to propose a change'], 'company-handbook': ['use', 'these pages'],
+  'company-org': ['use', 'teams, people, budgets, and who is on call'], 'company-specs': ['use', 'the contracts: how each file looks, and what Pave answers'],
   'platform-archetypes': ['use', 'what new apps are made from: the archetypes `api`, `web`, `worker` and `job`, each with its starter code and the type behind it. The golden paths lie here too'],
   'platform-agents': ['make', 'one card for each agent, and its tests'], 'platform-cli': ['make', 'Pave: the command, its API, our pages in the portal, and the programs that bring a version live'],
   'platform-clusters': ['make', 'the three clusters, and how to start them on one computer'],
@@ -110,16 +110,17 @@ const inside: Record<string, [group: 'use' | 'make', what: string]> = {
 
 export const notDescribed = 'nobody has described it here yet'
 
-/** How a repository is called stands here and nowhere else. Every other page leads here. */
+/** How a repository is called, all of it. Another page says at most what the first word means, and leads here. */
 const called = [
   '## How they are called', '', 'The first word of a name says whose it is:', '',
   ...table(['Name', 'What it is', 'For example'], [
-    [code('platform-<part>'), 'a part of the platform. Platform answers for it', code('platform-cli')],
-    [code('security-<part>'), 'the rules, and the scanner that looks for flaws. Security answers for it', code('security-guardrails')],
+    [code('company-<thing>'), `what belongs to all of us: the handbook, the files that say who is who (${code('company-org')}), and the contracts between our repositories (${code('company-specs')})`, code('company-handbook')],
+    [code('platform-<part>'), 'a part of the platform. The team Platform answers for it', code('platform-cli')],
+    [code('security-<part>'), 'the rules, and the scanner that looks for flaws. The team Security answers for it', code('security-guardrails')],
     [code(appRepository('<type>', '<app>')), 'the code of one app. Its team answers for it', code(appRepository('api', 'payments'))],
     [code('team-<team>'), 'the wiki of one team', code('team-checkout')]
   ]),
-  `Four have no such word, because they are for the whole company: ${['.github', 'handbook', 'org'].map(code).join(', ')} and ${code('specs')}. Which team answers for which repository stands in [org](https://github.com/pavedroads/org/blob/main/repositories.yaml), and in the tables below.`, '',
+  `Only ${code('.github')} has nothing in front, because GitHub asks for it by that name. Which team answers for which repository stands in [company-org](https://github.com/pavedroads/company-org/blob/main/repositories.yaml), and in the tables below.`, '',
   '- **The app keeps its short name.** You type `payments`, and it stands like that in `app.yaml`, in addresses and in run records. The long name is only for what lies on GitHub: links, the folder of a clone, and the images of a build.',
   '- **What Platform and Security build can have a name of its own.** The name of the repository says what is in it. So Pave, with its command `pave`, lies in `platform-cli`, and Porthos, our scanner, in `security-scanning`.',
   '- **The [type](types.md) is the one that the app was made with.** It stays, also when the app gets other parts later, such as a page beside its api. A new name would leave images and texts behind that still say the old one.', ''
@@ -128,10 +129,10 @@ const called = [
 type Repository = { name: string, team: string, visibility?: string, retired?: string }
 
 async function repositories(): Promise<Page> {
-  return repositoryPage((await onMain('org'))['repositories.yaml']!)
+  return repositoryPage((await onMain('company-org'))['repositories.yaml']!)
 }
 
-/** `text` is the list as it stands in org. */
+/** `text` is the list as it stands in company-org. */
 export function repositoryPage(text: string): Page {
   const list = parse(text) as Record<string, string | Omit<Repository, 'name'>>
   const all: Repository[] = Object.entries(list).map(([name, value]) => ({ name, ...(typeof value === 'string' ? { team: value } : value) }))
@@ -142,8 +143,8 @@ export function repositoryPage(text: string): Page {
   const about = (name: string) => inside[name] ?? ['make', notDescribed] as const
   const group = (which: 'use' | 'make') => table(['Repository', 'What is in it', 'Team'], ours.filter(({ name }) => about(name)[0] === which).map(one => [link(one), about(one.name)[1], team(one.team)]))
   return {
-    file: 'look-up/repositories.md', kind: 'look-up', title: 'Repositories', says: 'Which repository holds what, how it is called, and which team answers for it.', needs: [], madeFrom: { repository: 'org', file: 'repositories.yaml' },
-    body: ['# Repositories', '', 'Each repository belongs to one team, and only that team may write in it. A program compares GitHub with the list in `org` every hour.', '',
+    file: 'look-up/repositories.md', kind: 'look-up', title: 'Repositories', says: 'Which repository holds what, how it is called, and which team answers for it.', needs: [], madeFrom: { repository: 'company-org', file: 'repositories.yaml' },
+    body: ['# Repositories', '', 'One team answers for each repository, and only that team may write in it. A program compares GitHub with the list in `company-org` every hour.', '',
       ...called,
       '## You will need these', '', ...group('use'), '## They make the platform', '', ...group('make'),
       ...(apps.length ? ['## Apps', '', ...table(['App', 'Repository', 'Team'], apps.map(one => [`${code(appOf(one.name)!)}${one.retired ? `, ended ${one.retired}` : ''}`, link(one), team(one.team)]))] : ['## Apps', '', 'None yet. Pave makes a repository for each app.', '']),
@@ -206,7 +207,7 @@ async function images(): Promise<Page> {
     file: 'look-up/images.md', kind: 'look-up', title: 'Images', says: 'The images of others that we use: copied, looked at and signed by us.', needs: [], madeFrom: { repository: 'platform-images', file: 'LIST.md' },
     body: ['# Images', '', 'Each image of others that runs here has a card: who makes it, who signs it, and the month in which it ends.', '',
       ...Object.entries(uses).flatMap(([use, title]) => { const some = cards.filter(card => card.use === use); return some.length ? [`## ${title}`, '', ...table(['Image', 'What it is for', 'Ends'], some.map(row))] : [] }),
-      'You miss one? [Tell us](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) who would use it, and how often.', ''].join('\n')
+      'You miss one? [Tell us](https://github.com/pavedroads/company-handbook/issues/new?template=wish.yml) who would use it, and how often.', ''].join('\n')
   }
 }
 

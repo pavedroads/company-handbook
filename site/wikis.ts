@@ -92,9 +92,9 @@ async function lastSeen(team: string, facts: Pick<Wiki, 'title' | 'purpose' | 'e
   return { team, ...facts, commit: String(seen.commit), pages: new Map(Object.entries(seen.pages)), others: new Map(seen.pictures.map(file => [file, 0])), older: async () => [], bytes }
 }
 
-/** Every wiki that org names. WIKIS leads a test to a folder with other ones, and with other files of org. */
+/** Every wiki that company-org names. WIKIS leads a test to a folder with other ones, and with other files of company-org. */
 export async function readWikis(site: string, notes: Note[], source: Source = 'git', from = process.env.WIKIS): Promise<Wiki[]> {
-  const org = from && existsSync(join(from, 'org.json')) ? JSON.parse(readFileSync(join(from, 'org.json'), 'utf8')) as Record<string, string> : await onMain('org'), list = parse(org['repositories.yaml']!) as Record<string, string | { team: string, retired?: string }>
+  const org = from && existsSync(join(from, 'company-org.json')) ? JSON.parse(readFileSync(join(from, 'company-org.json'), 'utf8')) as Record<string, string> : await onMain('company-org'), list = parse(org['repositories.yaml']!) as Record<string, string | { team: string, retired?: string }>
   const wikis = await Promise.all(Object.entries(list).filter(([name]) => name.startsWith('team-')).map(async ([name, line]) => {
     const team = name.slice(5), file = org[`teams/${team}.yaml`], title = `${team[0]!.toUpperCase()}${team.slice(1)}`
     const facts = { title, purpose: file ? String(parse(file).purpose) : 'This team has ended', ...(typeof line === 'object' && line.retired && { ended: String(line.retired) }) }
@@ -223,7 +223,7 @@ async function pagesFrom(source: Source, others: Page[], files: Set<string>, set
     if (!path && part) { const id = partOf(place, words(part)); return id && `#${id}` }
     const other = /^https?:\/\/(?:www\.)?github\.com\/pavedroads\/team-([a-z0-9-]+?)(?:\/(?:blob|tree|raw)\/(?:main|HEAD)(?:\/(.*))?)?\/?$/i.exec(path), theirs = other && wikis.find(({ team }) => team === other[1])
     if (theirs && !isPicture) return ofWiki(theirs, words(other[2] ?? '')) ?? to
-    const ours = /^https?:\/\/(?:(?:www\.)?pavedroads\.dev|pavedroads\.github\.io\/handbook)(?:\/(.*))?$/i.exec(path)
+    const ours = /^https?:\/\/(?:(?:www\.)?pavedroads\.dev|pavedroads\.github\.io\/company-handbook)(?:\/(.*))?$/i.exec(path)
     if (ours) {
       const address = `/${ours[1] ?? ''}`, target = byAddress.get(address) ?? byAddress.get(`${address}/`), wiki = /^\/teams\/([a-z0-9-]+)\/(.*?)\/?$/.exec(address)
       if (target) return page(target) ?? here(target)
@@ -332,9 +332,9 @@ function pageOf({ wiki, file, place, version, newest }: Shown, body: string, { h
 }
 
 function teams(wikis: Wiki[], notes: Note[]): Page {
-  const row = ({ team, title, purpose, ended }: Wiki) => `| [${title}](${team}/index.md) | ${ended ? `Ended on ${ended}` : purpose.replaceAll('|', '\\|')} | [${team}.yaml](${github}/org/blob/main/teams/${team}.yaml) |`
+  const row = ({ team, title, purpose, ended }: Wiki) => `| [${title}](${team}/index.md) | ${ended ? `Ended on ${ended}` : purpose.replaceAll('|', '\\|')} | [${team}.yaml](${github}/company-org/blob/main/teams/${team}.yaml) |`
   return {
-    file: 'teams/index.md', kind: 'look-up', title: 'Teams', says: 'The wiki of every team: how it works, what it decided, and how to ask it.', needs: [], madeFrom: { repository: 'org', file: 'repositories.yaml' },
+    file: 'teams/index.md', kind: 'look-up', title: 'Teams', says: 'The wiki of every team: how it works, what it decided, and how to ask it.', needs: [], madeFrom: { repository: 'company-org', file: 'repositories.yaml' },
     body: [
       '# Teams', '', 'Each team has a wiki: what its apps do, how it works, what it decided, and how to ask it for something. The search looks into all of them.', '',
       '| Team | What it does | Who is in it |', '|---|---|---|', ...wikis.map(row), '',

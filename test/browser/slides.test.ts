@@ -10,7 +10,7 @@ const numberOf = (picture: string) => parseInt(picture.split('/').at(-1)!)
 let browser: Browser | undefined, at: string, close: (() => void) | undefined
 before(async () => {
   browser = await start();
-  ({ address: at, close } = await serve(join(import.meta.dirname, '../../.made/site'), '/handbook/'))
+  ({ address: at, close } = await serve(join(import.meta.dirname, '../../.made/site'), '/company-handbook/'))
 })
 after(async () => { await browser?.close(); close?.() })
 

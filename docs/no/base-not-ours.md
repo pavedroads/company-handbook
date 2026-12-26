@@ -17,6 +17,6 @@ needs: [build, custom]
 - Take the first line that the answer gives you. For Java and Node there is one each.
 - The `Dockerfile` of a normal type has three kinds of lines: `FROM` one of ours, `COPY` from `build/` to `/app/`, and `ENTRYPOINT`. Everything else belongs into the build before it.
 - You need a shell or a package of Debian? Use the type `custom` and the base `debian-13`. Somebody from Security agrees.
-- Your language is not on the list? [Tell us](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) who would use it, and how often.
+- Your language is not on the list? [Tell us](https://github.com/pavedroads/company-handbook/issues/new?template=wish.yml) who would use it, and how often.
 
 The rule behind it is [SEC-10](../rules/sec-10.md).

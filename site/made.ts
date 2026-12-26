@@ -25,7 +25,7 @@ function whatRuns(things: Things): Page {
   const row = (thing: Thing) => `| ${thing.what} | ${day(thing.runs!)} | ${thing.seen} |`
   return {
     file: 'look-up/what-runs-today.md', kind: 'look-up', title: 'What runs today', needs: [], saysItself: true, says: 'What was seen running, and what is not there yet.',
-    madeFrom: { repository: 'handbook', file: 'runs.yaml' },
+    madeFrom: { repository: 'company-handbook', file: 'runs.yaml' },
     body: [
       '# What runs today', '',
       'Many pages here were written before the thing they describe was finished. Each of those pages says so at its top. This is the whole list.', '',

@@ -10,7 +10,7 @@ needs: [bring, custom]
 
 You need: the code in a repository, and a team that owns it.
 
-1. Ask an owner of our organisation on GitHub to bring the repository in. It gets [a name like all others](https://pavedroads.github.io/handbook/look-up/repositories/#how-they-are-called) on the way, here `product-api-reports`.
+1. Ask an owner of our organisation on GitHub to bring the repository in. It gets [a name like all others](https://pavedroads.github.io/company-handbook/look-up/repositories/#how-they-are-called) on the way, here `product-api-reports`.
 
 2. In the repository, ask for what would happen:
 

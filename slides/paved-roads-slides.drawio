@@ -2446,7 +2446,7 @@
     <mxCell id="doors-c9" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4gPHBhdGggZD0iTTE0IDJ2NWExIDEgMCAwIDAgMSAxaDUiIC8+IDxwYXRoIGQ9Ik0xMCAxMi41IDggMTVsMiAyLjUiIC8+IDxwYXRoIGQ9Im0xNCAxMi41IDIgMi41LTIgMi41IiAvPjwvc3ZnPg==;" vertex="1" parent="doors-team">
      <mxGeometry x="16" y="11" width="24" height="24" as="geometry" />
     </mxCell>
-    <mxCell id="doors-c10" value="org/teams/checkout.yaml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="doors-team">
+    <mxCell id="doors-c10" value="company-org/teams/checkout.yaml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="doors-team">
      <mxGeometry x="48" y="11" width="440" height="22.8" as="geometry" />
     </mxCell>
     <mxCell id="doors-l11" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;endFill=1;endSize=7;startArrow=none;strokeColor=#D7DFE5;strokeWidth=2;">
@@ -4293,7 +4293,7 @@
     <mxCell id="appfile-c57" value="Who is in the team" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=21;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="appfile-c46">
      <mxGeometry x="18" y="398" width="272" height="25.2" as="geometry" />
     </mxCell>
-    <mxCell id="appfile-c58" value="that lives in org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="appfile-c46">
+    <mxCell id="appfile-c58" value="that lives in company-org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="appfile-c46">
      <mxGeometry x="18" y="425" width="272" height="21.6" as="geometry" />
     </mxCell>
     <mxCell id="appfile-c59" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#FCEEEC;strokeColor=#E0A29B;strokeWidth=2;" vertex="1" parent="appfile-c46">
@@ -7227,7 +7227,7 @@
     <mxCell id="repos-c15" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=1.5;" vertex="1" parent="repos-c8">
      <mxGeometry x="14" y="120" width="328" height="60" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c16" value="org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="repos-c15">
+    <mxCell id="repos-c16" value="company-org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="repos-c15">
      <mxGeometry x="14" y="5" width="300" height="25.2" as="geometry" />
     </mxCell>
     <mxCell id="repos-c17" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2QjUyQjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTEiIHg9IjMiIHk9IjExIiByeD0iMiIgcnk9IjIiIC8+IDxwYXRoIGQ9Ik03IDExVjdhNSA1IDAgMCAxIDEwIDB2NCIgLz48L3N2Zz4=;" vertex="1" parent="repos-c15">
@@ -7239,7 +7239,7 @@
     <mxCell id="repos-c19" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=1.5;" vertex="1" parent="repos-c8">
      <mxGeometry x="14" y="186" width="328" height="60" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c20" value="handbook" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="repos-c19">
+    <mxCell id="repos-c20" value="company-handbook" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="repos-c19">
      <mxGeometry x="14" y="5" width="300" height="25.2" as="geometry" />
     </mxCell>
     <mxCell id="repos-c21" value="first day, how-to, company decisions" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#6A5522;fontStyle=0;spacing=0;" vertex="1" parent="repos-c19">
@@ -7248,13 +7248,13 @@
     <mxCell id="repos-c22" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=1.5;" vertex="1" parent="repos-c8">
      <mxGeometry x="14" y="252" width="328" height="60" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c23" value="specs" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="repos-c22">
+    <mxCell id="repos-c23" value="company-specs" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="repos-c22">
      <mxGeometry x="14" y="5" width="300" height="25.2" as="geometry" />
     </mxCell>
     <mxCell id="repos-c24" value="contracts repositories share" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#6A5522;fontStyle=0;spacing=0;" vertex="1" parent="repos-c22">
      <mxGeometry x="14" y="32" width="306" height="21.6" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c25" value="&lt;div style=&quot;line-height:1.26&quot;&gt;The colour says who looks after it. A&lt;br&gt;repository, its team and its settings&lt;br&gt;start as a line in &lt;b&gt;org&lt;/b&gt;. Pave writes it for&lt;br&gt;a new app.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c8">
+    <mxCell id="repos-c25" value="&lt;div style=&quot;line-height:1.26&quot;&gt;The colour says who looks after it. A&lt;br&gt;repository, its team and its settings&lt;br&gt;start as a line in &lt;b&gt;company-org&lt;/b&gt;.&lt;br&gt;Pave writes it for a new app.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c8">
      <mxGeometry x="18" y="332" width="324" height="95.76" as="geometry" />
     </mxCell>
     <mxCell id="repos-c26" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;" vertex="1" parent="1">
@@ -7446,7 +7446,7 @@
     <mxCell id="repos-c88" value="what a business sees" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c86">
      <mxGeometry x="14" y="32" width="306" height="21.6" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c89" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;b&gt;platform-&lt;/b&gt;, &lt;b&gt;security-&lt;/b&gt;, &lt;b&gt;product-&lt;/b&gt;,&lt;br&gt;&lt;b&gt;team-&lt;/b&gt;: the front says whose it is.&lt;br&gt;An app&#39;s also says its type.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#3A6156;fontStyle=0;spacing=0;" vertex="1" parent="repos-c70">
+    <mxCell id="repos-c89" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;b&gt;company-&lt;/b&gt;, &lt;b&gt;platform-&lt;/b&gt;, &lt;b&gt;security-&lt;/b&gt;,&lt;br&gt;&lt;b&gt;product-&lt;/b&gt;, &lt;b&gt;team-&lt;/b&gt;: the front says&lt;br&gt;whose it is. An app&#39;s also says its type.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#3A6156;fontStyle=0;spacing=0;" vertex="1" parent="repos-c70">
      <mxGeometry x="18" y="402" width="324" height="65.88" as="geometry" />
     </mxCell>
     <mxCell id="repos-c90" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;" vertex="1" parent="1">
@@ -7745,7 +7745,7 @@
     <mxCell id="release-c83" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNzg0NzMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgNiA5IDE3bC01LTUiIC8+PC9zdmc+;" vertex="1" parent="release-c76">
      <mxGeometry x="18" y="154" width="24" height="24" as="geometry" />
     </mxCell>
-    <mxCell id="release-c84" value="&lt;div style=&quot;line-height:1.18&quot;&gt;&lt;b&gt;No release, main is the truth:&lt;/b&gt; org, .github, specs, handbook,&lt;br&gt;platform-images, platform-deployments, team repositories.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="release-c76">
+    <mxCell id="release-c84" value="&lt;div style=&quot;line-height:1.18&quot;&gt;&lt;b&gt;No release, main is the truth:&lt;/b&gt; .github, platform-images,&lt;br&gt;platform-deployments, every company- and team- repository.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="release-c76">
      <mxGeometry x="54" y="155" width="536" height="44.84" as="geometry" />
     </mxCell>
     <mxCell id="release-number" value="29 / 64" style="text;html=1;whiteSpace=wrap;overflow=visible;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
@@ -7831,11 +7831,11 @@
     <mxCell id="adp-w23" value="" edge="1" parent="1" source="adp-p1" target="adp-g1" style="edgeStyle=none;rounded=1;arcSize=14;html=1;jumpStyle=arc;jumpSize=14;endArrow=block;endFill=1;endSize=7;startArrow=none;startFill=1;startSize=7;strokeColor=#0E7C86;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
      <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="adp-c24" value="org" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#4B3785;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
-     <mxGeometry x="1230" y="235" width="55.4609" height="42" as="geometry" />
+    <mxCell id="adp-c24" value="company-org" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#4B3785;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+     <mxGeometry x="1230" y="235" width="126" height="42" as="geometry" />
     </mxCell>
     <mxCell id="adp-c25" value="platform-agents" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#6B4A00;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
-     <mxGeometry x="1293.46" y="235" width="242.539" height="42" as="geometry" />
+     <mxGeometry x="1364" y="235" width="172" height="42" as="geometry" />
     </mxCell>
     <mxCell id="adp-p2" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;" vertex="1" parent="1">
      <mxGeometry x="64" y="298" width="380" height="66" as="geometry" />
@@ -7945,11 +7945,11 @@
     <mxCell id="adp-w61" value="" edge="1" parent="1" source="adp-p6" target="adp-g6" style="edgeStyle=none;rounded=1;arcSize=14;html=1;jumpStyle=arc;jumpSize=14;endArrow=block;endFill=1;endSize=7;startArrow=none;startFill=1;startSize=7;strokeColor=#0E7C86;strokeWidth=3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
      <mxGeometry relative="1" as="geometry" />
     </mxCell>
-    <mxCell id="adp-c62" value="org" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#4B3785;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
-     <mxGeometry x="1230" y="610" width="55.4609" height="42" as="geometry" />
+    <mxCell id="adp-c62" value="company-org" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#4B3785;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+     <mxGeometry x="1230" y="610" width="126" height="42" as="geometry" />
     </mxCell>
     <mxCell id="adp-c63" value="team repositories" style="rounded=1;absoluteArcSize=1;arcSize=20;html=1;whiteSpace=nowrap;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;fontFamily=Helvetica;fontSize=19;fontStyle=0;fontColor=#115E4F;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
-     <mxGeometry x="1293.46" y="610" width="242.539" height="42" as="geometry" />
+     <mxGeometry x="1364" y="610" width="172" height="42" as="geometry" />
     </mxCell>
     <mxCell id="adp-p7" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#E7F4EF;strokeColor=#83B9A9;strokeWidth=2;" vertex="1" parent="1">
      <mxGeometry x="64" y="673" width="380" height="66" as="geometry" />
@@ -9307,7 +9307,7 @@
     <mxCell id="openspec-foot" value="&lt;a href=&quot;https://openspec.dev/&quot; style=&quot;color:#205AAA;text-decoration:underline;&quot;&gt;OpenSpec&lt;/a&gt; &amp;nbsp;·&amp;nbsp; Write down what must be true, agree on it, then build it &amp;nbsp;·&amp;nbsp; Sharing specs between repositories is still beta there, so we pin the version" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
      <mxGeometry x="65" y="833" width="1330" height="38" as="geometry" />
     </mxCell>
-    <mxCell id="openspec-c8" value="TWELVE CONTRACTS LIVE IN THE SPECS REPOSITORY" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#6B7886;fontStyle=1;spacing=0;" vertex="1" parent="1">
+    <mxCell id="openspec-c8" value="TWELVE CONTRACTS LIVE IN COMPANY-SPECS" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#6B7886;fontStyle=1;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="64" y="116" width="900" height="22.8" as="geometry" />
     </mxCell>
     <mxCell id="openspec-c9" value="Contract" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#6B7886;fontStyle=1;spacing=0;" vertex="1" parent="1">
@@ -9508,7 +9508,7 @@
     <mxCell id="openspec-c62" value="&lt;div style=&quot;line-height:1.12&quot;&gt;&lt;span style=&quot;color:#115E4F&quot;&gt;app repository&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="614" y="226" width="214" height="46" as="geometry" />
     </mxCell>
-    <mxCell id="openspec-c63" value="&lt;div style=&quot;line-height:1.12&quot;&gt;&lt;span style=&quot;color:#4B3785&quot;&gt;org&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="1">
+    <mxCell id="openspec-c63" value="&lt;div style=&quot;line-height:1.12&quot;&gt;&lt;span style=&quot;color:#4B3785&quot;&gt;company-org&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="614" y="272" width="214" height="46" as="geometry" />
     </mxCell>
     <mxCell id="openspec-c64" value="&lt;div style=&quot;line-height:1.12&quot;&gt;&lt;span style=&quot;color:#6B4A00&quot;&gt;platform-cli&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=16;fontColor=#6B4A00;fontStyle=1;spacing=0;" vertex="1" parent="1">
@@ -9604,7 +9604,7 @@
     <mxCell id="openspec-c94" value="Two layers" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=22;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="openspec-c93">
      <mxGeometry x="20" y="14" width="340" height="26.4" as="geometry" />
     </mxCell>
-    <mxCell id="openspec-c95" value="&lt;div style=&quot;line-height:1.26&quot;&gt;Contracts are shared, in specs. Each&lt;br&gt;of the 13 platform repositories has its&lt;br&gt;own openspec folder, with the plan to&lt;br&gt;build it.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="openspec-c93">
+    <mxCell id="openspec-c95" value="&lt;div style=&quot;line-height:1.26&quot;&gt;Contracts are shared, in&lt;br&gt;company-specs. Each of the 13&lt;br&gt;platform repositories has its own&lt;br&gt;openspec folder, with its plan.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="openspec-c93">
      <mxGeometry x="20" y="46" width="340" height="100.8" as="geometry" />
     </mxCell>
     <mxCell id="openspec-number" value="36 / 64" style="text;html=1;whiteSpace=wrap;overflow=visible;align=right;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;spacing=0;strokeColor=none;fillColor=none;" vertex="1" parent="1">
@@ -9786,7 +9786,7 @@
     <mxCell id="decisions-c55" value="The updates" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="decisions-c53">
      <mxGeometry x="56" y="0" width="230" height="36" as="geometry" />
     </mxCell>
-    <mxCell id="decisions-c56" value="Dependabot, from one file in org. Our agent helps where a test fails, or when it can't wait" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c53">
+    <mxCell id="decisions-c56" value="Dependabot, from one file in company-org. Our agent helps where a test fails, or when it can't wait" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c53">
      <mxGeometry x="282" y="0" width="1070" height="36" as="geometry" />
     </mxCell>
     <mxCell id="decisions-c57" value="slide 61" style="text;html=1;whiteSpace=wrap;overflow=visible;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#6B7886;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c53">
@@ -9801,7 +9801,7 @@
     <mxCell id="decisions-c60" value="GitHub's settings" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="decisions-c58">
      <mxGeometry x="56" y="0" width="230" height="36" as="geometry" />
     </mxCell>
-    <mxCell id="decisions-c61" value="Files in org as well. What has only a button is on a short list, and somebody looks at it" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c58">
+    <mxCell id="decisions-c61" value="Files in company-org as well. What has only a button is on a short list, and somebody looks at it" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c58">
      <mxGeometry x="282" y="0" width="1070" height="36" as="geometry" />
     </mxCell>
     <mxCell id="decisions-c62" value="slide 60" style="text;html=1;whiteSpace=wrap;overflow=visible;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#6B7886;fontStyle=0;spacing=0;" vertex="1" parent="decisions-c58">
@@ -10279,7 +10279,7 @@
     <mxCell id="joining-c12" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#FFFFFF;strokeColor=#D7DFE5;strokeWidth=1.5;" vertex="1" parent="joining-pr">
      <mxGeometry x="20" y="82" width="600" height="122" as="geometry" />
     </mxCell>
-    <mxCell id="joining-c13" value="org/teams/checkout.yaml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=18;fontColor=#4A5868;fontStyle=1;spacing=0;" vertex="1" parent="joining-c12">
+    <mxCell id="joining-c13" value="company-org/teams/checkout.yaml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=18;fontColor=#4A5868;fontStyle=1;spacing=0;" vertex="1" parent="joining-c12">
      <mxGeometry x="16" y="6" width="560" height="21.6" as="geometry" />
     </mxCell>
     <mxCell id="joining-c14" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;leila-haddad: engineer" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="joining-c12">
@@ -11165,7 +11165,7 @@
     <mxCell id="wiki-c95" value="What two repositories agreed on" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="wiki-c69">
      <mxGeometry x="58" y="196.8" width="510" height="32" as="geometry" />
     </mxCell>
-    <mxCell id="wiki-c96" value="specs" style="rounded=1;absoluteArcSize=1;arcSize=27;html=1;whiteSpace=nowrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#6B4A00;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="wiki-c69">
+    <mxCell id="wiki-c96" value="company-specs" style="rounded=1;absoluteArcSize=1;arcSize=27;html=1;whiteSpace=nowrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#6B4A00;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="wiki-c69">
      <mxGeometry x="582" y="199.3" width="298" height="27" as="geometry" />
     </mxCell>
     <mxCell id="wiki-c97" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;" vertex="1" parent="1">
@@ -12282,7 +12282,7 @@
     <mxCell id="files-c28" value="Who is in, who may say yes, and what may it spend?" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="270" y="185" width="556" height="43" as="geometry" />
     </mxCell>
-    <mxCell id="files-c29" value="org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#4A5868;fontStyle=1;spacing=0;" vertex="1" parent="1">
+    <mxCell id="files-c29" value="company-org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#4A5868;fontStyle=1;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="836" y="185" width="256" height="43" as="geometry" />
     </mxCell>
     <mxCell id="files-c30" value="an approver. New account or right: Security" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="1">
@@ -12453,7 +12453,7 @@
     <mxCell id="files-c85" value="&lt;div style=&quot;line-height:1.08&quot;&gt;No rule you&lt;br&gt;could delete&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="files-c83">
      <mxGeometry x="56" y="6" width="170" height="42" as="geometry" />
     </mxCell>
-    <mxCell id="files-c86" value="&lt;div style=&quot;line-height:1.24&quot;&gt;An app's limits stand in&lt;br&gt;security-guardrails, in&lt;br&gt;org and in the types.&lt;br&gt;Never in app.yaml.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="files-c83">
+    <mxCell id="files-c86" value="&lt;div style=&quot;line-height:1.24&quot;&gt;An app's limits stand in&lt;br&gt;security-guardrails, in&lt;br&gt;company-org and in the&lt;br&gt;types, never in app.yaml.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="files-c83">
      <mxGeometry x="16" y="54" width="206" height="89.28" as="geometry" />
     </mxCell>
     <mxCell id="files-c87" value="" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;" vertex="1" parent="1">
@@ -15558,7 +15558,7 @@
     <mxCell id="inside-c39" value="dependabot.yml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=20;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="inside-c38">
      <mxGeometry x="14" y="0" width="222" height="44" as="geometry" />
     </mxCell>
-    <mxCell id="inside-c40" value="&lt;div style=&quot;line-height:1.15&quot;&gt;from org, by Pave&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="inside-c38">
+    <mxCell id="inside-c40" value="&lt;div style=&quot;line-height:1.15&quot;&gt;from company-org, by Pave&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="inside-c38">
      <mxGeometry x="210" y="0" width="280" height="44" as="geometry" />
     </mxCell>
     <mxCell id="inside-c41" value="" style="rounded=1;absoluteArcSize=1;arcSize=8;html=1;fillColor=#FFFFFF;strokeColor=#83B9A9;strokeWidth=1.5;" vertex="1" parent="inside-c8">
@@ -15967,7 +15967,7 @@
     <mxCell id="settings-c9" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4gPHBhdGggZD0iTTE0IDJ2NWExIDEgMCAwIDAgMSAxaDUiIC8+IDxwYXRoIGQ9Ik0xMCAxMi41IDggMTVsMiAyLjUiIC8+IDxwYXRoIGQ9Im0xNCAxMi41IDIgMi41LTIgMi41IiAvPjwvc3ZnPg==;" vertex="1" parent="settings-tree">
      <mxGeometry x="16" y="11" width="24" height="24" as="geometry" />
     </mxCell>
-    <mxCell id="settings-c10" value="github.com/pavedroads/org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="settings-tree">
+    <mxCell id="settings-c10" value="github.com/pavedroads/company-org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="settings-tree">
      <mxGeometry x="48" y="11" width="492" height="22.8" as="geometry" />
     </mxCell>
     <mxCell id="settings-l11" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;endFill=1;endSize=7;startArrow=none;strokeColor=#D7DFE5;strokeWidth=2;">
@@ -15979,7 +15979,7 @@
     <mxCell id="settings-c12" value="" style="rounded=1;absoluteArcSize=1;arcSize=8;fillColor=#F2EEFB;strokeColor=none;" vertex="1" parent="settings-tree">
      <mxGeometry x="8" y="141.35" width="536" height="162.92" as="geometry" />
     </mxCell>
-    <mxCell id="settings-c13" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;span style=&quot;color:#172235&quot;&gt;org/&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;teams/*.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;who is in, and may say yes&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;repositories.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;each one, and its team&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;strong-accounts.yaml the few emergency ones&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;settings/&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;organization.yaml&amp;nbsp;&amp;nbsp;what members may do&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;actions.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what may run in a workflow&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;security.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what is looked for&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;rules/*.json&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what guards main and tags&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;dependabot.yml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what is kept current&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;apps.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what each GitHub App may do&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;buttons.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what only a click changes&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="settings-tree">
+    <mxCell id="settings-c13" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;span style=&quot;color:#172235&quot;&gt;company-org/&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;teams/*.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;who is in, and may say yes&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;repositories.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;each one, and its team&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;strong-accounts.yaml the few emergency ones&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;settings/&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;organization.yaml&amp;nbsp;&amp;nbsp;what members may do&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;actions.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what may run in a workflow&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;security.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what is looked for&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;rules/*.json&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what guards main and tags&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;dependabot.yml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what is kept current&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;apps.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what each GitHub App may do&lt;/span&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&lt;span style=&quot;color:#172235&quot;&gt;buttons.yaml&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;what only a click changes&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=17;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="settings-tree">
      <mxGeometry x="18" y="54" width="524" height="248.88" as="geometry" />
     </mxCell>
     <mxCell id="settings-c14" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;" vertex="1" parent="1">
@@ -16164,7 +16164,7 @@
     <mxCell id="updates-c9" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4gPHBhdGggZD0iTTE0IDJ2NWExIDEgMCAwIDAgMSAxaDUiIC8+IDxwYXRoIGQ9Ik0xMCAxMi41IDggMTVsMiAyLjUiIC8+IDxwYXRoIGQ9Im0xNCAxMi41IDIgMi41LTIgMi41IiAvPjwvc3ZnPg==;" vertex="1" parent="updates-file">
      <mxGeometry x="16" y="11" width="24" height="24" as="geometry" />
     </mxCell>
-    <mxCell id="updates-c10" value="org/settings/dependabot.yml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="updates-file">
+    <mxCell id="updates-c10" value="company-org/settings/dependabot.yml" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="updates-file">
      <mxGeometry x="48" y="11" width="580" height="22.8" as="geometry" />
     </mxCell>
     <mxCell id="updates-l11" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=none;endFill=1;endSize=7;startArrow=none;strokeColor=#D7DFE5;strokeWidth=2;">
@@ -16502,7 +16502,7 @@
     <mxCell id="tokens-c39" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTIiIGhlaWdodD0iMTEyIiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNTJCMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNiAyMXYtMmE0IDQgMCAwIDAtNC00SDZhNCA0IDAgMCAwLTQgNHYyIiAvPiA8cGF0aCBkPSJNMTYgMy4xMjhhNCA0IDAgMCAxIDAgNy43NDQiIC8+IDxwYXRoIGQ9Ik0yMiAyMXYtMmE0IDQgMCAwIDAtMy0zLjg3IiAvPiA8Y2lyY2xlIGN4PSI5IiBjeT0iNyIgcj0iNCIgLz48L3N2Zz4=;" vertex="1" parent="1">
      <mxGeometry x="74" y="339" width="28" height="28" as="geometry" />
     </mxCell>
-    <mxCell id="tokens-c40" value="The two hourly checks in org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="1">
+    <mxCell id="tokens-c40" value="The hourly checks in company-org" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=20;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="116" y="330" width="360" height="46" as="geometry" />
     </mxCell>
     <mxCell id="tokens-c41" value="GitHub's proof of this one workflow" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="1">

@@ -1,4 +1,4 @@
-// The page about Pave's API, made from its description in specs. The description itself lies beside it, for programs.
+// The page about Pave's API, made from its description in company-specs. The description itself lies beside it, for programs.
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { calls, description, examplesOf, follow, formOf, nameOfForm, type Call } from '@pavedroads/specs/api'
@@ -35,13 +35,13 @@ export function apiPage(): { page: Page, files: Map<string, string> } {
   if (lost.length) throw new Error(`These calls of Pave stand under no heading: ${lost.map(place).join(', ')}`)
   const body = [
     '# Pave\'s API', '', info.summary, '', info.description.trim(), '',
-    '## Try it without the platform', '', 'A small program in [specs](https://github.com/pavedroads/specs) plays Pave from the examples on this page. It needs Node 24 or newer:', '',
-    '```console', '$ git clone https://github.com/pavedroads/specs && cd specs', '$ npm ci --ignore-scripts', '$ node stand-in/pave.js 7091', '```', '', 'In a second terminal. The name is the pass:', '',
+    '## Try it without the platform', '', 'A small program in [company-specs](https://github.com/pavedroads/company-specs) plays Pave from the examples on this page. It needs Node 24 or newer:', '',
+    '```console', '$ git clone https://github.com/pavedroads/company-specs && cd company-specs', '$ npm ci --ignore-scripts', '$ node stand-in/pave.js 7091', '```', '', 'In a second terminal. The name is the pass:', '',
     '```console', '$ curl -H "Authorization: Bearer leila-haddad" http://127.0.0.1:7091/v1/apps/refunds', '```', '',
     ...tags.flatMap(({ name, description: says }: { name: string, description: string }) => [
       `## ${name[0]!.toUpperCase()}${name.slice(1)}`, '', says, '', '| Call | What it is for |', '|---|---|', ...of(name).map(call => `| [\`${place(call)}\`](#${link(call)}) | ${cell(call.operation.summary)} |`), '', ...of(name).flatMap(section)
     ]),
     '## For programs', '', 'The same in the form OpenAPI 3.1: [pave-v1.yaml](../api/pave-v1.yaml).', ''
   ]
-  return { page: { file: 'look-up/api.md', kind: 'look-up', title: 'Pave\'s API', says: 'Every call of Pave: who may make it, what you send, and what comes back.', needs: [], madeFrom: { repository: 'specs', file: 'api/pave-v1.yaml' }, body: body.join('\n') }, files }
+  return { page: { file: 'look-up/api.md', kind: 'look-up', title: 'Pave\'s API', says: 'Every call of Pave: who may make it, what you send, and what comes back.', needs: [], madeFrom: { repository: 'company-specs', file: 'api/pave-v1.yaml' }, body: body.join('\n') }, files }
 }

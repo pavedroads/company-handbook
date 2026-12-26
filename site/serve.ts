@@ -1,5 +1,5 @@
-// Shows the built site on this computer: npm run serve, then http://127.0.0.1:8123/handbook/
-// Like GitHub Pages it answers below /handbook/ and gives 404.html for a page that is not there.
+// Shows the built site on this computer: npm run serve, then http://127.0.0.1:8123/company-handbook/
+// Like GitHub Pages it answers below /company-handbook/ and gives 404.html for a page that is not there.
 import { existsSync, readFileSync, statSync } from 'node:fs'
 import { createServer } from 'node:http'
 import { extname, join, normalize } from 'node:path'
@@ -9,7 +9,7 @@ const types: Record<string, string> = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.json': 'application/json', '.xml': 'application/xml', '.woff2': 'font/woff2', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.pdf': 'application/pdf'
 }
 
-/** base is /handbook/ today, and / on the day the site has a name of its own. */
+/** base is /company-handbook/ today, and / on the day the site has a name of its own. */
 export function serve(folder: string, base: string, port = 0): Promise<{ address: string, close: () => void }> {
   const server = createServer((request, response) => {
     const path = decodeURIComponent(new URL(request.url!, 'http://x').pathname)
@@ -30,6 +30,6 @@ export function serve(folder: string, base: string, port = 0): Promise<{ address
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { address } = await serve(join(import.meta.dirname, '../.made/site'), '/handbook/', 8123)
+  const { address } = await serve(join(import.meta.dirname, '../.made/site'), '/company-handbook/', 8123)
   console.log(`The site is at ${address}. Ctrl+C ends it.`)
 }

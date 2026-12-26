@@ -56,7 +56,7 @@ const dayOf = (day: string) => new Intl.DateTimeFormat('en-GB', { dateStyle: 'lo
 
 /** One file of a repository of ours, as it stands on main. Our own files are the ones that lie here. */
 async function fileOf(repository: string, path: string): Promise<string | undefined> {
-  if (repository !== 'handbook') return (await onMain(repository))[path]
+  if (repository !== 'company-handbook') return (await onMain(repository))[path]
   return existsSync(join(root, path)) ? readFileSync(join(root, path), 'utf8') : undefined
 }
 
@@ -117,7 +117,7 @@ export function questionsPage({ text, topics, runs, all }: Questions = readQuest
   return {
     page: {
       file: 'look-up/questions.md', kind: 'look-up', title: '65 questions to ask any platform', needs: [], saysItself: true, says: `65 questions to check any platform by, and what ours can answer today. ${passed.length} have passed.`,
-      madeFrom: { repository: 'handbook', file: 'questions.yaml' }, body: body.join('\n')
+      madeFrom: { repository: 'company-handbook', file: 'questions.yaml' }, body: body.join('\n')
     },
     files: new Map([['look-up/questions.yaml', text]])
   }

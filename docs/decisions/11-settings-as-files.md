@@ -10,7 +10,7 @@ needs: []
 
 ## What we do
 
-Whatever GitHub lets a program set stands in files in `org`. Two people agree on a change. A program writes it, reads it back, and compares everything each hour. What has only a button stands on a short list, and somebody looks at it once a month.
+Whatever GitHub lets a program set stands in files in `company-org`. Two people agree on a change. A program writes it, reads it back, and compares everything each hour. What has only a button stands on a short list, and somebody looks at it once a month.
 
 ## Why
 

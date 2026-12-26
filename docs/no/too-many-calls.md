@@ -18,4 +18,4 @@ needs: [flood]
 - A program of yours called? Let it ask less often, and let it wait longer after each 429.
 - You want to measure how much an app can carry? Do that from inside the cluster, in staging, and not through the public door.
 
-**It hits people, and nobody called that much?** Many of them may share one address, such as an office. Tell Platform in an [issue](https://github.com/pavedroads/handbook/issues/new?template=wrong.yml), with the time and the page.
+**It hits people, and nobody called that much?** Many of them may share one address, such as an office. Tell Platform in an [issue](https://github.com/pavedroads/company-handbook/issues/new?template=wrong.yml), with the time and the page.

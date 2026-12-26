@@ -84,7 +84,7 @@ describe('The page is wrong, never the reader', () => {
   test('This did not work: the issue names the page and its version', () => {
     const { report } = onTop(page('learn/4-break.md'))
     const link = new URL(report!)
-    assert.equal(link.pathname, '/pavedroads/handbook/issues/new')
+    assert.equal(link.pathname, '/pavedroads/company-handbook/issues/new')
     assert.equal(link.searchParams.get('template'), 'wrong.yml')
     assert.equal(link.searchParams.get('where'), '4. Break it, /learn/4-break/')
     assert.match(link.searchParams.get('version')!, /^[0-9a-f]{7}$/)
@@ -111,8 +111,8 @@ describe('What a contract says is not written again', () => {
     for (const path of written.filter(({ body }) => body.includes('<!-- facts: platform-archetypes/'))) assert.match((await withFacts(path)).body, /^\| To undo it \| (`[^`]+`|[^`].*) \|$/m, path.file)
   })
   test('the pen on a made page opens the file behind it', () => {
-    assert.equal(onTop(page('look-up/what-runs-today.md')).edit, 'https://github.com/pavedroads/handbook/edit/main/runs.yaml')
-    assert.equal(onTop(page('do/add-a-database.md')).edit, 'https://github.com/pavedroads/handbook/edit/main/docs/do/add-a-database.md')
+    assert.equal(onTop(page('look-up/what-runs-today.md')).edit, 'https://github.com/pavedroads/company-handbook/edit/main/runs.yaml')
+    assert.equal(onTop(page('do/add-a-database.md')).edit, 'https://github.com/pavedroads/company-handbook/edit/main/docs/do/add-a-database.md')
   })
   test('each rule, each path and each type has its place: as many as there are cards', async () => {
     const shown = written.flatMap(({ body }) => /^<!-- facts: (\S+) -->$/m.exec(body)?.[1] ?? []).sort()
@@ -128,20 +128,23 @@ describe('What a contract says is not written again', () => {
     const { body } = repositoryPage('product-api-payments: checkout\nproduct-web-old-shop: {team: merchants, retired: 2027-03-01}\nplatform-cli: platform\nteam-checkout: checkout\n')
     assert.match(body, /^\| `payments` \| \[product-api-payments\]\(https:\/\/github\.com\/pavedroads\/product-api-payments\) \| Checkout \|$/m)
     assert.match(body, /^\| `old-shop`, ended 2027-03-01 \| \[product-web-old-shop\]\(\S+\) \| Merchants \|$/m)
-    assert.match(body, /^\| `product-<type>-<app>` \| .+ \| `product-api-payments` \|$/m, 'the pattern is the one of specs')
-    assert.match(repositoryPage('org: security\n.new: security\n').body, /^\| \[\.new\]\(\S+\) \| nobody has described it here yet \| Security \|$/m, 'a new repository never stops the site')
-    assert.ok(!page('look-up/repositories.md').body.includes(notDescribed), 'org has a new repository. Say in site/lists.ts what is in it')
-    // The pages where the question comes up lead to this one, and no page of ours explains it a second time.
+    assert.match(body, /^\| `product-<type>-<app>` \| .+ \| `product-api-payments` \|$/m, 'the pattern is the one of company-specs')
+    assert.match(body, /^\| `company-<thing>` \| what belongs to all of us: .+ \| `company-handbook` \|$/m)
+    assert.match(repositoryPage('company-org: security\n.new: security\n').body, /^\| \[\.new\]\(\S+\) \| nobody has described it here yet \| Security \|$/m, 'a new repository never stops the site')
+    assert.ok(!page('look-up/repositories.md').body.includes(notDescribed), 'company-org has a new repository. Say in site/lists.ts what is in it')
+    // The pages where the question comes up lead to this one. Another page says at most what the first word means, and none has the whole pattern.
     for (const file of ['paths/start-an-app.md', 'learn/2-build.md', 'no/name-does-not-fit.md', 'look-up/words.md']) assert.match(page(file).body, /look-up\/repositories\/#how-they-are-called\)/, file)
     assert.deepEqual(written.filter(({ body }) => body.includes('product-<type>-')).map(({ file }) => file), [])
   })
-  test('a link to one of our repositories leads straight there, by the name that stands in org', async () => {
-    const list = parse((await onMain('org'))['repositories.yaml']!) as Record<string, unknown>
+  test('a link to one of our repositories leads straight there, by the name that stands in company-org', async () => {
+    const list = parse((await onMain('company-org'))['repositories.yaml']!) as Record<string, unknown>
     const lost = pages.flatMap(({ file, body }) => [...body.matchAll(/github\.com\/pavedroads\/(\.?[\w-]+(?:\.[\w-]+)*)/g)].filter(([, name]) => !Object.hasOwn(list, name!)).map(([link]) => `${file} leads to ${link}`))
-    assert.deepEqual([...new Set(lost)], [], 'org does not know this name. Has the repository got another one? The list: https://github.com/pavedroads/org/blob/main/repositories.yaml')
+    assert.deepEqual([...new Set(lost)], [], 'company-org does not know this name. Has the repository got another one? The list: https://github.com/pavedroads/company-org/blob/main/repositories.yaml')
+    // The page of all repositories says that only .github has nothing in front, and two other pages say it too.
+    assert.deepEqual(Object.keys(list).filter(name => !/^(company|platform|security|product|team)-/.test(name)), ['.github'], 'a repository of ours says in its first word whose it is')
   })
   test('a link to a made page works on GitHub, and stays inside the site here', () => {
-    const at = 'https://pavedroads.github.io/handbook', from = (body: string): Page => ({ file: 'no/x.md', kind: 'look-up', title: 'X', body, says: '', needs: [] })
+    const at = 'https://pavedroads.github.io/company-handbook', from = (body: string): Page => ({ file: 'no/x.md', kind: 'look-up', title: 'X', body, says: '', needs: [] })
     assert.equal(withOurLinks(from(`[a](${at}/look-up/commands/#pave-why) [b](${at}/schemas/app-file/v1/)`), pages), '[a](../look-up/commands.md#pave-why) [b](../schemas/app-file/v1/index.md)')
     assert.throws(() => withOurLinks(from(`[a](${at}/look-up/gone/)`), pages), /docs\/no\/x\.md leads to \/look-up\/gone\/, and no page of ours has that address/)
   })
