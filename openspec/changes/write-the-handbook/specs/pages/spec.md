@@ -72,3 +72,40 @@ A page that a person wrote SHALL name an owner, and the day on which somebody lo
 - **WHEN** the day of "Architecture" has passed
 - **THEN** a card in Platform's Inbox asks whether it is still true
 - **AND** until somebody says so, the page says since when it waits
+
+### Requirement: The README opens with the four doors
+
+The README SHALL open with a drawing of the four doors, each with its question, and of the pages for whoever comes because of a no, of an alarm, or to find a team. A door SHALL have the same name and the same question there as on the front page of the site.
+
+#### Scenario: A door gets another name
+
+- **WHEN** somebody gives a door on the front page another name, and leaves the drawing as it was
+- **THEN** the test fails, and names the door
+
+#### Scenario: Owen finds the repository before the site
+
+- **WHEN** Owen comes from the list of our repositories with one question
+- **THEN** the drawing shows the door for it, and the line above it leads to the site
+
+### Requirement: The README shows where each page comes from
+
+Below "Where each page comes from" the README SHALL show a drawing that says which pages people write here, and which are made from another repository. It SHALL name every repository whose files the build reads for a page.
+
+#### Scenario: A page from one more repository
+
+- **WHEN** somebody makes a page from a repository that the drawing does not name
+- **THEN** the test fails, and names the repository
+
+#### Scenario: Tom finds a wrong exit code
+
+- **WHEN** Tom looks at the drawing in the README
+- **THEN** they see that such lists are mended in their own repository, and not here
+
+### Requirement: One page says how a drawing is changed
+
+The handbook SHALL have one page for whoever changes a drawing in any of our repositories: where its source lies, how the picture is made from it, and what the check says. Each README with a drawing SHALL lead there.
+
+#### Scenario: Ben finds a box that is wrong
+
+- **WHEN** Ben follows the line below the drawing of payments
+- **THEN** the page leads them from the source to a pull request with both files

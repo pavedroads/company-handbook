@@ -73,6 +73,11 @@ describe('A file that says who made it is refused', () => {
   test('harmless properties pass', async () => {
     assert.deepEqual(await privateIn([pdf('good.pdf', '/Title (Paved Roads) /Creator (draw.io) /CreationDate (D:20261225)'), picture('good.png', 'image.save(sys.argv[1], dpi=(96, 96))'), put('good.drawio', '<mxfile host="Electron" version="29.3.0"><diagram id="a"><mxGraphModel/></diagram></mxfile>')]), [])
   })
+  test('a picture may carry its own drawing, and the drawing is looked at too', async () => {
+    const carry = (name: string, words: string) => picture(name, `import urllib.parse\ntext = PngImagePlugin.PngInfo()\ntext.add_text("mxGraphModel", urllib.parse.quote(${JSON.stringify(`<mxfile host="app.diagrams.net"><diagram id="a"><mxGraphModel><root><mxCell value="${words}"/></root></mxGraphModel></diagram></mxfile>`)}), zip=True)\nimage.save(sys.argv[1], pnginfo=text)`)
+    assert.deepEqual(await privateIn([carry('way.png', 'the cell maker')]), [])
+    assert.match((await privateIn([carry('mail.png', address)])).join(), /^mail\.png, the drawing in it: a personal e-mail address stands in it/)
+  })
   test('an invented address in the properties of a PDF', async () => {
     const [said, ...more] = await privateIn([pdf('address.pdf', `/Title (Slides) /Subject (Questions to ${address})`)])
     assert.match(said!, /^address\.pdf: its properties have "Subject", and a personal e-mail address stands there\./)

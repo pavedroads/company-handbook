@@ -32,10 +32,17 @@ function drawing(text: string): Inside {
   return { kind: 'drawing', said, pages: [text, ...packed] }
 }
 
+/** draw.io puts a copy of the drawing into the picture that it makes, as a property with one of these names. We read it as what it is: a drawing. */
+const copy = /^(mxfile|mxGraphModel)$/, unpacked = (text: string) => { try { return text.startsWith('%3C') ? decodeURIComponent(text) : text } catch { return text } }
+
+/** Beside each picture that holds a copy of its drawing stands that drawing, under a name of its own. */
 export function insideOf(files: string[]): Map<string, Inside> {
   const drawings = files.filter(file => file.endsWith('.drawio')), others = files.filter(file => !file.endsWith('.drawio'))
   const read = others.length ? JSON.parse(look('look-inside.py', ['properties', ...others])) as Record<string, Inside> : {}
-  return new Map([...Object.entries(read), ...drawings.map(file => [file, drawing(readFileSync(file, 'utf8'))] as const)])
+  return new Map([...Object.entries(read).flatMap(([file, inside]): [string, Inside][] => {
+    const copies = inside.kind === 'pdf' ? [] : inside.said.filter(([name]) => copy.test(name))
+    return [[file, { ...inside, said: inside.said.filter(one => !copies.includes(one)) }], ...copies.map(([, text]): [string, Inside] => [`${file}, the drawing in it`, drawing(unpacked(text))])]
+  }), ...drawings.map(file => [file, drawing(readFileSync(file, 'utf8'))] as const)])
 }
 
 /** Says what is private in these files, or nothing. It names the property and never its value, because everybody can read what a check says. */

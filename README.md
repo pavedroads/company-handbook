@@ -4,6 +4,10 @@ How to learn, do, look up and understand everything on the platform, from the in
 
 **Read it at <https://pavedroads.github.io/company-handbook/>.** Later its address is `pavedroads.dev`. That name is ours, and shows only a page of the registrar for now.
 
+![The handbook has four doors. Learn takes somebody new by the hand, Do holds the steps of one task, Look up gives the exact answer, and Understand says why. Whoever comes because Pave said no, because an alarm rings, or to find a team, goes straight to the pages for that.](docs/drawings/doors.png)
+
+*Its source is [doors.drawio](docs/drawings/doors.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 It is for everybody who builds on the platform, and most of all for somebody on their first day. When `pave` says no or an alarm rings, the address in the message leads to a page here. Only `pave` v1.0.0 still names the address of before.
 
 ## Try it in five minutes
@@ -22,6 +26,14 @@ Two commands try it:
 - `npm test` builds the site for both addresses and follows every link. It also looks at the language. And it types the commands of the pages: the real `pave` asks a small program that plays Pave. It does not type all of them. Four blocks need a laptop or a real app. A command inside a sentence is only named there. Of these it checks the words.
 - `npm run look` opens every page in a real browser: phone and big screen, light and dark, and with the keyboard only. It opens no window. Get the browser once, with `npx playwright-core install chromium-headless-shell`.
 
+## Where each page comes from
+
+A page is mended where it comes from. The build fetches the wikis, and the lists of our other repositories, anew each time. Only the contracts wait for a merge here: `package.json` names the commit of `company-specs`.
+
+![A run on GitHub puts the handbook together from pages, lists and slides that people write here, from other repositories, and from the wikis of the teams. It starts after each merge, every hour, and when Pave sees a changed wiki. A mistake is mended where its page comes from.](docs/drawings/pages.png)
+
+*Its source is [pages.drawio](docs/drawings/pages.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 ## What is where
 
 | Folder | What is in it |
@@ -32,7 +44,8 @@ Two commands try it:
 | `questions.yaml` | 65 questions to ask any platform, our answers, and the test behind each. Its top says how to add a day |
 | `slides/` | the slides: the drawing, the PDF that draw.io made from it, and what we say to each slide |
 | `site/` | puts the site together, and makes the pages that nobody writes by hand: the 65 questions, commands, the API, contracts, types, exit codes, repositories, images, signed statements. `site/wikis.ts` brings in the wikis of our teams, and `site/guests.py` says what may not come with them |
-| `drawings/` | the program that draws. `npm run drawings` writes the pictures |
+| `drawings/` | the program that draws the pictures on the pages. `npm run drawings` writes them |
+| `docs/drawings/` | those pictures, and the two drawings above with their sources |
 | `parts/` | the few parts of Zensical's look that we changed |
 
 [Change this handbook](docs/do/change-this-handbook.md) says how to mend a page or to write one.

@@ -42,7 +42,7 @@ No cluster has an open door for GitHub, for Pave or for us. Each one asks: "Is t
 
 1. A pull request changes a file. That is a wish.
 2. Pave turns the wish of a team into the full description for one environment, and puts it into the repository [platform-deployments](https://github.com/pavedroads/platform-deployments).
-3. A program in the cluster, Flux, reads that repository and hands the description to OpenRiti.
+3. A program in the platform cluster, Flux, fetches that repository. The cell maker, a program of Pave, tells OpenRiti what stands there.
 4. OpenRiti makes everything that Kubernetes needs: the program, its address, its walls, its database.
 
 Every step leaves something that you can read. Nobody has to guess what runs.

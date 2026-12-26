@@ -36,6 +36,9 @@ A task gets its tick when its whole test has passed. Each open one says what is 
 - [x] 4.4 Write the answers to the 65 questions, each with its test. The page shows an answer without a test as a no. Seen on 25 December: the public page says that 44 of 65 have passed, and lists the other 21 first. A day without a proof is refused, and when a test gets another name, its answer counts as no by itself. A test tries both.
 - [ ] 4.5 Give each page an owner and a day. Let one day pass, and see that a card comes and that the page says so. Open: the page says so by itself. The card is missing.
 - [x] 4.6 Move a page. A test follows every link on the site each night, and finds none that is broken. Seen on 25 December: a link to a page that had moved stopped the build, and `node site/live.ts` followed every link of the public site and found none broken. It does so each night.
+- [x] 4.7 Draw the four doors, and where each page comes from, for the README, and write the page "Change a drawing". A test compares the first drawing with the front page, and the second with what the build reads. Seen on 26 December: with another name for a door, and without `platform-images`, the test was red and named it.
+- [x] 4.8 Let a wiki show a picture that carries its own drawing. The build reads that drawing too, so an address inside it is found. Seen on 26 December in a test, with a good one and with one that held an address.
+- [ ] 4.9 Let somebody who has never opened draw.io follow "Change a drawing" word for word.
 
 ## 5. The first day
 
