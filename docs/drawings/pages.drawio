@@ -58,7 +58,7 @@
       <mxGeometry x="16" y="254" width="216" height="32" as="geometry" />
      </mxCell>
     </UserObject>
-    <mxCell id="platform-archetypes-gives" value="types, path facts" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="others">
+    <mxCell id="platform-archetypes-gives" value="golden paths" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="others">
      <mxGeometry x="246" y="254" width="138" height="32" as="geometry" />
     </mxCell>
     <UserObject label="platform-images" link="https://github.com/pavedroads/platform-images" id="platform-images">
@@ -74,7 +74,7 @@
       <mxGeometry x="16" y="334" width="216" height="32" as="geometry" />
      </mxCell>
     </UserObject>
-    <mxCell id="security-guardrails-gives" value="facts of rules" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="others">
+    <mxCell id="security-guardrails-gives" value="the rules" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="others">
      <mxGeometry x="246" y="334" width="138" height="32" as="geometry" />
     </mxCell>
     <mxCell id="here" value="WRITTEN HERE, BY PEOPLE" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#6B4A00;fontStyle=1;" vertex="1" parent="1">

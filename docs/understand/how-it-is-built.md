@@ -17,7 +17,7 @@ A team sees one file, `app.yaml`, and one command, `pave`. Behind them stand thr
 | Part | What it does | What it can't do |
 |---|---|---|
 | **GitHub** | holds the code, the lists of people and the wishes for each environment | reach any of our machines |
-| **Platform cluster** | runs Pave, the sign-in, the portal and the engine [OpenRiti](https://openriti.dev) | read a secret or a log line of production |
+| **Platform cluster** | runs Pave, the sign-in, the portal and the engine [OpenRiti](https://openriti.dev), and keeps the log lines of all three | read a secret of production, or open a shell there |
 | **Non-production cluster** | runs apps in development and staging | reach production |
 | **Production cluster** | runs what customers use, and checks every image at its start | start anything without a permit |
 | **Approval machine** | shows you what will change, takes your yes, and signs it | change anything itself |

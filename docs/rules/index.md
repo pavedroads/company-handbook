@@ -8,7 +8,7 @@ needs: [signatures, partners]
 
 # The ten rules
 
-Security writes the rules, Platform builds them in, and teams just use the path. If you accept every default, no rule says no.
+Security writes the rules, Platform builds them in, and teams just use the path. A new app that keeps every default breaks no rule.
 
 | Rule | It says | Exception possible |
 |---|---|---|

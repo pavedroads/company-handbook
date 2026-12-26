@@ -200,6 +200,10 @@ agents:
   runs: 2026-12-25
   seen: One agent did tasks from the event that woke it to a pull request that people merged. Three tries, £2 and 30 minutes ended one task each, a person stopped another in the middle, and no yes of its own was taken
   words: ["`upkeep`"]
+rounds:
+  what: A look every day at SEC-05, SEC-06 and SEC-07, in what runs already
+  runs: no
+  so-far: All three are checked at the pull request and at each start of a program. The walls around an app and the rights of its program hold all the time. No program goes round every day and compares them once more
 model:
   what: A real model behind an agent
   runs: no
