@@ -12,6 +12,10 @@ Who is in stands in one file for each team, in the repository [company-org](http
 
 ## Somebody joins
 
+**All five teams are invented today.** A real person plays one of the invented people, so their account stands beside that name. [The steps for that](https://github.com/pavedroads/company-org/blob/main/docs/somebody-joins.md) are one pull request.
+
+In a real team it goes like this:
+
 1. The new person signs in once with their GitHub account. That proves the number of the account, and opens nothing.
 2. An approver of the team asks:
 
@@ -57,7 +61,7 @@ $ pave team remove owen-price
 
 They leave us for good, and their account goes too. Somebody who only changes team goes with `pave team move`.
 
-With the merge nobody of that name can sign in any more. A pass that they still hold ends by itself, so every door is closed within five minutes. GitHub follows with the same merge. In a hurry Security does it alone, at once.
+With the merge nobody of that name can sign in any more. A pass that they still hold ends by itself, so every door is closed within five minutes. Their rights on GitHub end with the same merge, and an owner takes the account out of the organisation by hand: [somebody leaves](https://github.com/pavedroads/company-org/blob/main/docs/somebody-leaves.md). In a hurry Security does it alone, at once.
 
 ## If it does not work
 
