@@ -2,7 +2,9 @@
 
 ## Context
 
-The site is built from six repositories: this one, and the wiki of each of our five teams (`company-org/wikis`). All of it is plain Markdown in Git, and public. Members of a team change their wiki without asking anybody, so what comes from there is a guest in our build.
+People write the pages in six repositories: this one, and the wiki of each of our five teams (`company-org/wikis`). All of it is plain Markdown in Git, and public. The build makes more pages from the lists of six others, such as `company-specs`. Members of a team change their wiki without asking anybody, so what comes from there is a guest in our build.
+
+![A run on GitHub puts the handbook together from pages, lists and slides that people write here, from other repositories, and from the wikis of the teams. It starts after each merge, every hour, and when Pave sees a changed wiki. A mistake is mended where its page comes from.](../../../docs/drawings/pages.png)
 
 ## Goals / Non-Goals
 

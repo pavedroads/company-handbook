@@ -44,7 +44,7 @@ Press the pen on a page of your wiki, change it, and save it on `main`. Nobody h
 Only words, links and pictures of your own get onto the site:
 
 - **HTML stays out.** An example of HTML goes between backticks.
-- **A picture is a file of your wiki**, as PNG, JPEG or WebP and up to 1 MB. An SVG can hold a program, so we show none.
+- **A picture is a file of your wiki**, as PNG, JPEG or WebP and up to 1 MB. An SVG can hold a program, so we show none. A drawing keeps its source beside it: [Change a drawing](change-a-drawing.md).
 - **A link begins with `https:`, `http:` or `mailto:`**, or leads to another page.
 
 A page with something else in it keeps its last good version, and everything else goes on. [Teams](https://pavedroads.github.io/company-handbook/teams/#what-waits-for-its-team) names the page, the line and the reason.

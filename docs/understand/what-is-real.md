@@ -14,7 +14,7 @@ We want to show how a small group of people can run software that others trust w
 |---|---|
 | the firm, its customers and its cafés | the code, in public repositories |
 | the fifteen people, their roles and their mistakes | the clusters, on one computer |
-| the bank and the card processor. Two small programs of ours play them | the signatures, and the locks that check them |
+| the bank and the card processor. A small program of ours plays them | the signatures, and the locks that check them |
 | every payment | the rules, and the laws and standards they come from |
 
 Nobody can pay here. There is no card number in any test, and none would be accepted.

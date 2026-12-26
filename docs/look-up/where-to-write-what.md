@@ -1,6 +1,6 @@
 ---
 kind: look-up
-says: Seven places for what you know, so that somebody else finds it.
+says: Eight places for what you know, so that somebody else finds it.
 owner: platform
 look-again: 2027-06-25
 needs: []
@@ -11,6 +11,7 @@ needs: []
 | What you want to write | Where |
 |---|---|
 | how this app works, and what to do at three in the morning | `README.md` and `docs/` beside the code |
+| what somebody should see at one look | [the drawing](../do/change-a-drawing.md) at the top of that `README.md` |
 | what this app has to do | `openspec/` beside the code |
 | why you made this change | the pull request |
 | how your team works, what it decided, the words it uses | [the wiki of your team](https://pavedroads.github.io/company-handbook/teams/) |
@@ -25,8 +26,8 @@ needs: []
 
 ## Not in a chat
 
-A chat is for today. If the answer will help again, write it into one of the seven places, and put the link into the chat.
+A chat is for today. If the answer will help again, write it into one of the eight places, and put the link into the chat.
 
 ## Everything here is public
 
-Write no name of a customer, no address of a machine and no secret, in none of the seven. What must stay private, such as a flaw that is not mended yet, goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
+Write no name of a customer, no address of a machine and no secret, in none of the eight. What must stay private, such as a flaw that is not mended yet, goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
