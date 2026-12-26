@@ -8,7 +8,7 @@ needs: [alarms, more-alarms]
 
 # When it rings
 
-An alarm opens one issue with the label `alarm`. It says what fails, since when, and what was released last. It names whoever is on call, as [the rota](https://github.com/pavedroads/org/blob/main/rota.yaml) says. `refunds-api` in its title is the component `api` of the app `refunds`.
+An alarm opens one issue with the label `alarm`. It says what fails, since when, and what was released last. It names whoever is on call, as [the rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml) says. `refunds-api` in its title is the component `api` of the app `refunds`.
 
 Where is it? For an app, in the repository of that app. For the platform, in `platform-clusters`. For a timed run, in the repository with that run. [One list](https://github.com/search?q=org%3Apavedroads+is%3Aissue+label%3Aalarm&type=issues) has all of them.
 
@@ -45,7 +45,7 @@ You are on call for the first time? Read [You are on call](../do/be-on-call.md) 
 | [Many blocked calls](many-blocked-calls.md) | one app knocks on many closed doors |
 | [A blocked image still runs](blocked-image-runs.md) | a program runs on with an image that Security blocked |
 | [The list of blocked images can't be read](blocked-list-not-read.md) | a new block does not reach a cluster, or a line is gone |
-| [A commit came past us](commit-came-past-us.md) | `main` of `org`, `security-guardrails` or `platform-deployments` holds something that nobody agreed to |
+| [A commit came past us](commit-came-past-us.md) | `main` of `company-org`, `security-guardrails` or `platform-deployments` holds something that nobody agreed to |
 | [A strong account was used](strong-account-used.md) | somebody signed in with an emergency account |
 
 In public these alarms say only where to look. The rest stands behind our sign-in, because strangers read our issues too.

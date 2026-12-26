@@ -28,4 +28,4 @@ Choose the type `custom`: one container, started your own way. Somebody from Sec
 
 ## You miss a path
 
-[Tell us](https://github.com/pavedroads/handbook/issues/new?template=wish.yml): who would use it, and how often. The next path is the one that wins back the most hours for everybody.
+[Tell us](https://github.com/pavedroads/company-handbook/issues/new?template=wish.yml): who would use it, and how often. The next path is the one that wins back the most hours for everybody.

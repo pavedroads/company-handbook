@@ -8,7 +8,7 @@ Everything that we publish, at one address: the handbook and the wiki of every t
 
 ### Requirement: One public address
 
-`https://pavedroads.dev` SHALL hold the handbook, the wikis under `/teams/<team>/`, the slides under `/slides/`, the schemas of `specs` under `/schemas/`, and a page for each kind of signed statement under `/evidence/`. `www` SHALL lead there. Programs read the last two, so their addresses SHALL never change. The running platform SHALL never answer there (`platform-clusters/demo-machine`).
+`https://pavedroads.dev` SHALL hold the handbook, the wikis under `/teams/<team>/`, the slides under `/slides/`, the schemas of `company-specs` under `/schemas/`, and a page for each kind of signed statement under `/evidence/`. `www` SHALL lead there. Programs read the last two, so their addresses SHALL never change. The running platform SHALL never answer there (`platform-clusters/demo-machine`).
 
 #### Scenario: After a talk
 
@@ -26,7 +26,7 @@ The domain SHALL be proven to GitHub before it points there, or a stranger could
 
 ### Requirement: One site and one search
 
-The handbook and the wikis of all teams SHALL be one site with one search. A wiki can't reach any address but its own. Every page has a button that opens its file for a change. The wiki of a team that has ended stays (`org/wikis`), and each of its pages SHALL say whom to ask today.
+The handbook and the wikis of all teams SHALL be one site with one search. A wiki can't reach any address but its own. Every page has a button that opens its file for a change. The wiki of a team that has ended stays (`company-org/wikis`), and each of its pages SHALL say whom to ask today.
 
 #### Scenario: Leila looks for the payout file
 
@@ -35,7 +35,7 @@ The handbook and the wikis of all teams SHALL be one site with one search. A wik
 
 ### Requirement: A change is there within ten minutes
 
-A change on `main` of the handbook or of a wiki SHALL be on the site within 10 minutes, by itself. A wiki asks Pave for the new build (`org/wikis`). While Pave is down, the site SHALL stay as it is.
+A change on `main` of the handbook or of a wiki SHALL be on the site within 10 minutes, by itself. A wiki asks Pave for the new build (`company-org/wikis`). While Pave is down, the site SHALL stay as it is.
 
 #### Scenario: Ben mends one line
 

@@ -1,4 +1,4 @@
-// A page for each contract in specs: every key of the file, an example, and what people get wrong. Its schema lies beside it, for programs.
+// A page for each contract in company-specs: every key of the file, an example, and what people get wrong. Its schema lies beside it, for programs.
 import { readFileSync, readdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -12,7 +12,7 @@ type Schema = Record<string, any>
 type At = { schema: Schema, file: string, whole: Schema }
 type Table = { title: string, about?: string, rows: string[], notes: string[] }
 
-/** Where the package of specs lies. */
+/** Where the package of company-specs lies. */
 export const specs = dirname(fileURLToPath(import.meta.resolve('@pavedroads/specs')))
 const folder = join(specs, 'contracts')
 const read = (file: string): Schema => JSON.parse(readFileSync(file, 'utf8'))
@@ -29,7 +29,7 @@ const titles: Record<string, [string, string]> = {
   'agent-card': ['The card of an agent', 'Who answers for an agent, what it may do and when it ends.'],
   'run-record': ['The run record', 'Who asked, who agreed, and what came out.'],
   'pave-api': ["Pave's API", 'What a workflow asks Pave for.'],
-  'org-lists': ['The lists in org', 'Accounts, guests, repositories, who is on call, and the strong accounts.'],
+  'org-lists': ['The lists in company-org', 'Accounts, guests, repositories, who is on call, and the strong accounts.'],
   'guardrails-lists': ['The lists in security-guardrails', 'Blocked images, and the versions of the shared build that count.'],
   'archetypes-lists': ['The list in platform-archetypes', 'Which version of each type belongs together.'],
   common: ['Small forms that others share', 'Names, days, times and numbers.'],
@@ -140,7 +140,7 @@ function examples(contract: string): [string, string][] {
   for (const [file, text] of Object.entries(readCompany(join(specs, 'company')))) {
     const kind = kindOfPlace(file)?.kind
     if (!kind || found.has(kind)) continue
-    const home = (words.kinds as Record<string, string>)[kind] ?? (file.startsWith('org/') ? 'org-lists' : file.startsWith('security-guardrails/') ? 'guardrails-lists' : 'archetypes-lists')
+    const home = (words.kinds as Record<string, string>)[kind] ?? (file.startsWith('company-org/') ? 'org-lists' : file.startsWith('security-guardrails/') ? 'guardrails-lists' : 'archetypes-lists')
     if (home === contract) found.set(kind, [file, text])
   }
   return [...found.values()]
@@ -149,7 +149,7 @@ function examples(contract: string): [string, string][] {
 /** The app.yaml of an app in the example company. Its folder has the name of the repository. */
 export function fileOfApp(app: string): [file: string, text: string] {
   const found = Object.entries(readCompany(join(specs, 'company'))).find(([file]) => file.endsWith('/app.yaml') && appOf(file.split('/')[0]!) === app)
-  if (!found) throw new Error(`The example company in specs has no app called ${app}`)
+  if (!found) throw new Error(`The example company in company-specs has no app called ${app}`)
   return found
 }
 
@@ -162,7 +162,7 @@ function best(contract: string): [string, string][] {
 // Examples and mistakes stay out of the search. Whoever looks for "payout file" wants the page that helps, not the tenth example that names it.
 function page(contract: string): Page {
   const [title, says] = titles[contract] ?? []
-  if (!title || !says) throw new Error(`The contract ${contract} of specs has no title for its page. Add it to site/contracts.ts.`)
+  if (!title || !says) throw new Error(`The contract ${contract} of company-specs has no title for its page. Add it to site/contracts.ts.`)
   const home = join(folder, contract, 'v1')
   const files = readdirSync(home).filter(name => name.endsWith('.schema.json')).sort()
   const body = [`# ${title}`, '', says, '']
@@ -182,8 +182,8 @@ function page(contract: string): Page {
   }
   const wrong = readdirSync(home).includes('mistakes.yaml') ? (parse(readFileSync(join(home, 'mistakes.yaml'), 'utf8')) as { what: string, says?: string[] }[]).filter(one => one.says?.length) : []
   if (wrong.length) body.push('## What people get wrong { data-search-exclude }', '', 'Each of these is a test. The answer comes with the line.', '', '| What somebody wrote | What they read |', '|---|---|', ...wrong.map(({ what, says = [] }) => `| ${cell(what)} | ${cell(says.map(one => one.replace(/^line \d+: /, '')).join(' '))} |`), '')
-  body.push('## For programs', '', `The same as JSON Schema: ${files.map(name => `[${name}](${name})`).join(', ')}. The address of this page does not change while the version is \`v1\`.`, '')
-  return { file: `schemas/${contract}/v1/index.md`, kind: 'look-up', title, says, needs: [], madeFrom: { repository: 'specs', file: `contracts/${contract}/v1/${files[0] ?? ''}` }, body: body.join('\n') }
+  body.push('## For programs', '', `The same as JSON Schema: ${files.map(name => `[${name}](${name})`).join(', ')}. The end of its address, \`/schemas/${contract}/v1/\`, stays the same while the version is \`v1\`.`, '')
+  return { file: `schemas/${contract}/v1/index.md`, kind: 'look-up', title, says, needs: [], madeFrom: { repository: 'company-specs', file: `contracts/${contract}/v1/${files[0] ?? ''}` }, body: body.join('\n') }
 }
 
 export function contractPages(): { pages: Page[], files: Map<string, string> } {
@@ -191,8 +191,8 @@ export function contractPages(): { pages: Page[], files: Map<string, string> } {
   const files = new Map<string, string>()
   for (const name of contracts()) for (const file of readdirSync(join(folder, name, 'v1'))) if (file.endsWith('.schema.json')) files.set(`schemas/${name}/v1/${file}`, readFileSync(join(folder, name, 'v1', file), 'utf8'))
   const list: Page = {
-    file: 'schemas/index.md', kind: 'look-up', title: 'The contracts', says: 'How each file looks, key by key. Made from the repository specs.', needs: [], madeFrom: { repository: 'specs', file: 'README.md' },
-    body: ['# The contracts', '', 'What two repositories agree on stands in [specs](https://github.com/pavedroads/specs) and nowhere else. These pages are made from there.', '',
+    file: 'schemas/index.md', kind: 'look-up', title: 'The contracts', says: 'How each file looks, key by key. Made from the repository company-specs.', needs: [], madeFrom: { repository: 'company-specs', file: 'README.md' },
+    body: ['# The contracts', '', 'What two repositories agree on stands in [company-specs](https://github.com/pavedroads/company-specs) and nowhere else. These pages are made from there.', '',
       '| Contract | What it is |', '|---|---|', ...all.map(name => `| [${titles[name]![0]}](${name}/v1/index.md) | ${titles[name]![1]} |`), ''].join('\n')
   }
   return { pages: [list, ...all.map(page)], files }

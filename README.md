@@ -1,10 +1,10 @@
-# handbook
+# company-handbook
 
-How to learn, do, look up and understand everything on the platform, from the invitation to a first change live on the same day. What it promises, and how far it is: [the spec](openspec/changes/write-the-handbook/proposal.md), [how it is built](openspec/changes/write-the-handbook/design.md), and [what is done and what is not](openspec/changes/write-the-handbook/tasks.md). What of the whole platform was seen running, and how: [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/).
+How to learn, do, look up and understand everything on the platform, from the invitation to a first change live on the same day. What it promises, and how far it is: [the spec](openspec/changes/write-the-handbook/proposal.md), [how it is built](openspec/changes/write-the-handbook/design.md), and [what is done and what is not](openspec/changes/write-the-handbook/tasks.md). What of the whole platform was seen running, and how: [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/).
 
-**Read it at <https://pavedroads.github.io/handbook/>.** Later its address is `pavedroads.dev`. That name is ours, and shows only a page of the registrar for now.
+**Read it at <https://pavedroads.github.io/company-handbook/>.** Later its address is `pavedroads.dev`. That name is ours, and shows only a page of the registrar for now.
 
-It is for everybody who builds on the platform, and most of all for somebody on their first day. When `pave` says no or an alarm rings, the address in the message leads to a page here.
+It is for everybody who builds on the platform, and most of all for somebody on their first day. When `pave` says no or an alarm rings, the address in the message leads to a page here. Only `pave` v1.0.0 still names the address of before.
 
 ## Try it in five minutes
 
@@ -14,7 +14,7 @@ You need Node 26 and Python 3.12, on Debian and Ubuntu with the package `python3
 $ npm ci --ignore-scripts
 $ npm run tools       # Zensical, the program that makes the site, into .venv/
 $ npm run build
-$ npm run serve       # then open http://127.0.0.1:8123/handbook/
+$ npm run serve       # then open http://127.0.0.1:8123/company-handbook/
 ```
 
 Two commands try it:
@@ -43,6 +43,6 @@ There are no versions. What is on `main` is on the site ten minutes later ([site
 
 ## Where the rest is written
 
-The contracts between the repositories stand in [specs](https://github.com/pavedroads/specs).
+The contracts between the repositories stand in [company-specs](https://github.com/pavedroads/company-specs).
 
-This repository belongs to Platform. It is one of several that make up [Paved Roads](https://github.com/pavedroads), a small and complete example of a developer platform. Licence: [MIT](LICENSE). The files in `parts/` come from [Zensical](https://github.com/zensical/ui) (MIT).
+Platform answers for this repository. It is one of several that make up [Paved Roads](https://github.com/pavedroads), a small and complete example of a developer platform. Licence: [MIT](LICENSE). The files in `parts/` come from [Zensical](https://github.com/zensical/ui) (MIT).

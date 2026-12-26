@@ -71,15 +71,15 @@ function page(name: string, { title, says, needs, facts, parts = [], examples = 
     ...parts.flatMap(([heading, place]) => tablesOf(schema, place, heading)),
     ...examples.flatMap(([heading, file]) => [`## ${heading} { data-search-exclude }`, '', '```json', readFileSync(join(specs, `contracts/evidence/v1/examples/${file}.json`), 'utf8').trimEnd(), '```', '']),
     ...(parts.length ? more.slice(2) : []),
-    ...(parts.length ? ['## For programs', '', `The same as JSON Schema: [${name}.schema.json](../../../schemas/evidence/v1/${name}.schema.json). [specs](https://github.com/pavedroads/specs) also has a function that says why a statement does not count.`, ''] : [])
+    ...(parts.length ? ['## For programs', '', `The same as JSON Schema: [${name}.schema.json](../../../schemas/evidence/v1/${name}.schema.json). [company-specs](https://github.com/pavedroads/company-specs) also has a function that says why a statement does not count.`, ''] : [])
   ]
-  return { file: `evidence/${name}/v1/index.md`, kind: 'look-up', title, says, needs, madeFrom: parts.length ? { repository: 'specs', file: schema } : { repository: 'handbook', file: 'site/evidence.ts' }, body: body.join('\n') }
+  return { file: `evidence/${name}/v1/index.md`, kind: 'look-up', title, says, needs, madeFrom: parts.length ? { repository: 'company-specs', file: schema } : { repository: 'company-handbook', file: 'site/evidence.ts' }, body: body.join('\n') }
 }
 
 export function evidencePages(): Page[] {
-  for (const [key, type] of Object.entries(words.statements)) if (!Object.values(types).includes(type)) throw new Error(`specs has a new statement, ${key}. Give it a page in site/evidence.ts.`)
+  for (const [key, type] of Object.entries(words.statements)) if (!Object.values(types).includes(type)) throw new Error(`company-specs has a new statement, ${key}. Give it a page in site/evidence.ts.`)
   const list: Page = {
-    file: 'evidence/index.md', kind: 'look-up', title: 'Signed statements', says: 'Five sentences about an image, each with a signature that nobody else can make.', needs: [], madeFrom: { repository: 'handbook', file: 'site/evidence.ts' },
+    file: 'evidence/index.md', kind: 'look-up', title: 'Signed statements', says: 'Five sentences about an image, each with a signature that nobody else can make.', needs: [], madeFrom: { repository: 'company-handbook', file: 'site/evidence.ts' },
     body: ['# Signed statements', '', 'We trust no name and no tag. We trust statements about one exact image, signed by the one program that may say it. A machine checks them, and so can you.', '',
       '| Statement | It says | How long it counts |', '|---|---|---|', ...Object.entries(statements).map(([name, { title, says, facts }]) => `| [${title}](${name}/v1/index.md) | ${says} | ${facts[2].split('. ')[0]!.split(', ')[0]} |`), '',
       'Each one has the form of an [in-toto statement](https://in-toto.io): what it is about, its type, and what it says. Signed with [Sigstore](https://www.sigstore.dev).', '',

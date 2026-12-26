@@ -8,7 +8,7 @@ needs: [alarms, more-alarms, rollback, stop, logs, look-inside]
 
 # You are on call
 
-For one week you are the first who is called, for every app of ours. You don't have to know them all. [The rota](https://github.com/pavedroads/org/blob/main/rota.yaml) says who has which week.
+For one week you are the first who is called, for every app of ours. You don't have to know them all. [The rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml) says who has which week.
 
 ## When it rings
 

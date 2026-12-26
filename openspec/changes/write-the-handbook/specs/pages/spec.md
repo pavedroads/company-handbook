@@ -37,13 +37,13 @@ Pages about commands, keys, exit codes, the API, rules, types and paths SHALL be
 #### Scenario: Tom mends the wrong file
 
 - **WHEN** Tom wants to add an exit code to the page of exit codes
-- **THEN** the check refuses, and names the file in `specs`
+- **THEN** the check refuses, and names the file in `company-specs`
 
 #### Scenario: Owen looks for the code of payments
 
 - **WHEN** Owen wants to clone payments on the first day
 - **THEN** one page names its repository, `product-api-payments`, and says what the name is made of
-- **AND** every other page leads there, and none explains it again
+- **AND** another page says at most what the first word means, and leads there
 
 ### Requirement: Every example is run
 

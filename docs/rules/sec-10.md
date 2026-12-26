@@ -30,4 +30,4 @@ The cards stand in [platform-images](https://github.com/pavedroads/platform-imag
 
 ## You need another base
 
-[Tell us](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) who would use it, and how often. Platform proposes it, Security agrees.
+[Tell us](https://github.com/pavedroads/company-handbook/issues/new?template=wish.yml) who would use it, and how often. Platform proposes it, Security agrees.

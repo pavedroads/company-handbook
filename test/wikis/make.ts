@@ -1,4 +1,4 @@
-// Wikis for a test: a folder with a repository for each team, and with the lines of org that name them.
+// Wikis for a test: a folder with a repository for each team, and with the lines of company-org that name them.
 import { execFileSync } from 'node:child_process'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -28,8 +28,8 @@ export function wikis(teams: Record<string, Commit[]>, ended: Record<string, str
     git(folder, 'clone', '-q', '--bare', work, `team-${team}.git`)
   }
   const line = (team: string) => ended[team] ? `team-${team}: {team: ${team}, retired: ${ended[team]}}` : `team-${team}: ${team}`
-  writeFileSync(join(folder, 'org.json'), JSON.stringify({
-    'repositories.yaml': `${Object.keys(teams).map(line).join('\n')}\nhandbook: platform\n`,
+  writeFileSync(join(folder, 'company-org.json'), JSON.stringify({
+    'repositories.yaml': `${Object.keys(teams).map(line).join('\n')}\ncompany-handbook: platform\n`,
     ...Object.fromEntries(Object.keys(teams).filter(team => !ended[team]).map(team => [`teams/${team}.yaml`, `name: ${team}\npurpose: What ${team} does\n`]))
   }))
   return { folder, commit: (team, back = 0) => git(join(folder, team), 'rev-parse', `HEAD~${back}`).trim(), remove: () => rmSync(folder, { recursive: true, force: true }) }

@@ -1,11 +1,11 @@
 # The settings of the site. site/make.ts copies this file to .made/ and fills in the address and the list of pages.
 [project]
 site_name = "Paved Roads"
-site_url = "https://pavedroads.github.io/handbook/"
+site_url = "https://pavedroads.github.io/company-handbook/"
 site_description = "The handbook of Paved Roads: learn, do, look up and understand"
 copyright = "Paved Roads is an invented firm on a real platform. MIT licence."
-repo_url = "https://github.com/pavedroads/handbook"
-repo_name = "pavedroads/handbook"
+repo_url = "https://github.com/pavedroads/company-handbook"
+repo_name = "pavedroads/company-handbook"
 docs_dir = "docs"
 site_dir = "site"
 nav = []

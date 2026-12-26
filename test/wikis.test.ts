@@ -12,7 +12,7 @@ import { tags, wikis, type Commit } from './wikis/make.ts'
 import { nasty, tricky } from './wikis/pages.ts'
 import { buildWorst } from './wikis/worst.ts'
 
-const root = join(import.meta.dirname, '..'), folder = mkdtempSync(join(tmpdir(), 'handbook-guests-')), settings = join(folder, 'zensical.toml'), site = 'https://pavedroads.github.io/handbook/'
+const root = join(import.meta.dirname, '..'), folder = mkdtempSync(join(tmpdir(), 'handbook-guests-')), settings = join(folder, 'zensical.toml'), site = 'https://pavedroads.github.io/company-handbook/'
 after(() => rmSync(folder, { recursive: true, force: true }))
 mkdirSync(join(folder, 'docs'))
 writeFileSync(settings, readFileSync(join(root, 'zensical.toml'), 'utf8').replace(/^custom_dir.*$/m, ''))
@@ -49,9 +49,9 @@ describe('The pages of a wiki', () => {
         'README.md': '# Checkout', 'org/keys.md': '# Keys\n\n## My key is gone\n\n## Again\n\n## Again', 'org/plan.yaml': 'a: b', 'p/a.png': pixel,
         'a.md': [
           '# A', '[1](org/keys.md) [2](org/) [3](./org/keys.md#my-key-is-gone) [4](org/keys.md#again-1) [5](org/plan.yaml) [6](README.md) [7](https://github.com/pavedroads/team-settlement/blob/main/ledger.md) [8](https://github.com/pavedroads/team-settlement) [26](https://github.com/pavedroads/team-settlement/tree/main/more)',
-          '[9](https://pavedroads.github.io/handbook/do/stop-something/) [10](https://pavedroads.dev/do/stop-something/#stop-it-at-once) [11](https://pavedroads.dev/schemas/app.schema.json) [12](https://pavedroads.dev/teams/settlement/ledger/) [13](https://a.example/x) [14](mailto:me@a.example) [15](#a) ![16](p/a.png) [28](https://pavedroads.github.io/handbook/#home)',
+          '[9](https://pavedroads.github.io/company-handbook/do/stop-something/) [10](https://pavedroads.dev/do/stop-something/#stop-it-at-once) [11](https://pavedroads.dev/schemas/app.schema.json) [12](https://pavedroads.dev/teams/settlement/ledger/) [13](https://a.example/x) [14](mailto:me@a.example) [15](#a) ![16](p/a.png) [28](https://pavedroads.github.io/company-handbook/#home)',
           '[17][k] and [k] and [K][]', '', '[k]: org/keys.md', '',
-          'Gone: [18](gone.md) [19](../../../etc/passwd) [20](https://pavedroads.dev/gone/) [21](#gone) [22][g] ![23](gone.png) [24](org/keys.md#gone) [25](/do/stop-something/) [27](https://pavedroads.github.io/handbook/#gone)', '', '[g]: gone.md', '', 'Plain: [later] a[0][1] [ ]'
+          'Gone: [18](gone.md) [19](../../../etc/passwd) [20](https://pavedroads.dev/gone/) [21](#gone) [22][g] ![23](gone.png) [24](org/keys.md#gone) [25](/do/stop-something/) [27](https://pavedroads.github.io/company-handbook/#gone)', '', '[g]: gone.md', '', 'Plain: [later] a[0][1] [ ]'
         ].join('\n')
       }],
       settlement: [{ 'README.md': '# Settlement', 'ledger.md': '# Ledger', 'more/README.md': '# More' }]
@@ -69,7 +69,7 @@ describe('The pages of a wiki', () => {
   })
 
   test('may lead to the page about all teams, which is made last', async () => {
-    const all = 'https://pavedroads.github.io/handbook/teams/', { page, said } = await read({ checkout: [{ 'README.md': `# Checkout\n\n[All teams](${all}) and [what waits](${all}#what-waits)` }] })
+    const all = 'https://pavedroads.github.io/company-handbook/teams/', { page, said } = await read({ checkout: [{ 'README.md': `# Checkout\n\n[All teams](${all}) and [what waits](${all}#what-waits)` }] })
     assert.match(page('teams/checkout/index.md').body, /\[All teams\]\(\.\.\/index\.md\) and \[what waits\]\(\.\.\/index\.md\)/)
     assert.deepEqual(said, [])
   })
@@ -154,7 +154,7 @@ describe('While GitHub does not answer', () => {
     const before = await read({ checkout: [{ 'README.md': '# Checkout\n\n![a](a.png)', 'a.png': pixel, 'refunds.md': '# refunds\n\nMoney goes back' }] }), last = join(folder, 'last')
     for (const [file, inside] of before.files) { mkdirSync(join(last, file, '..'), { recursive: true }); writeFileSync(join(last, file), inside) }
     writeFileSync(join(last, '404.html'), 'Not here')
-    const { address, close } = await serve(last, '/handbook/')
+    const { address, close } = await serve(last, '/company-handbook/')
     try {
       const { page, said, files } = await read({ checkout: [], settlement: [] }, { from: address })
       assert.equal(page('teams/checkout/refunds.md').body, before.page('teams/checkout/refunds.md').body)

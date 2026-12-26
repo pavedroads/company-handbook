@@ -47,7 +47,7 @@ Only words, links and pictures of your own get onto the site:
 - **A picture is a file of your wiki**, as PNG, JPEG or WebP and up to 1 MB. An SVG can hold a program, so we show none.
 - **A link begins with `https:`, `http:` or `mailto:`**, or leads to another page.
 
-A page with something else in it keeps its last good version, and everything else goes on. [Teams](https://pavedroads.github.io/handbook/teams/#what-waits-for-its-team) names the page, the line and the reason.
+A page with something else in it keeps its last good version, and everything else goes on. [Teams](https://pavedroads.github.io/company-handbook/teams/#what-waits-for-its-team) names the page, the line and the reason.
 
 ## You want to change the slides
 

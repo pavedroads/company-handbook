@@ -1,12 +1,13 @@
 // Our words, on every page: short, everyday English, and one word for one thing.
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
 import { readPages } from '../site/pages.ts'
 import { picturesPart } from '../site/pictures.ts'
 import { questionsPage } from '../site/questions.ts'
 
-const pages = [...readPages(join(import.meta.dirname, '../docs')), questionsPage().page, { file: '../pictures.yaml', body: picturesPart().join('\n') }]
+const pages = [...readPages(join(import.meta.dirname, '../docs')), questionsPage().page, { file: '../pictures.yaml', body: picturesPart().join('\n') }, { file: '../runs.yaml', body: readFileSync(join(import.meta.dirname, '../runs.yaml'), 'utf8').replace(/^ *[\w-]+:(?= |$)/gm, '\n') }]
 const not: [RegExp, string][] = [
   [/—|–/, 'a long dash. Make two sentences, or use a comma'],
   [/\be\.g\.|\bi\.e\.|\betc\./i, 'a short form of Latin. Write "such as" or "that is"'],
@@ -14,7 +15,7 @@ const not: [RegExp, string][] = [
   [/\balerts?\b/i, 'alert. We say alarm'],
   [/\bphases?\b/i, 'phase. We say step'],
   [/\b(utili[sz]e|leverage|seamless(ly)?|robust|simply|just run)\b/i, 'a word that says nothing'],
-  [/\b(he|she|his|her|him)\b/i, 'he or she. We say they'],
+  [/\b(he|she|his|hers?|him|himself|herself)\b/i, 'he or she. We say they'],
   [/@[a-z][\w-]+/i, 'a name with @, which writes to a person on GitHub'],
   [/\[(here|click here|this link)\]\(/i, 'a link whose words do not say where it leads']
 ]

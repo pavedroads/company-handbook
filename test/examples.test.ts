@@ -1,5 +1,5 @@
 // Every example on a page says, in a comment before it, how it is tried:
-//   try: run                              each command runs, the real one, against the stand-in of Pave in specs, and has to end well
+//   try: run                              each command runs, the real one, against the stand-in of Pave in company-specs, and has to end well
 //   try: run, as marta-nowak              the same, but not as Leila, who is an engineer in Checkout
 //   try: run, and answer --purpose "..."  the same, and these are the answers to what Pave asks
 //   try: run, and type some words         the same, and this is typed where the command shows nothing
@@ -133,7 +133,7 @@ const unknown = (list: Example[]) => list.flatMap(example => typed(example).flat
 const wrongLines = (list: Example[]) => list.flatMap(({ at, how, text }) => {
   const [, contract, app = 'refunds'] = /^lines of (\S+)(?: of (\S+))?$/.exec(how) ?? []
   if (!contract) return []
-  const [file, whole] = contract === 'app-file' ? fileOfApp(app) : ['org/teams/checkout.yaml', company['org/teams/checkout.yaml']!]
+  const [file, whole] = contract === 'app-file' ? fileOfApp(app) : ['company-org/teams/checkout.yaml', company['company-org/teams/checkout.yaml']!]
   return checkFile(file, stringify(together(parse(whole), parse(text)))).problems.map(({ message }: { message: string }) => `${at}: ${message}`)
 })
 

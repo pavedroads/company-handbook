@@ -1,5 +1,5 @@
 # 65 questions to ask any platform, and what we can answer today.
-# The page https://pavedroads.github.io/handbook/look-up/questions/ is made from this file, each time the site is built.
+# The page https://pavedroads.github.io/company-handbook/look-up/questions/ is made from this file, each time the site is built.
 #
 # An answer passes only when there is a test for it, and somebody saw that test pass. Then the day stands in `passed`.
 # Everything else says `passed: no`, also when it is built. A wrong yes is worse than an honest no.
@@ -44,14 +44,14 @@ topics:
 
 # The runs on GitHub in which somebody read the tests of 25 December, one for each repository. A newer green run may take the place of an older one.
 runs:
-  handbook: 51719220727
-  org: 51717213465
+  company-handbook: 51719220727
+  company-org: 51717213465
+  company-specs: 51716839062
   platform-agents: 51716617667
   platform-archetypes: 51718455541
   platform-cli: 51718651586
   security-guardrails: 51717159838
   security-scanning: 51716592249
-  specs: 51716839062
 
 questions:
 
@@ -138,7 +138,7 @@ questions:
     answer: Nine lines are enough for an app, such as its name, its team and what it is for. Every other key can wait, and has its place on one page.
     page: schemas/app-file/v1/index.md
     test: Nine lines are enough
-    in: specs/test/files.test.js
+    in: company-specs/test/files.test.js
     needs: [create]
     passed: 2026-12-25
 
@@ -211,7 +211,7 @@ questions:
     answer: Yes. Every command stands on one page, and a small program plays the platform, so nothing can break. A test types what our pages show, and compares the end.
     page: look-up/commands.md
     test: each command runs against the stand-in of Pave, and ends as the page says
-    in: handbook/test/examples.test.ts
+    in: company-handbook/test/examples.test.ts
     needs: [site, command]
     passed: 2026-12-25
 
@@ -229,7 +229,7 @@ questions:
     answer: Yes, a contract only grows. A check on each pull request names the line that takes something away. It does not notice yet when a limit gets tighter.
     page: schemas/index.md
     test: "as a program: it names the line that hurts, and ends with 3"
-    in: specs/test/older.test.js
+    in: company-specs/test/older.test.js
     needs: []
     passed: 2026-12-25
 
@@ -539,7 +539,7 @@ questions:
     answer: Yes. Each repository of ours has one line that names one team. The name of an app that is gone is never given again.
     page: look-up/repositories.md
     test: our own files have no mistake
-    in: org/test/files.test.ts
+    in: company-org/test/files.test.ts
     needs: [create]
     passed: 2026-12-25
 
@@ -548,7 +548,7 @@ questions:
     answer: A team decides what `app.yaml` can say, such as components, doors, sizes and goals. The rest is the same for all. A line about a port is refused, for example.
     page: decisions/03-one-file.md
     test: a word that has no place here gets no guess
-    in: specs/test/hints.test.js
+    in: company-specs/test/hints.test.js
     needs: [command]
     passed: 2026-12-25
 
@@ -631,7 +631,7 @@ questions:
     answer: We take the engine, the stores and the scanners from others, and build the thin layer that you touch. Each decision says what else we looked at, and what speaks against it.
     page: decisions/index.md
     test: no decision leaves one of the six out
-    in: handbook/test/decisions.test.ts
+    in: company-handbook/test/decisions.test.ts
     needs: []
     passed: 2026-12-25
 
@@ -648,7 +648,7 @@ questions:
     answer: A program compares GitHub with our list. A repository that nobody asked for turns it red, and Security hears of it.
     page: look-up/repositories.md
     test: A repository made with a click
-    in: org/test/repositories.test.ts
+    in: company-org/test/repositories.test.ts
     seen: On the real GitHub it found two trial repositories that had no line. Both are gone since then.
     needs: []
     passed: 2026-12-25

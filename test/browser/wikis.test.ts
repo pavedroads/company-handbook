@@ -16,7 +16,7 @@ before(async () => {
   browser = await start()
   if (!process.env.WORST) buildWorst(folder)
   pages = readdirSync(join(folder, 'site/teams'), { recursive: true, encoding: 'utf8' }).filter(file => file.endsWith('index.html')).map(file => `teams/${file.replace(/index\.html$/, '')}`);
-  ({ address: at, close } = await serve(join(folder, 'site'), '/handbook/'))
+  ({ address: at, close } = await serve(join(folder, 'site'), '/company-handbook/'))
 }, { timeout: 120_000 })
 after(async () => { await browser?.close(); close?.(); rmSync(mine, { recursive: true, force: true }) })
 

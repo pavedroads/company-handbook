@@ -9,7 +9,7 @@ import { attack } from './pages.ts'
 export function buildWorst(folder: string): string {
   const { folder: there, remove } = wikis(attack)
   try {
-    return execFileSync(process.execPath, ['site/build.ts'], { cwd: join(import.meta.dirname, '../..'), encoding: 'utf8', stdio: 'pipe', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, WIKIS: there, MADE: folder, SITE_URL: 'https://pavedroads.github.io/handbook/', GITHUB_ACTIONS: '', GITHUB_STEP_SUMMARY: '' } })
+    return execFileSync(process.execPath, ['site/build.ts'], { cwd: join(import.meta.dirname, '../..'), encoding: 'utf8', stdio: 'pipe', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, WIKIS: there, MADE: folder, SITE_URL: 'https://pavedroads.github.io/company-handbook/', GITHUB_ACTIONS: '', GITHUB_STEP_SUMMARY: '' } })
   } finally { remove() }
 }
 

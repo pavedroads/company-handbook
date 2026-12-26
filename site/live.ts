@@ -1,5 +1,5 @@
-// Asks the site that the world sees: every page, every link on it, and every file for programs, which has to be the one of specs, letter for letter.
-//   node site/live.ts https://pavedroads.github.io/handbook
+// Asks the site that the world sees: every page, every link on it, and every file for programs, which has to be the one of company-specs, letter for letter.
+//   node site/live.ts https://pavedroads.github.io/company-handbook
 import { fileURLToPath } from 'node:url'
 import { apiPage } from './api.ts'
 import { contractPages } from './contracts.ts'
@@ -47,7 +47,7 @@ export async function wrongAt(base: string, { strangers = true, waits, within }:
   await eachOf(files, async ([file, text]) => {
     const answer = await ask(at + file, ({ text: there }) => there === text, waits, within)
     if (answer.status !== 200) wrong.push(`${at}${file} answers ${answer.status || 'nothing'}`)
-    else if (answer.text !== text) wrong.push(`${at}${file} is not the file that specs has`)
+    else if (answer.text !== text) wrong.push(`${at}${file} is not the file that company-specs has`)
   })
   // Somebody else's site may be tired for an hour. Only "there is no such page" counts.
   if (strangers) await eachOf(away, async ([address, page]) => {
@@ -58,7 +58,7 @@ export async function wrongAt(base: string, { strangers = true, waits, within }:
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { asked, wrong, teams } = await wrongAt(process.argv[2] || 'https://pavedroads.github.io/handbook')
+  const { asked, wrong, teams } = await wrongAt(process.argv[2] || 'https://pavedroads.github.io/company-handbook')
   for (const line of teams) console.log(`${process.env.GITHUB_ACTIONS ? '::warning title=A link in a wiki leads nowhere::' : ''}${line.replaceAll('%', '%25')}`)
   console.log(wrong.length ? wrong.join('\n') : `${asked} addresses, and all of them are right`)
   if (wrong.length) process.exit(1)

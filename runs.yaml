@@ -145,7 +145,7 @@ messages:
 staff-door:
   what: The company sign-in in front of pages for our own people
   runs: 2026-12-25
-  seen: In a real browser Chloe opened a page of Settlement outside production, and Leila from Checkout read that it is not hers. The page never saw her call
+  seen: In a real browser Chloe opened a page of Settlement outside production, and Leila from Checkout read that it is for Settlement. The page never saw that call
 flood:
   what: A limit for calls from one address to one app, so that a flood stops at the door
   runs: 2026-12-25
@@ -183,9 +183,9 @@ portal:
   seen: An engineer signed in once and opened 20 pages, such as what waits, the lines, the figures and the cost of an app. Each stood there within four seconds
   words: [pave app open]
 alarms:
-  what: Alarms that open an issue for whoever is on call, when calls fail, no copy is ready, a page does not open, a message waits, a job did not end, no figures arrive, the list of blocked images can't be read or Pave is silent
+  what: Alarms that open an issue for whoever is on call, for example when calls fail, a page does not open, a message waits, or Pave is silent
   runs: 2026-12-25
-  seen: A program failed every call on purpose. 91 seconds later an issue stood on GitHub, with the two who are on call this week and the way to our page. Each of the seven others has opened one too, and every issue closed by itself. An alarm is an issue and nothing more. No phone rings, and nobody is woken
+  seen: "A program failed every call on purpose. 91 seconds later an issue stood on GitHub, with the two who are on call this week and the way to our page. Seven others have opened one too: no copy ready, a page that does not open, a message that waits, a job that did not end, no figures, and a silent Pave. The seventh says that the list of blocked images can't be read. Every issue closed by itself. An alarm is an issue and nothing more. No phone rings, and nobody is woken"
 more-alarms:
   what: The other alarms, such as slow calls, copies that stop or a blocked image that still runs
   runs: no

@@ -38,7 +38,7 @@ You need: `pave`, and a team in which you are engineer or approver.
     + cost about £14 a month
     ```
 
-    The app is called `gift-cards`. Only its repository has the longer name: [how repositories are called](https://pavedroads.github.io/handbook/look-up/repositories/#how-they-are-called).
+    The app is called `gift-cards`. Only its repository has the longer name: [how repositories are called](https://pavedroads.github.io/company-handbook/look-up/repositories/#how-they-are-called).
 
 4. Make it. Pave asks for the purpose, how much it matters, and what data it holds:
 

@@ -8,7 +8,7 @@ needs: [pave]
 
 # When Pave says no
 
-A good no says whose turn it is. Look at the [exit code](https://pavedroads.github.io/handbook/look-up/exit-codes/) first: it is the number at the end of the answer.
+A good no says whose turn it is. Look at the [exit code](https://pavedroads.github.io/company-handbook/look-up/exit-codes/) first: it is the number at the end of the answer.
 
 After every no but 9, nothing was made and nothing was changed. After a 9 the answer says what is done and what is not.
 

@@ -8,7 +8,7 @@ needs: [alarms, more-alarms]
 
 # Alarm: a timed run is missing
 
-**It says:** "The timed run people.yml ended as "failure" at 05:22." Or: "The run people of org has no good end."
+**It says:** "The timed run people.yml ended as "failure" at 05:22." Or: "The run people of company-org has no good end."
 
 Nobody is woken for this. The first one calls Platform in working hours. The second one is an issue in `platform-clusters`, after two hours without a good end.
 
@@ -23,13 +23,13 @@ Nobody is woken for this. The first one calls Platform in working hours. The sec
 
 | When, in London | What | Where |
 |---|---|---|
-| every hour | people, teams and repositories | `people.yml` in `org` |
-| every hour | GitHub's settings | `settings.yml` in `org` |
+| every hour | people, teams and repositories | `people.yml` in `company-org` |
+| every hour | GitHub's settings | `settings.yml` in `company-org` |
 | every hour | does anybody look from outside? | `nobody-looks.yml` in `security-guardrails` |
 | every hour, 17 minutes past | two things that the last check in production has to refuse | `last-check-test`, in the cluster |
 | 02:00 | our run records against their copy outside | inside Pave |
 | 03:00 | our copies of the images of others, when one is missing | `copy.yml` in `platform-images` |
-| 04:00 | this handbook is built again, and each page and link is asked for | `site.yml` in `handbook` |
+| 04:00 | this handbook is built again, and each page and link is asked for | `site.yml` in `company-handbook` |
 | 05:00 | Porthos, our scanner, looks at our images that run | `look.yml` in `security-scanning` |
 | 08:00 | what ends soon, such as an exception or a guest | inside Pave |
 | Mondays, 04:00 | the tasks that we try our agents with | `tests.yml` in `platform-agents` |

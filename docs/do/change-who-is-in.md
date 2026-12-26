@@ -8,7 +8,7 @@ needs: [people, leaving]
 
 # Somebody joins, moves, leaves or is away
 
-Who is in stands in one file for each team, in the repository [org](https://github.com/pavedroads/org). Every right follows from it.
+Who is in stands in one file for each team, in the repository [company-org](https://github.com/pavedroads/company-org). Every right follows from it.
 
 ## Somebody joins
 
