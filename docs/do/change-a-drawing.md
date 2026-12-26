@@ -32,7 +32,7 @@ With draw.io on your computer, one line does step 4: `drawio -x -f png -e -s 2 -
 
 The check of every pull request compares the picture with the drawing. It also sees when a box leads to a file that is gone. Some drawings promise to show everything on a list, such as each component in `app.yaml`. When the list grows and the drawing does not, the check names what is missing. [What it says, and what to do](https://github.com/pavedroads/platform-workflows/blob/main/docs/check.md#drawings) has each answer.
 
-**Not there yet:** this check counts in a repository once its `ci.yml` calls the next version of the shared build. Until then Platform runs it by hand.
+Our own repositories have this check since 26 December 2026. An app has it as soon as its `ci.yml` calls v1.4.0 of the shared build, or a newer one.
 
 ## You want a new one
 
