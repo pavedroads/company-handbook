@@ -49,4 +49,4 @@ Every step leaves something that you can read. Nobody has to guess what runs.
 
 ## In the demo
 
-All of this stands on one computer: two virtual machines, one with the three clusters and one for the yes. It is small on purpose, so that you can start it yourself. [platform-clusters](https://github.com/pavedroads/platform-clusters) says how.
+All of this stands on one computer: two virtual machines, one with the three clusters and one for the yes. It is small on purpose, so that you can start it yourself. [platform-clusters](https://github.com/pavedroads/platform-clusters) says how. For real customers we would spread it [over three zones](high-availability.md).

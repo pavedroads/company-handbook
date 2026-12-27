@@ -12,6 +12,10 @@ clusters:
   what: Three clusters with the engine OpenRiti, on one machine
   runs: 2026-12-25
   seen: 42 checks on clusters made from nothing, all of them well. Then we stopped parts of the platform on purpose, and the apps went on. Without one of the two machines of production nobody could finish a payment for ten minutes, but none was lost. When the machine under all three was restarted, nobody could pay for three and a half minutes, and nothing was taken twice. After the first restart one of the two machines of production was too full, and three programs that send figures did not come back by themselves. That is mended
+zones:
+  what: Three zones, each with its own network, so that one of them may go down
+  runs: no
+  so-far: A design. The demo runs on one computer
 steps:
   what: A new version gets 10, 50 and 100% of the calls, and goes back by itself when it fails
   runs: 2026-12-25

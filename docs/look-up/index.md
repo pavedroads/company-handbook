@@ -19,6 +19,7 @@ needs: []
 - [Where to write what](where-to-write-what.md)
 - [Repositories](https://pavedroads.github.io/company-handbook/look-up/repositories/): which one holds what, and how they are called
 - [Images](https://pavedroads.github.io/company-handbook/look-up/images/): what an app may stand on
+- [Three zones, part by part](three-zones.md): what the demo has, and what a real firm needs
 - [Contracts](https://pavedroads.github.io/company-handbook/schemas/): every key of every file, such as [app.yaml](https://pavedroads.github.io/company-handbook/schemas/app-file/v1/)
 - [The ten rules](../rules/index.md)
 - [Signed statements](https://pavedroads.github.io/company-handbook/evidence/): what the signature on an image says, and how to check it yourself
