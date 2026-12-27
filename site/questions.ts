@@ -95,6 +95,9 @@ export function questionsPage({ text, topics, runs, all }: Questions = readQuest
   const body = [
     '# 65 questions to ask any platform', '',
     'Would you trust your work to a platform? These questions help you to find out. We answer them for ours. To score your own, [take the list without our answers](#score-your-own-platform).', '',
+    '## Where did these questions come from?', '',
+    'They come from the private "Platform engineering guiding principles" of the owner of this organisation. It is a personal write-up, gathered throughout the years from various books, professional experience and course notes.', '',
+    '## What ours can answer today', '',
     `**${passed.length} of ${all.length} have passed.** The other ${open.length} count as no, and they come first.`, '',
     'A question passes only when there is a test for it, and somebody saw that test pass. An answer that nobody can check counts as no, also when the thing itself is built.', '',
     `- ${real.length} of the ${passed.length} we also saw for real, on the running platform or on GitHub.`,

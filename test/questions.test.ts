@@ -18,6 +18,7 @@ describe('65 questions, each with a test', () => {
   test('Priya wants to know where we stand', () => {
     const { body } = questionsPage().page, at = (words: string) => { const place = body.indexOf(words); assert.ok(place >= 0, `the page does not say "${words}"`); return place }
     assert.equal(passed.length + open.length, 65)
+    assert.ok(at('## ') === at('## Where did these questions come from?'), 'the first section says whose questions these are')
     const order = [`**${passed.length} of 65 have passed.**`, `## Not passed: ${open.length}`, `## Passed: ${passed.length}`, '## Score your own platform'].map(at)
     assert.deepEqual(order, order.toSorted((a, b) => a - b), 'how many have passed, then the others, then those that passed')
     for (const { id } of open) assert.ok(at(`#### ${id}. `) < order[2]!, `${id} counts as no, so it stands before those that passed`)
