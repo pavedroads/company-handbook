@@ -29,7 +29,7 @@ Between the invented people the rule runs as it would for real, played by progra
 
 ## What the demo can't show
 
-- **A second machine.** All clusters stand on one computer. If it burns, everything is gone. A real firm spreads production over three places.
+- **A second machine.** All clusters stand on one computer. If it burns, everything is gone. A real firm spreads production over three places, and [this is how we would do it](high-availability.md).
 - **Many customers.** We call our own apps to have some traffic.
 - **Whether a team likes it.** Only a team that did not build the platform can tell. Nobody has tried yet.
 - **An approved audit.** We name the points of PCI DSS that each rule comes from. No auditor has looked at it.

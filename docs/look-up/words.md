@@ -15,7 +15,8 @@ We use one word for one thing. If two words mean the same, a new colleague looks
 | **app** | what a team builds and answers for. One [repository](https://pavedroads.github.io/company-handbook/look-up/repositories/#how-they-are-called), one file `app.yaml` | service, system, project |
 | **component** | a part of an app that runs: an api, a web page, a worker, a job | microservice |
 | **resource** | what an app keeps: a database, a topic, files | dependency |
-| **environment** | development, staging or production | stage, account, zone |
+| **environment** | development, staging or production | stage, account |
+| **zone** | a place that can fail alone, with its own building, power and network. The demo has one, and [a real firm three](../understand/high-availability.md) | site, data centre |
 | **cell** | one app in one environment, with walls around it | namespace |
 | **path** | the ready-made, safe way to do something, with a promise | template, pipeline |
 | **archetype** | what a new app of one type is made from: its starter code, and the [type](https://pavedroads.github.io/company-handbook/look-up/types/) behind it | blueprint, boilerplate |

@@ -66,6 +66,7 @@
     - look-up/where-to-write-what.md
     - look-up/repositories.md
     - look-up/images.md
+    - look-up/three-zones.md
     - Contracts:
         - schemas/index.md
         - schemas/app-file/v1/index.md
@@ -88,6 +89,7 @@
     - understand/how-a-version-takes-over.md
     - understand/security-in-one-page.md
     - understand/when-something-is-down.md
+    - understand/high-availability.md
     - understand/agents.md
     - Decisions:
         - decisions/index.md

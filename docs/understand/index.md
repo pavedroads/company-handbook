@@ -18,5 +18,6 @@ These pages give reasons. They hold no steps, so nothing here has to be learned 
 - [How a new version takes over](how-a-version-takes-over.md)
 - [Security in one page](security-in-one-page.md): what an engineer has to know
 - [When something of ours is down](when-something-is-down.md)
+- [High availability over three zones](high-availability.md): how we would build it for a real firm
 - [How far an agent may go](agents.md)
 - [Decisions](../decisions/index.md): what we chose, and what we turned down

@@ -57,7 +57,7 @@ export function withNote(page: Page, things: Things, today = new Date().toISOStr
   const up = '../'.repeat(page.file.split('/').length - 1), not = page.saysItself ? [] : missing(needsOf(page, things), things), notes: string[] = []
   if (not.length) notes.push([
     '!!! warning "Not there yet"', '',
-    '    This page shows how it will be. Today this does not run yet:', '',
+    '    This page shows how it is meant to be. Today this does not run yet:', '',
     ...not.map(thing => `    - ${thing.what}`), '',
     `    [What runs today](${up}look-up/what-runs-today.md) has the whole list.`, ''
   ].join('\n'))

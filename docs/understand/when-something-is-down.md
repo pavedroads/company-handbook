@@ -68,7 +68,7 @@ We switched one of the two off, like a computer whose plug is pulled. Each app h
 
 103 customers gave up while they waited. 101 of their payments were still made or refused, each of them once. Two never arrived, so nothing was taken. Afterwards 3,627 payments stood in the café's own list, and none of them twice.
 
-**Not mended yet:** the living machine has no room for the programs of the other one. So a dead one has to be back within five minutes. And each database runs on one machine only. Its copies are there to bring it back, and not to go on without it.
+**Not mended yet:** the living machine has no room for the programs of the other one. So a dead one has to be back within five minutes. And each database runs on one machine only. Its copies are there to bring it back, and not to go on without it. [High availability over three zones](high-availability.md) shows what a real firm would have instead.
 
 ### Everything off, and on again
 
@@ -91,4 +91,4 @@ And who looks at the approval machine? A small program on GitHub. The machine le
 
 ## In the demo
 
-All parts stand on one computer, so they can also go down together. At work each of them has a place of its own.
+All parts stand on one computer, so they can also go down together. At work they would stand [in three zones](high-availability.md), and one of these may go down.
