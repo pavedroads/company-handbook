@@ -13,8 +13,8 @@ type At = { schema: Schema, file: string, whole: Schema }
 type Table = { title: string, about?: string, rows: string[], notes: string[] }
 
 /** Where the package of company-specs lies. */
-export const specs = dirname(fileURLToPath(import.meta.resolve('@pavedroads/company-specs')))
-const folder = join(specs, 'contracts')
+export const companySpecs = dirname(fileURLToPath(import.meta.resolve('@pavedroads/company-specs')))
+const folder = join(companySpecs, 'contracts')
 const read = (file: string): Schema => JSON.parse(readFileSync(file, 'utf8'))
 
 /** What each contract is called on its page, and why somebody opens it. A contract without a line here is refused, so none is forgotten. */
@@ -124,8 +124,8 @@ const show = ({ title, about, rows, notes }: Table, top: string) => [
 
 /** The tables of one schema, or of one part of it, below a heading. */
 export function tablesOf(file: string, part: string, heading: string): string[] {
-  const whole = read(join(specs, file))
-  return tablesOfSchema(whole, part, `## ${heading}`, join(specs, file))
+  const whole = read(join(companySpecs, file))
+  return tablesOfSchema(whole, part, `## ${heading}`, join(companySpecs, file))
 }
 
 /** The same for a schema that stands in no file of its own, such as one of Pave's API. */
@@ -137,7 +137,7 @@ export function tablesOfSchema(whole: Schema, part: string, heading: string, fil
 /** The first good file of each kind in the example company. */
 function examples(contract: string): [string, string][] {
   const found = new Map<string, [string, string]>()
-  for (const [file, text] of Object.entries(readCompany(join(specs, 'company')))) {
+  for (const [file, text] of Object.entries(readCompany(join(companySpecs, 'company')))) {
     const kind = kindOfPlace(file)?.kind
     if (!kind || found.has(kind)) continue
     const home = (words.kinds as Record<string, string>)[kind] ?? (file.startsWith('company-org/') ? 'company-org-lists' : file.startsWith('security-guardrails/') ? 'security-guardrails-lists' : 'platform-archetypes-lists')
@@ -148,7 +148,7 @@ function examples(contract: string): [string, string][] {
 
 /** The app.yaml of an app in the example company. Its folder has the name of the repository. */
 export function fileOfApp(app: string): [file: string, text: string] {
-  const found = Object.entries(readCompany(join(specs, 'company'))).find(([file]) => file.endsWith('/app.yaml') && appOf(file.split('/')[0]!) === app)
+  const found = Object.entries(readCompany(join(companySpecs, 'company'))).find(([file]) => file.endsWith('/app.yaml') && appOf(file.split('/')[0]!) === app)
   if (!found) throw new Error(`The example company in company-specs has no app called ${app}`)
   return found
 }

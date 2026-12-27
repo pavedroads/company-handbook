@@ -3,7 +3,7 @@ kind: do
 says: Your reader or approver is away. Who can help now.
 owner: platform
 look-again: 2027-06-25
-needs: [yes-page, people]
+needs: [approval-page, people]
 ---
 
 # Nobody is there to say yes

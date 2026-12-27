@@ -3,7 +3,7 @@ kind: understand
 says: "The build signs what it built, our scanner what it looked at, and the approval service what a person agreed to."
 owner: security
 look-again: 2027-06-24
-needs: [signatures, yes-page]
+needs: [signatures, approval-page]
 ---
 
 # Whoever saw it signs it

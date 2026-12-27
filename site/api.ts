@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { calls, description, examplesOf, follow, formOf, nameOfForm, type Call } from '@pavedroads/company-specs/api'
-import { cell, specs, tablesOfSchema } from './contracts.ts'
+import { cell, companySpecs, tablesOfSchema } from './contracts.ts'
 import type { Page } from './pages.ts'
 
 const who: Record<string, string> = {
@@ -28,7 +28,7 @@ function section(call: Call): string[] {
 const examplesIn = (examples: Record<string, { value?: unknown }> = {}) => Object.values(examples).map(({ value }) => value).filter(Boolean)
 
 export function apiPage(): { page: Page, files: Map<string, string> } {
-  const folder = join(specs, 'api'), files = new Map([['api/pave-v1.yaml', readFileSync(join(folder, 'pave-v1.yaml'), 'utf8')]])
+  const folder = join(companySpecs, 'api'), files = new Map([['api/pave-v1.yaml', readFileSync(join(folder, 'pave-v1.yaml'), 'utf8')]])
   for (const name of readdirSync(join(folder, 'examples'))) files.set(`api/examples/${name}`, readFileSync(join(folder, 'examples', name), 'utf8'))
   const { info, tags } = description, of = (tag: string) => calls.filter(({ operation }) => operation.tags?.includes(tag))
   const lost = calls.filter(({ operation }) => !tags.some(({ name }: { name: string }) => operation.tags?.includes(name)))

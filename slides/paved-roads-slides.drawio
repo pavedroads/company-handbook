@@ -7360,7 +7360,7 @@
     <mxCell id="repos-c59" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2QjUyQjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMTgiIGhlaWdodD0iMTEiIHg9IjMiIHk9IjExIiByeD0iMiIgcnk9IjIiIC8+IDxwYXRoIGQ9Ik03IDExVjdhNSA1IDAgMCAxIDEwIDB2NCIgLz48L3N2Zz4=;" vertex="1" parent="repos-c57">
      <mxGeometry x="294" y="7" width="22" height="22" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c60" value="rules, partners, approvals" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c57">
+    <mxCell id="repos-c60" value="rules, partners, approval service" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c57">
      <mxGeometry x="14" y="32" width="306" height="21.6" as="geometry" />
     </mxCell>
     <mxCell id="repos-c61" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;html=1;fillColor=#FFFFFF;strokeColor=#B0A0DC;strokeWidth=1.5;" vertex="1" parent="repos-c53">

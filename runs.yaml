@@ -109,9 +109,9 @@ release:
   what: Putting a version live with `pave`
   runs: 2026-12-25
   seen: An approver asked for the first version of an app, and agreed to it in a rehearsal. It ran in production after 2 minutes. Ten healthy minutes later every call went there
-  leans: [pave, yes-page]
+  leans: [pave, approval-page]
   words: [pave release promote, pave release status, pave release list]
-yes-page:
+approval-page:
   what: A yes from a real person, with a key of their own
   runs: no
   so-far: "The page works. In rehearsals programs said yes there for made-up people, with keys of their own, and what they agreed to was done. No real person has used a real key yet"
@@ -132,7 +132,7 @@ retire:
   what: Ending an app, or giving it to another team
   runs: no
   so-far: Tests end an app and move one, and refuse both while somebody still calls it. No real app has ended yet
-  leans: [pave, yes-page]
+  leans: [pave, approval-page]
   words: [pave app retire, pave app move, pave team retire]
 by-hand:
   what: Going back or stopping by hand, while Pave is silent
@@ -163,13 +163,13 @@ partners:
   what: Asking for a partner or an exception with `pave`
   runs: no
   so-far: Four teams asked for a partner with the command, and each got a number. The answer has to come from a real person of Security, and nobody has given one yet
-  leans: [pave, yes-page]
+  leans: [pave, approval-page]
   words: [pave partner request, pave exception request]
 look-inside:
   what: A look inside production, for one hour at most
   runs: 2026-12-25
   seen: Whoever was on call looked into the first live app for 5 minutes, after an approver had agreed in a rehearsal. A setting that could be a secret was hidden, each word that the look answered stands in the record, and the look ended by itself. At another look an issue told whoever was on call, 36 seconds after the yes
-  leans: [pave, yes-page]
+  leans: [pave, approval-page]
   words: [pave access request]
 secrets:
   what: Setting a secret with `pave`

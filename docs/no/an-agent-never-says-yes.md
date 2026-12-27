@@ -3,7 +3,7 @@ kind: do
 says: An agent asked for a yes, or tried to give one.
 owner: security
 look-again: 2027-06-25
-needs: [yes-page]
+needs: [approval-page]
 ---
 
 # An agent is never one of the two

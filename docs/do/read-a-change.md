@@ -3,7 +3,7 @@ kind: do
 says: How to read a change, give your yes, or ask for something else.
 owner: platform
 look-again: 2027-06-25
-needs: [test-copy, yes-page]
+needs: [test-copy, approval-page]
 ---
 
 # Read somebody else's change

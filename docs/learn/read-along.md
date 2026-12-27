@@ -3,7 +3,7 @@ kind: learn
 says: How somebody learns to read the changes of others, one change at a time.
 owner: platform
 look-again: 2027-06-25
-needs: [yes-page]
+needs: [approval-page]
 ---
 
 # Learn to read a change
