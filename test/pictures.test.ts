@@ -37,6 +37,6 @@ describe('What it looks like', () => {
     assert.throws(reads({ file: '' }), /it needs a file, or typed and answer/)
   })
   test('a picture that no page shows does not stay behind', () => {
-    assert.throws(() => picturesPart([good]), /No page shows docs\/pictures\/cafe-its-money\.webp/)
+    assert.throws(() => picturesPart([good]), /No page shows docs\/pictures\/approval-page\.webp/)
   })
 })
