@@ -6852,11 +6852,11 @@
     <mxCell id="gate-c60" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzYiIGhlaWdodD0iMTM2IiB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZCNTJCMCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDdWNWEyIDIgMCAwIDEgMi0yaDIiIC8+IDxwYXRoIGQ9Ik0xNyAzaDJhMiAyIDAgMCAxIDIgMnYyIiAvPiA8cGF0aCBkPSJNMjEgMTd2MmEyIDIgMCAwIDEtMiAyaC0yIiAvPiA8cGF0aCBkPSJNNyAyMUg1YTIgMiAwIDAgMS0yLTJ2LTIiIC8+IDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjMiIC8+IDxwYXRoIGQ9Im0xNiAxNi0xLjktMS45IiAvPjwvc3ZnPg==;" vertex="1" parent="gate-c59">
      <mxGeometry x="18" y="17" width="34" height="34" as="geometry" />
     </mxCell>
-    <mxCell id="gate-c61" value="porthos" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="gate-c59">
-     <mxGeometry x="72" y="6" width="96.2109" height="25.2" as="geometry" />
+    <mxCell id="gate-c61" value="security-scanning" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Courier New;fontSize=21;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="gate-c59">
+     <mxGeometry x="72" y="6" width="222.227" height="25.2" as="geometry" />
     </mxCell>
-    <mxCell id="gate-c62" value="our scanner: ready, or what is wrong" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="gate-c59">
-     <mxGeometry x="174.211" y="7" width="357.789" height="22.8" as="geometry" />
+    <mxCell id="gate-c62" value="Porthos: ready, or not" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="gate-c59">
+     <mxGeometry x="300.227" y="7" width="231.773" height="22.8" as="geometry" />
     </mxCell>
     <mxCell id="gate-c63" value="It writes findings, never code." style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#594C80;fontStyle=0;spacing=0;" vertex="1" parent="gate-c59">
      <mxGeometry x="72" y="35" width="460" height="22.8" as="geometry" />
@@ -16637,7 +16637,7 @@
     <mxCell id="tokens-c46" value="GitHub's proof of this one workflow" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="490" y="376" width="456" height="46" as="geometry" />
     </mxCell>
-    <mxCell id="tokens-c47" value="a token of &lt;b&gt;porthos&lt;/b&gt;: findings, never code" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="1">
+    <mxCell id="tokens-c47" value="a token of &lt;b&gt;security-scanning&lt;/b&gt;: findings, never code" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="1">
      <mxGeometry x="958" y="376" width="436" height="46" as="geometry" />
     </mxCell>
     <mxCell id="tokens-c48" value="an hour" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="1">

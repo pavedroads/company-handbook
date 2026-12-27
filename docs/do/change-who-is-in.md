@@ -16,8 +16,8 @@ Who is in stands in one file for each team, in the repository [company-org](http
 
 In a real team it goes like this:
 
-1. The new person signs in once with their GitHub account. That proves the number of the account, and opens nothing.
-2. An approver of the team asks:
+1. Ask the new person, on a call, what their GitHub account is called. They may sign in once with it already. That opens nothing, and the page says so.
+2. An approver of the team asks. Pave takes the number of the account from GitHub, by the name that you type:
 
     <!-- try: run -->
     ```console

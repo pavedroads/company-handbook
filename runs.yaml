@@ -153,7 +153,7 @@ flood:
 people:
   what: Joining, moving, leaving and being away with one command
   runs: no
-  so-far: Our five teams on GitHub were made from the files that this command changes. Nobody has joined, moved or left with it yet
+  so-far: Our five teams on GitHub were made from the files that this command changes. Nobody has joined, moved or left with it yet. Somebody new can sign in once before they have a line, but Pave does not ask the sign-in about it yet
   words: [pave team create, pave team add, pave team move, pave team remove, pave team away, pave team status]
 leaving:
   what: No line in a team's file any more, so no way in anywhere
