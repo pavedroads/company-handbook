@@ -8,7 +8,7 @@ needs: [release]
 
 # The way of a change
 
-![A change goes from the laptop through a pull request and the shared build into development, then staging, then a yes, then production. A line below shows how it goes back.](../drawings/change.svg){ .wide }
+![A change goes from the laptop through a pull request and the shared build into development, then staging, then a yes, then production. The last box says how it goes back.](../drawings/change.svg){ .wide }
 
 | Step | Who or what looks | How long |
 |---|---|---|

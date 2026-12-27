@@ -3,7 +3,7 @@ kind: look-up
 says: One word for one thing. What we say, what we mean, and what we do not say.
 owner: platform
 look-again: 2027-06-25
-needs: [signatures, yes-page]
+needs: [signatures, approval-page]
 ---
 
 # Our words
@@ -26,6 +26,7 @@ We use one word for one thing. If two words mean the same, a new colleague looks
 | **promote** | ask for production | deploy, ship to prod |
 | **go back** | take the calls back to a version that ran healthy | revert, for a running version |
 | **yes** | what a second person gives on our own page, with their key | sign-off |
+| **approval page** | where a person says yes. The program behind it is the **approval service**, and it runs on a computer of its own, the **approval machine** | |
 | **permit** | the signature behind a yes. Production starts nothing without it | |
 | **build record** | the signature that says who built an image, and from what | provenance, attestation |
 | **parts list** | everything that is inside an image | SBOM |

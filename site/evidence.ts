@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { words } from '@pavedroads/company-specs'
-import { specs, tablesOf } from './contracts.ts'
+import { companySpecs, tablesOf } from './contracts.ts'
 import type { Page } from './pages.ts'
 
 type Statement = {
@@ -20,7 +20,7 @@ const shared = '[our shared build](https://github.com/pavedroads/platform-workfl
 const statements: Record<string, Statement> = {
   'build-record': {
     title: 'The build record', says: 'Who built this image, from which code, and when.', needs: ['create'],
-    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Our scanner, before it looks. The approval page. Each cluster at every start'],
+    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Our scanner, before it looks. The approval service. Each cluster at every start'],
     more: [
       '## What stands in it', '', 'The form is not ours. It is [SLSA provenance](https://slsa.dev/spec/v1.1/provenance), and GitHub writes it. We read four things:', '',
       '| We read | It has to be |', '|---|---|', '| the image | exactly this one, by its digest |', '| the repository | [the one of this app](../../../look-up/repositories.md#how-they-are-called) |', '| the branch | `main`, for staging and production |', '| the workflow that signed | our shared build, in a version that stands on [the list](https://github.com/pavedroads/security-guardrails/blob/main/build-versions.yaml) |', '',
@@ -46,12 +46,12 @@ const statements: Record<string, Statement> = {
   },
   ready: {
     title: 'Ready', says: 'Our scanner looked at this image, and nothing stops a release.', needs: ['scanner'],
-    facts: ['the workflow [`look.yml` in security-scanning](https://github.com/pavedroads/security-scanning/blob/main/.github/workflows/look.yml). When the scanner does not answer, two named people, one of them from Security', 'at GitHub, with the repository security-scanning', '48 hours, because new flaws become known every day', 'Pave when you ask for production, and the page when somebody says yes. Never a cluster when it starts a program: what runs keeps running'],
+    facts: ['the workflow [`look.yml` in security-scanning](https://github.com/pavedroads/security-scanning/blob/main/.github/workflows/look.yml). When the scanner does not answer, two named people, one of them from Security', 'at GitHub, with the repository security-scanning', '48 hours, because new flaws become known every day', 'Pave when you ask for production, and the approval service when somebody says yes. Never a cluster when it starts a program: what runs keeps running'],
     parts: [['What stands in it', '']], examples: [['Example', 'ready'], ['Example: with an exception', 'ready-with-an-exception'], ['Example: nobody looked, and two people stood in', 'ready-nobody-looked']],
     more: ['It never lists an open flaw. Anybody can read it, and the wrong people would read it first.', '', 'You read that it is missing or too old? [What to do now](../../../no/nobody-looked-at-it.md).', '']
   },
   permit: {
-    title: 'The permit', says: 'A person agreed that this may be in this place.', needs: ['yes-page'],
+    title: 'The permit', says: 'A person agreed that this may be in this place.', needs: ['approval-page'],
     facts: ['the approval machine, after a person touched their key. Its signing key never leaves it', 'beside the image, in our own registry', 'an app: until the next version. A look inside: 60 minutes. A secret: 10 minutes', 'the production cluster, at every start, also without the internet'],
     parts: [['For an app', 'app'], ['For a package of the clusters', 'package'], ['For a look inside', 'look'], ['For a new secret', 'secret']],
     examples: [['Example: an app', 'permit-app'], ['Example: while Pave was down, so two people said yes', 'permit-app-while-pave-was-down'], ['Example: a look inside', 'permit-look'], ['Example: a new secret', 'permit-secret'], ['Example: a package of the clusters', 'permit-package']],
@@ -69,7 +69,7 @@ function page(name: string, { title, says, needs, facts, parts = [], examples = 
     '| You may ask | The answer |', '|---|---|', `| Who signs it | ${signs} |`, `| Where it lies | ${lies} |`, `| How long it counts | ${counts} |`, `| Who asks for it | ${asks} |`, `| Its type | \`${types[name]}\` |`, '',
     ...more.slice(0, parts.length ? 2 : more.length),
     ...parts.flatMap(([heading, place]) => tablesOf(schema, place, heading)),
-    ...examples.flatMap(([heading, file]) => [`## ${heading} { data-search-exclude }`, '', '```json', readFileSync(join(specs, `contracts/evidence/v1/examples/${file}.json`), 'utf8').trimEnd(), '```', '']),
+    ...examples.flatMap(([heading, file]) => [`## ${heading} { data-search-exclude }`, '', '```json', readFileSync(join(companySpecs, `contracts/evidence/v1/examples/${file}.json`), 'utf8').trimEnd(), '```', '']),
     ...(parts.length ? more.slice(2) : []),
     ...(parts.length ? ['## For programs', '', `The same as JSON Schema: [${name}.schema.json](../../../schemas/evidence/v1/${name}.schema.json). [company-specs](https://github.com/pavedroads/company-specs) also has a function that says why a statement does not count.`, ''] : [])
   ]

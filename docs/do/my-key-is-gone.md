@@ -3,7 +3,7 @@ kind: do
 says: Your second factor is lost, stolen or new. What to do, in order.
 owner: security
 look-again: 2027-03-25
-needs: [yes-page]
+needs: [approval-page]
 ---
 
 # My key is gone

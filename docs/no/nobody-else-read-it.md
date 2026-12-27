@@ -3,7 +3,7 @@ kind: do
 says: A second person has to read a change before it goes on.
 owner: platform
 look-again: 2027-06-25
-needs: [yes-page]
+needs: [approval-page]
 ---
 
 # Nobody else has read it yet

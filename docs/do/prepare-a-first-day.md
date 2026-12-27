@@ -3,7 +3,7 @@ kind: do
 says: What a lead does in the week before, so that nothing waits on the first morning.
 owner: platform
 look-again: 2027-03-25
-needs: [people, yes-page, boards]
+needs: [people, approval-page, boards]
 ---
 
 # Prepare somebody's first day

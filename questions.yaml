@@ -451,7 +451,7 @@ questions:
 
   F8:
     question: When a rule changes, how do you know that it holds everywhere, and what now breaks it?
-    answer: A rule stands in one file, and our scanner and the approval page read their limits from it. We can't list yet what would break a new one.
+    answer: A rule stands in one file, and our scanner and the approval service read their limits from it. We can't list yet what would break a new one.
     page: rules/index.md
     test: One limit changes in its file. Every check uses it from the same day on, and a list names the apps that break it.
     passed: no

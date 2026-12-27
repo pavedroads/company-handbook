@@ -94,9 +94,9 @@ async function lastSeen(team: string, facts: Pick<Wiki, 'title' | 'purpose' | 'e
 
 /** Every wiki that company-org names. WIKIS leads a test to a folder with other ones, and with other files of company-org. */
 export async function readWikis(site: string, notes: Note[], source: Source = 'git', from = process.env.WIKIS): Promise<Wiki[]> {
-  const org = from && existsSync(join(from, 'company-org.json')) ? JSON.parse(readFileSync(join(from, 'company-org.json'), 'utf8')) as Record<string, string> : await onMain('company-org'), list = parse(org['repositories.yaml']!) as Record<string, string | { team: string, retired?: string }>
+  const companyOrg = from && existsSync(join(from, 'company-org.json')) ? JSON.parse(readFileSync(join(from, 'company-org.json'), 'utf8')) as Record<string, string> : await onMain('company-org'), list = parse(companyOrg['repositories.yaml']!) as Record<string, string | { team: string, retired?: string }>
   const wikis = await Promise.all(Object.entries(list).filter(([name]) => name.startsWith('team-')).map(async ([name, line]) => {
-    const team = name.slice(5), file = org[`teams/${team}.yaml`], title = `${team[0]!.toUpperCase()}${team.slice(1)}`
+    const team = name.slice(5), file = companyOrg[`teams/${team}.yaml`], title = `${team[0]!.toUpperCase()}${team.slice(1)}`
     const facts = { title, purpose: file ? String(parse(file).purpose) : 'This team has ended', ...(typeof line === 'object' && line.retired && { ended: String(line.retired) }) }
     try { if (source !== 'git') throw new Error('not from Git this time'); return await readWiki(team, facts, from ? join(from, `${name}.git`) : `${github}/${name}.git`) } catch {
       try {

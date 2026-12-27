@@ -85,7 +85,7 @@ function addresses(): Page {
   const all = Object.entries(words.addresses) as [string, { what: string, closed?: true }][]
   const row = ([name, { what, closed }]: typeof all[number]) => [code(`http://${name ? `${name}.` : ''}${words.address}`), `${what}${closed ? '. Nothing answers there yet: it opens only once a sign-in stands before it' : ''}`]
   return {
-    file: 'look-up/addresses.md', kind: 'look-up', title: 'Addresses', says: 'Every address of the demo. They all lead to one computer.', needs: ['portal', 'yes-page', 'create'], madeFrom: { repository: 'company-specs', file: 'words.js' },
+    file: 'look-up/addresses.md', kind: 'look-up', title: 'Addresses', says: 'Every address of the demo. They all lead to one computer.', needs: ['portal', 'approval-page', 'create'], madeFrom: { repository: 'company-specs', file: 'words.js' },
     body: ['# Addresses', '', `All pages of the demo stand on one computer, behind one door: ${code(words.address)}. A name that ends with \`.localhost\` always leads to the computer in front of you. So these links work on the machine of the demo only, or while you are connected to it.`, '',
       '## Your apps', '', ...table(['Address', 'What is there'], all.filter(([name]) => name.startsWith('<')).map(row)), 'An app without a page for the public has no address outside. `pave app open` knows where to go.', '',
       '## Ours', '', ...table(['Address', 'What is there'], all.filter(([name]) => people.has(name)).map(row)), 'The approval page is the only one that ever asks for your key.', '',
