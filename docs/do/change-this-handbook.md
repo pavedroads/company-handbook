@@ -52,10 +52,11 @@ A page with something else in it keeps its last good version, and everything els
 ## You want to change the slides
 
 1. Open `slides/paved-roads-slides.drawio` in [draw.io](https://www.drawio.com), and change it. Save it unpacked, so that others can read your change.
-2. Export all pages as a PDF over `slides/paved-roads-slides.pdf`. A check compares the two, word for word.
-3. Mend what we say to that slide in `slides/words.md`.
+2. Mend what we say to that slide in `slides/words.md`. The bold words there are the title of the slide.
+3. Export all pages as a PDF over `slides/paved-roads-slides.pdf`.
+4. Run `npm run slides`. draw.io leaves out the title of the PDF, its outline, and every link from one slide to another. This puts them in.
 
-**Not there yet:** a plain export loses the title of the PDF, its outline, and every link from one slide to another. A check finds that, and no program here puts them back. Say so in your pull request. The check stays red until we have put them back.
+A check compares the drawing with the PDF, word for word, and finds a PDF without these links.
 
 A file whose properties name a person, an address or a folder is refused.
 
