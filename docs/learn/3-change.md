@@ -68,7 +68,7 @@ So far your app answers one question: what it is. Teach it to greet.
 $ pave app check
 ```
 
-This is the same check that runs on the pull request, so you learn here what would be refused there. It takes seconds.
+The pull request checks `app.yaml` by the same rules, so you learn here what it would refuse. It takes seconds.
 
 Try a mistake too. Write `tier: lo` in place of `tier: low`, and check again:
 

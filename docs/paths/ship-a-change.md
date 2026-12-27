@@ -12,7 +12,7 @@ needs: [create, test-copy, release, rollback]
 
 You need: a change in the repository of your app.
 
-1. Check it at your desk. The pull request runs the same check:
+1. Check it at your desk. It reads `app.yaml` by the same rules as the pull request:
 
     <!-- try: read, because it compares with the apps on GitHub -->
     ```console

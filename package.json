@@ -11,6 +11,7 @@
   "scripts": {
     "tools": "python3 -m venv .venv && .venv/bin/pip install --quiet --disable-pip-version-check --require-hashes --no-deps --only-binary :all: -r requirements.txt",
     "drawings": "node drawings/write.ts",
+    "slides": ".venv/bin/python -I site/finish-slides.py slides/paved-roads-slides.pdf",
     "make": "node site/make.ts",
     "build": "node site/build.ts",
     "serve": "node site/serve.ts",

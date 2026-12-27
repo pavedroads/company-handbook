@@ -1,11 +1,11 @@
 // The slides: every one is on the page with its words, the PDF belongs to the drawing, and no file says who made it.
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { copyFileSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, describe, test } from 'node:test'
-import { insideOf, privateIn } from '../site/properties.ts'
+import { insideOf, look, privateIn } from '../site/properties.ts'
 import { lostIn, readSlides, slideFiles, slidesPage, wordsOf } from '../site/slides.ts'
 
 const root = join(import.meta.dirname, '..'), slides = join(root, 'slides/paved-roads-slides')
@@ -49,6 +49,29 @@ describe('The files belong together', () => {
     assert.deepEqual(lostIn({ ...pdf, said: [['Title', 'export3.html']], outline: [], leads: all.map(() => []) }, all), ['the title', 'the outline', 'the links from one slide to another'])
     assert.deepEqual(lostIn({ ...pdf, outline: pdf.outline!.filter(page => page !== 7) }, all), ['the outline'])
     assert.deepEqual(lostIn({ ...pdf, leads: pdf.leads!.with(1, []) }, all), ['the links from one slide to another'])
+  })
+  test('`npm run slides` puts all of that into a plain export, and may run again', () => {
+    const folder = mkdtempSync(join(tmpdir(), 'handbook-slides-')), pdf = join(folder, 'paved-roads-slides.pdf'), inside = () => insideOf([pdf]).get(pdf)!
+    try {
+      for (const file of ['paved-roads-slides.drawio', 'paved-roads-slides.pdf', 'words.md']) copyFileSync(join(root, 'slides', file), join(folder, file))
+      // As draw.io gives it: no title, no outline, and only the links that leave the slides.
+      const plain = ['import sys', 'from pypdf import PdfReader, PdfWriter', 'from pypdf.generic import ArrayObject, NameObject', 'made = PdfWriter()', 'made.append(PdfReader(sys.argv[1]), import_outline=False)',
+        'for page in made.pages: page[NameObject("/Annots")] = ArrayObject(note for note in page.get("/Annots") or [] if "/URI" in note.get_object().get("/A", {}))', 'made.write(sys.argv[1])'].join('\n')
+      execFileSync(join(root, '.venv/bin/python'), ['-I', '-c', plain, pdf])
+      assert.deepEqual(lostIn(inside(), all), ['the title', 'the outline', 'the links from one slide to another'])
+      const sorted = (leads: number[][] = []) => leads.map(some => some.toSorted((a, b) => a - b)), ours = insideOf([`${slides}.pdf`]).get(`${slides}.pdf`)!
+      for (const time of ['first', 'second']) {
+        look('finish-slides.py', [pdf])
+        const now = inside()
+        assert.deepEqual(lostIn(now, all), [], `the ${time} time`)
+        assert.deepEqual(sorted(now.leads), sorted(ours.leads), `the ${time} time`)
+        assert.deepEqual(now.outline, ours.outline)
+      }
+      // A slide that names another one leads there.
+      assert.deepEqual(all.flatMap((lines, i) => lines.flatMap(line => [...line.matchAll(/\bslide (\d+)/gi)]).filter(([, to]) => !ours.leads![i]!.includes(Number(to)))), [])
+      writeFileSync(join(folder, 'words.md'), readFileSync(join(folder, 'words.md'), 'utf8').replace(/\n64\. .*/, ''))
+      assert.throws(() => look('finish-slides.py', [pdf]), /63 slides in words\.md, 64 in the drawing and 64 in the PDF/)
+    } finally { rmSync(folder, { recursive: true }) }
   })
   test('a slide without its line in words.md is refused', () => {
     assert.throws(() => readSlides('## Part\n\n1. **One.** Text.\n', '<diagram id="a"></diagram><diagram id="b"></diagram>'), /words for 1 slides, and the drawing has 2 pages/)
