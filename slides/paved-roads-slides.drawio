@@ -5960,7 +5960,7 @@
     <mxCell id="clusters-c102" value="merchant-app" style="rounded=1;absoluteArcSize=1;arcSize=12;html=1;whiteSpace=nowrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;fontFamily=Helvetica;fontSize=17;fontStyle=0;fontColor=#172235;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="clusters-c96">
      <mxGeometry x="361.213" y="38" width="124.895" height="32" as="geometry" />
     </mxCell>
-    <mxCell id="clusters-c103" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Before it starts:&lt;/b&gt; the cluster checks. No signed yes, no start.&lt;br&gt;&lt;b&gt;One cell, one namespace:&lt;/b&gt; closed, own quota, own secrets.&lt;br&gt;&lt;b&gt;Between cells:&lt;/b&gt; encrypted. Each call shows a signed pass.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="clusters-c96">
+    <mxCell id="clusters-c103" value="&lt;div style=&quot;line-height:1.3&quot;&gt;&lt;b&gt;Before it starts:&lt;/b&gt; the cluster checks. No permit, no start.&lt;br&gt;&lt;b&gt;One cell, one namespace:&lt;/b&gt; closed, own quota, own secrets.&lt;br&gt;&lt;b&gt;Between cells:&lt;/b&gt; encrypted. Each call shows a signed pass.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="clusters-c96">
      <mxGeometry x="12" y="80" width="490" height="70.2" as="geometry" />
     </mxCell>
     <mxCell id="clusters-w104" value="" edge="1" parent="1" source="clusters-dp0" target="clusters-plat" style="edgeStyle=none;rounded=1;arcSize=14;html=1;jumpStyle=arc;jumpSize=14;endArrow=block;endFill=1;endSize=7;startArrow=none;startFill=1;startSize=7;strokeColor=#2F6FB0;strokeWidth=3.5;exitX=0.3138888888888889;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.15353260869565216;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -7447,7 +7447,7 @@
     <mxCell id="repos-c88" value="what a business sees" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="repos-c86">
      <mxGeometry x="14" y="32" width="306" height="21.6" as="geometry" />
     </mxCell>
-    <mxCell id="repos-c89" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;b&gt;company-&lt;/b&gt;, &lt;b&gt;platform-&lt;/b&gt;, &lt;b&gt;security-&lt;/b&gt;,&lt;br&gt;&lt;b&gt;product-&lt;/b&gt;, &lt;b&gt;team-&lt;/b&gt;: the front says&lt;br&gt;whose it is. An app&#39;s also says its type.&lt;br&gt;One more is there for practice:&lt;br&gt;product-api-practice-letters.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#3A6156;fontStyle=0;spacing=0;" vertex="1" parent="repos-c70">
+    <mxCell id="repos-c89" value="&lt;div style=&quot;line-height:1.22&quot;&gt;&lt;b&gt;company-&lt;/b&gt;, &lt;b&gt;platform-&lt;/b&gt;, &lt;b&gt;security-&lt;/b&gt;,&lt;br&gt;&lt;b&gt;product-&lt;/b&gt;, &lt;b&gt;team-&lt;/b&gt;: the front says&lt;br&gt;whose it is, and for an app its type.&lt;br&gt;One more is there for practice:&lt;br&gt;product-api-practice-letters.&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#3A6156;fontStyle=0;spacing=0;" vertex="1" parent="repos-c70">
      <mxGeometry x="18" y="393" width="324" height="109.8" as="geometry" />
     </mxCell>
     <mxCell id="repos-c90" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;" vertex="1" parent="1">
@@ -10777,7 +10777,7 @@
     <mxCell id="teamcare-c88" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgNiA5IDE3bC01LTUiIC8+PC9zdmc+;" vertex="1" parent="teamcare-c85">
      <mxGeometry x="20" y="47" width="20" height="20" as="geometry" />
     </mxCell>
-    <mxCell id="teamcare-c89" value="&lt;b&gt;Write&lt;/b&gt; for the team. &lt;b&gt;Admin&lt;/b&gt; only for our app, which never deletes." style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="teamcare-c85">
+    <mxCell id="teamcare-c89" value="&lt;b&gt;Write&lt;/b&gt; for the team. &lt;b&gt;Admin&lt;/b&gt; only for two Apps, which never delete." style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=18;fontColor=#172235;fontStyle=0;spacing=0;" vertex="1" parent="teamcare-c85">
      <mxGeometry x="50" y="46" width="536" height="21.6" as="geometry" />
     </mxCell>
     <mxCell id="teamcare-c90" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgNiA5IDE3bC01LTUiIC8+PC9zdmc+;" vertex="1" parent="teamcare-c85">
@@ -13046,10 +13046,10 @@
      <mxGeometry x="190" y="331" width="129.035" height="24" as="geometry" />
     </mxCell>
     <mxCell id="accepted-c52" value="" style="rounded=1;absoluteArcSize=1;arcSize=8;html=1;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;" vertex="1" parent="1">
-     <mxGeometry x="485.32" y="344" width="204" height="32" as="geometry" />
+     <mxGeometry x="485.32" y="344" width="224" height="32" as="geometry" />
     </mxCell>
-    <mxCell id="accepted-c53" value="approval page: permit" style="text;html=1;whiteSpace=wrap;overflow=visible;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=17;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="accepted-c52">
-     <mxGeometry x="4" y="0" width="192" height="32" as="geometry" />
+    <mxCell id="accepted-c53" value="approval service: permit" style="text;html=1;whiteSpace=wrap;overflow=visible;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=17;fontColor=#4B3785;fontStyle=1;spacing=0;" vertex="1" parent="accepted-c52">
+     <mxGeometry x="4" y="0" width="216" height="32" as="geometry" />
     </mxCell>
     <mxCell id="accepted-l54" value="" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=7;startArrow=none;strokeColor=#D4A017;strokeWidth=3.5;">
      <mxGeometry relative="1" as="geometry">
@@ -14490,7 +14490,7 @@
       <mxPoint x="1084" y="626" as="targetPoint" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="signs-c70" value="&lt;div style=&quot;line-height:1.14&quot;&gt;the scanner is down&lt;br&gt;since day one&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="signs-c58">
+    <mxCell id="signs-c70" value="&lt;div style=&quot;line-height:1.14&quot;&gt;the scanner has been&lt;br&gt;down since day one&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#172235;fontStyle=1;spacing=0;" vertex="1" parent="signs-c58">
      <mxGeometry x="18" y="230" width="236" height="56" as="geometry" />
     </mxCell>
     <mxCell id="signs-c71" value="&lt;div style=&quot;line-height:1.14&quot;&gt;all runs on. A new version needs&lt;br&gt;two people, one from Security&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=19;fontColor=#4A5868;fontStyle=0;spacing=0;" vertex="1" parent="signs-c58">
