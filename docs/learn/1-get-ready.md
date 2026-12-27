@@ -27,7 +27,7 @@ You only visit? None of our platforms answers on the internet, so nobody can sig
 $ pave login
 ```
 
-Your browser opens. Sign in with the account that your team knows. You see your name, your team and how long the sign-in lasts:
+Your browser opens. Sign in with the account that your team knows. The first time, GitHub asks whether you authorize `pavedroads-sign-in`. It has no right, so all it learns is who you are. Then you make a passkey, which asks for your finger, your face or a PIN. You see your name, your team and how long the sign-in lasts:
 
 <!-- try: shown, because the name and the hour are yours -->
 ```text
