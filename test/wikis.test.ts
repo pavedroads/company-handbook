@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, describe, test } from 'node:test'
+import { robots } from '@pavedroads/specs/words'
 import { parse } from 'yaml'
 import type { Page } from '../site/pages.ts'
 import { serve } from '../site/serve.ts'
@@ -170,13 +171,14 @@ describe('While GitHub does not answer', () => {
 })
 
 test('the job that reads the wikis may change nothing and gets no secret, and another job publishes', () => {
-  const { permissions, jobs } = parse(readFileSync(join(root, '.github/workflows/site.yml'), 'utf8')) as { permissions: object, jobs: Record<string, { permissions: Record<string, string>, steps: { uses?: string, with?: Record<string, unknown> }[] }> }
+  const { permissions, jobs } = parse(readFileSync(join(root, '.github/workflows/site.yml'), 'utf8')) as { permissions: object, jobs: Record<string, { if?: string, permissions: Record<string, string>, steps: { uses?: string, with?: Record<string, unknown> }[] }> }
   assert.deepEqual(permissions, {})
   assert.deepEqual([...new Set(Object.values(jobs.build!.permissions))], ['read'])
   assert.doesNotMatch(JSON.stringify(jobs.build), /secrets\.|github\.token|GITHUB_TOKEN/)
   assert.equal(jobs.build!.steps.find(({ uses }) => uses?.startsWith('actions/checkout@'))!.with!['persist-credentials'], false)
   assert.deepEqual(Object.keys(jobs).filter(name => jobs[name]!.permissions.pages === 'write'), ['publish'])
   assert.ok(jobs.publish!.steps.every(({ uses }) => uses?.startsWith('actions/deploy-pages@')), 'and that one runs nothing of ours')
+  assert.equal(jobs.build!.if, `github.event_name != 'repository_dispatch' || github.event.sender.id == ${robots.pave}`, 'a call counts from Pave only, by the number that all our programs know it by')
 })
 
 test("Somebody has Ben's account", { timeout: 180_000 }, () => {
