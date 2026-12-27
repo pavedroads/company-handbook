@@ -12,7 +12,7 @@ needs: [signatures, custom, dependabot]
 
 ## Why
 
-Everything in the base runs with your app, and you never see it. So we use a few bases. Somebody has looked at who makes them, and Porthos, our scanner, looks at them every day.
+Everything in the base runs with your app, and you never see it. So we use a few bases. Somebody has looked at who makes them, and our scanner looks at them every day.
 
 ## When it says no
 

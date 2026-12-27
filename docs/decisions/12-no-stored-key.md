@@ -10,7 +10,7 @@ needs: []
 
 ## What we do
 
-No workflow has a stored key. It proves who it is, and GitHub gives it a right that ends within the hour. Only Pave and `pave-approval` have a key for GitHub, and it lies in a key service that signs and never shows it. Our sign-in shows GitHub a secret too. The App behind it has no right, so that secret opens nothing there.
+No workflow has a stored key. It proves who it is, and GitHub gives it a right that ends within the hour. Only Pave and the approval service have a key for GitHub, and it lies in a key service that signs and never shows it. Our sign-in shows GitHub a secret too. The App behind it has no right, so that secret opens nothing there.
 
 ## Why
 

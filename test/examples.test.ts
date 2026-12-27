@@ -16,8 +16,8 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, test } from 'node:test'
 import { fileURLToPath } from 'node:url'
-import { checkFile, readCompany } from '@pavedroads/specs'
-import { StandIn } from '@pavedroads/specs/stand-in'
+import { checkFile, readCompany } from '@pavedroads/company-specs'
+import { StandIn } from '@pavedroads/company-specs/stand-in'
 import { parse, stringify } from 'yaml'
 import { fileOfApp } from '../site/contracts.ts'
 import { commandList } from '../site/lists.ts'
@@ -26,7 +26,7 @@ import { readPages } from '../site/pages.ts'
 import { examplesOf, type Example } from './examples.ts'
 
 const forms = /^(run(, as [a-z-]+)?(, and answer --.+|, and type .+|, exit \d+)?|printed by Pave, with \S+ in place of \S+|read, because .+|app check, with \S+ in place of \S+|lines of (app-file( of \S+)?|team-file)|shown, because .+|run in the app(, and the last one fails)?|written (at the end of \S+|into \S+, (above|in place of) .+)|the app answers at \S+|pave app check answers, with .+ in place of .+)$/
-const company: Record<string, string> = readCompany(fileURLToPath(new URL('company', import.meta.resolve('@pavedroads/specs'))))
+const company: Record<string, string> = readCompany(fileURLToPath(new URL('company', import.meta.resolve('@pavedroads/company-specs'))))
 
 const written = readPages(join(import.meta.dirname, '../docs'))
 const examples = written.flatMap(({ file, body }) => examplesOf(file, body))

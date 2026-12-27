@@ -16,7 +16,7 @@
 - title: The page for a yes
   file: page-for-a-yes.webp
   taken: 2026-12-25 23:58
-  shows: "The page Put refunds v1.2.2 live. It waits: Leila asked for it, and Sofia and Yuki are asked. The version goes from 1.1.0 to 1.2.2. One line of the app changes: the type of refund-asked goes from topic 1.2.0 to topic 1.3.0. Pave says that it costs as much as before, and the page says: We did not check it. Five things were looked at and are fine: how it was built, its 40 parts, its 5 changes, its time in staging, and Porthos, our scanner. Below stand the image, the run record R-1303, the pull request and the commit. Then it says: You are asked. Your passkey signs the lines above, and nothing else. There is a green button, Say yes, and below it Say no."
+  shows: "The page Put refunds v1.2.2 live. It waits: Leila asked for it, and Sofia and Yuki are asked. The version goes from 1.1.0 to 1.2.2. One line of the app changes: the type of refund-asked goes from topic 1.2.0 to topic 1.3.0. Pave says that it costs as much as before, and the page says: We did not check it. Five things were looked at and are fine: how it was built, its 40 parts, its 5 changes, its time in staging, and what our scanner said. Below stand the image, the run record R-1303, the pull request and the commit. Then it says: You are asked. Your passkey signs the lines above, and nothing else. There is a green button, Say yes, and below it Say no."
   says: Sofia Marques is asked to put a new version of `refunds` live. Leila, Sofia and Yuki are invented. Leila took the ask back a minute later, so nobody had to answer.
 - title: A bad release goes back by itself
   file: record-of-a-release-that-went-back.webp

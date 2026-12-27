@@ -1,7 +1,7 @@
 // A page for each signed statement: who says it, what stands in it, how long it counts, and who asks for it.
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { words } from '@pavedroads/specs'
+import { words } from '@pavedroads/company-specs'
 import { specs, tablesOf } from './contracts.ts'
 import type { Page } from './pages.ts'
 
@@ -20,7 +20,7 @@ const shared = '[our shared build](https://github.com/pavedroads/platform-workfl
 const statements: Record<string, Statement> = {
   'build-record': {
     title: 'The build record', says: 'Who built this image, from which code, and when.', needs: ['create'],
-    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Porthos, our scanner, before it looks. The page for the yes. Each cluster at every start'],
+    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Our scanner, before it looks. The approval page. Each cluster at every start'],
     more: [
       '## What stands in it', '', 'The form is not ours. It is [SLSA provenance](https://slsa.dev/spec/v1.1/provenance), and GitHub writes it. We read four things:', '',
       '| We read | It has to be |', '|---|---|', '| the image | exactly this one, by its digest |', '| the repository | [the one of this app](../../../look-up/repositories.md#how-they-are-called) |', '| the branch | `main`, for staging and production |', '| the workflow that signed | our shared build, in a version that stands on [the list](https://github.com/pavedroads/security-guardrails/blob/main/build-versions.yaml) |', '',
@@ -33,7 +33,7 @@ const statements: Record<string, Statement> = {
   },
   'parts-list': {
     title: 'The parts list', says: 'Every package that is inside this image.', needs: ['create'],
-    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Porthos, our scanner, when it looks for flaws'],
+    facts: [shared, 'at GitHub, with the repository that the code comes from', 'for good', 'Our scanner, when it looks for flaws'],
     more: ['## What it is for', '', 'On the day when a package turns out to be bad, somebody asks: where do we have it? The lists answer in a minute, for every image that we ever built.', '', 'The form is not ours. It is [SPDX 2.3](https://spdx.github.io/spdx-spec/v2.3/), written by the program Syft.', '']
   },
   copy: {
@@ -45,8 +45,8 @@ const statements: Record<string, Statement> = {
       'It says which checks were made, and then the statement itself, in base64. We ran it on 25 December 2026, on a computer that had never signed in anywhere.', '']
   },
   ready: {
-    title: 'Ready', says: 'Porthos, our scanner, looked at this image, and nothing stops a release.', needs: ['porthos'],
-    facts: ['the workflow [`look.yml` in security-scanning](https://github.com/pavedroads/security-scanning/blob/main/.github/workflows/look.yml). When Porthos does not answer, two named people, one of them from Security', 'at GitHub, with the repository security-scanning', '48 hours, because new flaws become known every day', 'Pave when you ask for production, and the page when somebody says yes. Never a cluster when it starts a program: what runs keeps running'],
+    title: 'Ready', says: 'Our scanner looked at this image, and nothing stops a release.', needs: ['scanner'],
+    facts: ['the workflow [`look.yml` in security-scanning](https://github.com/pavedroads/security-scanning/blob/main/.github/workflows/look.yml). When the scanner does not answer, two named people, one of them from Security', 'at GitHub, with the repository security-scanning', '48 hours, because new flaws become known every day', 'Pave when you ask for production, and the page when somebody says yes. Never a cluster when it starts a program: what runs keeps running'],
     parts: [['What stands in it', '']], examples: [['Example', 'ready'], ['Example: with an exception', 'ready-with-an-exception'], ['Example: nobody looked, and two people stood in', 'ready-nobody-looked']],
     more: ['It never lists an open flaw. Anybody can read it, and the wrong people would read it first.', '', 'You read that it is missing or too old? [What to do now](../../../no/nobody-looked-at-it.md).', '']
   },

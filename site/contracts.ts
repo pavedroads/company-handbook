@@ -2,8 +2,8 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { kindOfPlace, readCompany, words } from '@pavedroads/specs'
-import { appOf } from '@pavedroads/specs/words'
+import { kindOfPlace, readCompany, words } from '@pavedroads/company-specs'
+import { appOf } from '@pavedroads/company-specs/words'
 import { parse } from 'yaml'
 import { plain, type Page } from './pages.ts'
 
@@ -13,7 +13,7 @@ type At = { schema: Schema, file: string, whole: Schema }
 type Table = { title: string, about?: string, rows: string[], notes: string[] }
 
 /** Where the package of company-specs lies. */
-export const specs = dirname(fileURLToPath(import.meta.resolve('@pavedroads/specs')))
+export const specs = dirname(fileURLToPath(import.meta.resolve('@pavedroads/company-specs')))
 const folder = join(specs, 'contracts')
 const read = (file: string): Schema => JSON.parse(readFileSync(file, 'utf8'))
 
@@ -29,9 +29,9 @@ const titles: Record<string, [string, string]> = {
   'agent-card': ['The card of an agent', 'Who answers for an agent, what it may do and when it ends.'],
   'run-record': ['The run record', 'Who asked, who agreed, and what came out.'],
   'pave-api': ["Pave's API", 'What a workflow asks Pave for.'],
-  'org-lists': ['The lists in company-org', 'Accounts, guests, repositories, who is on call, and the strong accounts.'],
-  'guardrails-lists': ['The lists in security-guardrails', 'Blocked images, and the versions of the shared build that count.'],
-  'archetypes-lists': ['The list in platform-archetypes', 'Which version of each type belongs together.'],
+  'company-org-lists': ['The lists in company-org', 'Accounts, guests, repositories, who is on call, and the strong accounts.'],
+  'security-guardrails-lists': ['The lists in security-guardrails', 'Blocked images, and the versions of the shared build that count.'],
+  'platform-archetypes-lists': ['The list in platform-archetypes', 'Which version of each type belongs together.'],
   common: ['Small forms that others share', 'Names, days, times and numbers.'],
   evidence: ['Signed statements', 'What the signatures say. Each one has a page of its own.'],
   release: ['A release in the cluster', 'How the programs of Pave hand a release to each other.']
@@ -140,7 +140,7 @@ function examples(contract: string): [string, string][] {
   for (const [file, text] of Object.entries(readCompany(join(specs, 'company')))) {
     const kind = kindOfPlace(file)?.kind
     if (!kind || found.has(kind)) continue
-    const home = (words.kinds as Record<string, string>)[kind] ?? (file.startsWith('company-org/') ? 'org-lists' : file.startsWith('security-guardrails/') ? 'guardrails-lists' : 'archetypes-lists')
+    const home = (words.kinds as Record<string, string>)[kind] ?? (file.startsWith('company-org/') ? 'company-org-lists' : file.startsWith('security-guardrails/') ? 'security-guardrails-lists' : 'platform-archetypes-lists')
     if (home === contract) found.set(kind, [file, text])
   }
   return [...found.values()]

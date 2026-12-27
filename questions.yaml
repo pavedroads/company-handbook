@@ -366,7 +366,7 @@ questions:
     page: understand/when-something-is-down.md
     test: Each part that can stop everybody has a goal, somebody on call, and a day on which its way back was tried.
     passed: no
-    built: The machine for approvals stands apart from the clusters and looks at them from outside. When we stopped Pave on purpose, an issue named the two who are on call after 1 minute and 40 seconds. Meanwhile a release went on by itself, and the customers of that app lost no call. We stopped seven more parts that day, one after the other. Without one of the two machines of production nobody could finish a payment for ten minutes, and that is not mended yet. Three clusters came back from nothing once. The copies of four databases, Pave's own and the one of the sign-in among them, were brought back beside the first in under a minute each.
+    built: The approval machine stands apart from the clusters and looks at them from outside. When we stopped Pave on purpose, an issue named the two who are on call after 1 minute and 40 seconds. Meanwhile a release went on by itself, and the customers of that app lost no call. We stopped seven more parts that day, one after the other. Without one of the two machines of production nobody could finish a payment for ten minutes, and that is not mended yet. Three clusters came back from nothing once. The copies of four databases, Pave's own and the one of the sign-in among them, were brought back beside the first in under a minute each.
 
   E10:
     question: Can a team bring out an urgent fix while the platform is down, with the important checks still on?
@@ -406,12 +406,12 @@ questions:
 
   F3:
     question: Which images may go live, and what do you know about exactly this one?
-    answer: Porthos, our scanner, opens each image and signs "ready" for exactly that one. A serious flaw that has had a fix for more than 14 days gets a no.
+    answer: Our scanner opens each image and signs "ready" for exactly that one. A serious flaw that has had a fix for more than 14 days gets a no.
     page: rules/sec-04.md
     test: "the limit of SEC-04: the day a fix came, day 14 and day 15"
     in: security-scanning/say/test/ready.test.ts
     seen: On GitHub a clean image got its "ready", and one with old flaws did not.
-    needs: [porthos]
+    needs: [scanner]
     passed: 2026-12-25
 
   F4:
@@ -420,7 +420,7 @@ questions:
     page: rules/sec-08.md
     test: Somebody takes an old release, and finds its record, the version of each rule on that day, and the answer.
     passed: no
-    built: What Porthos, our scanner, signs names the version of each rule. The record of the first release names the commit, the image, who asked and who agreed, and no rule yet.
+    built: What our scanner signs names the version of each rule. The record of the first release names the commit, the image, who asked and who agreed, and no rule yet.
 
   F5:
     question: Who notices when a program that was let in begins to behave oddly, and who is called?
@@ -451,7 +451,7 @@ questions:
 
   F8:
     question: When a rule changes, how do you know that it holds everywhere, and what now breaks it?
-    answer: A rule stands in one file, and Porthos and the page for approvals read their limits from it. We can't list yet what would break a new one.
+    answer: A rule stands in one file, and our scanner and the approval page read their limits from it. We can't list yet what would break a new one.
     page: rules/index.md
     test: One limit changes in its file. Every check uses it from the same day on, and a list names the apps that break it.
     passed: no
@@ -469,7 +469,7 @@ questions:
 
   F10:
     question: A serious flaw becomes known tonight. How long until no program of yours has it any more?
-    answer: Porthos, our scanner, opens the images of our apps once a day, so we would find it by the next morning. We have never replaced an app because of a flaw.
+    answer: Our scanner opens the images of our apps once a day, so we would find it by the next morning. We have never replaced an app because of a flaw.
     page: rules/sec-04.md
     test: A flaw gets known. Every app with it is named, gets a new version, and the finding closes.
     passed: no

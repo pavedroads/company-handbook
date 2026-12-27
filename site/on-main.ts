@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { promisify } from 'node:util'
-import { unpack } from '@pavedroads/specs'
+import { unpack } from '@pavedroads/company-specs'
 
 export type Files = Record<string, string>
 const kept = join(import.meta.dirname, '../.from')

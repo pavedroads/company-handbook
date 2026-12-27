@@ -13,8 +13,8 @@ import { dirname, join } from 'node:path'
 import { createInterface } from 'node:readline'
 import { test, type TestContext } from 'node:test'
 import { fileURLToPath } from 'node:url'
-import { readCompany } from '@pavedroads/specs'
-import { appRepository } from '@pavedroads/specs/words'
+import { readCompany } from '@pavedroads/company-specs'
+import { appRepository } from '@pavedroads/company-specs/words'
 import { folderOf } from '../site/on-main.ts'
 import { readPages } from '../site/pages.ts'
 import { examplesOf } from './examples.ts'
@@ -26,7 +26,7 @@ test('Owen breaks the practice app, and every step of the first morning works wi
   const [archetypes, pave] = await Promise.all([folderOf('platform-archetypes'), folderOf('platform-cli')])
   const [{ make }, { compared }, { readApp }] = await Promise.all([`${archetypes}/start/make.js`, `${pave}/command/do/check.ts`, `${pave}/command/app-file.ts`].map(file => import(file)))
   const { folder, app, sh } = appOf(t, make({ name: 'practice-owen', owner: 'checkout', purpose: 'To learn how things work here', tier: 'low', data: 'internal', type: 'api', language: 'node' }))
-  const company = readCompany(fileURLToPath(new URL('company', import.meta.resolve('@pavedroads/specs'))))
+  const company = readCompany(fileURLToPath(new URL('company', import.meta.resolve('@pavedroads/company-specs'))))
   company['company-org/repositories.yaml'] += `${repository}: checkout\n`
   const change = (file: string, how: (text: string) => string) => writeFileSync(join(app, file), how(readFileSync(join(app, file), 'utf8')))
   const swap = (text: string, before: string, now: string) => { assert.equal(text.split(before).length, 2, `"${before}" stands there once`); return text.replace(before, () => now) }

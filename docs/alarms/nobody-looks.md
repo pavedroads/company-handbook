@@ -14,7 +14,7 @@ All our alarms come from one machine. It leaves a sign on GitHub every ten minut
 
 ## Do this first
 
-1. Open the page for a yes. It opens? Then only the look stands still.
+1. Open the [approval page](http://approve.pavedroads.localhost:7080). It opens? Then only the look stands still.
 2. It does not open? Then the machine is off. The clusters may stand on the same computer: does [the portal](http://portal.pavedroads.localhost:7080) open?
 3. Call Platform, at any hour. On the approval machine, `systemctl list-timers pave-outside.timer` says when it looked last, and `journalctl -u pave-outside` says why it stopped.
 

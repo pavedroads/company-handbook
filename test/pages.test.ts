@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, test } from 'node:test'
-import { pageOf, words } from '@pavedroads/specs'
+import { pageOf, words } from '@pavedroads/company-specs'
 import { parse, stringify } from 'yaml'
 import { drawings } from '../drawings/all.ts'
 import { onTop, withNote, withOurLinks } from '../site/make.ts'
@@ -101,7 +101,7 @@ describe('What a contract says is not written again', () => {
   test('a word between < and > can be read, and is no tag that a browser swallows', () => {
     const ours = ['a', 'br', 'details', 'img', 'li', 'p', 'summary', 'time', 'ul'], text = (body: string) => body.replace(/^([ \t]*)```[^]*?^\1```$/gm, '').replace(/`[^`\n]*`/g, '')
     assert.deepEqual(fromContracts.flatMap(({ file, body }) => [...text(body).matchAll(/<\/?([a-z][\w-]*)[^>\n]*>/gi)].filter(([, tag]) => !ours.includes(tag!)).map(([tag]) => `${file}: ${tag}`)), [])
-    assert.match(page('schemas/org-lists/v1/index.md').body, /product-&lt;type>-&lt;app>/)
+    assert.match(page('schemas/company-org-lists/v1/index.md').body, /product-&lt;type>-&lt;app>/)
   })
   test('each block of a contract has a name', () => {
     for (const { file, body } of fromContracts) assert.doesNotMatch(body, /^#+ `?,|undefined/m, file)

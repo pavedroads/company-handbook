@@ -21,7 +21,7 @@ An exception lets one app wait with one rule, for 30 days at most. It is for the
 3. Pave asks you three things: why it has to wait, what protects us until then, and the last day. Do not write the public number of a flaw into the reason. Strangers can read it.
 4. One person from Security says yes or no, with a reason.
 
-Then the app can go live again, with a reader and an approver, as always. The exception stands on the page for the yes, on the app's page and in `pave why`.
+Then the app can go live again, with a reader and an approver, as always. The exception stands on the approval page, on the app's page and in `pave why`.
 
 ## It ends by itself
 
