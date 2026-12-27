@@ -40,8 +40,8 @@ blocks:
   what: A block for one image, so that it starts in no cluster any more
   runs: 2026-12-25
   seen: A practice image was blocked. The copy that ran went on. When it had to start again, Kubernetes refused it and named the rule
-porthos:
-  what: Porthos, our scanner, which looks for flaws in our images
+scanner:
+  what: Our scanner, which looks for flaws in our images
   runs: 2026-12-26
   seen: It began its daily round by itself at 05:00, and was through after 47 minutes. It opened 97 images, 40 of ours and 57 that others made, such as Keycloak and Cilium. What it finds goes into a private list
 command:
@@ -158,7 +158,7 @@ people:
 leaving:
   what: No line in a team's file any more, so no way in anywhere
   runs: 2026-12-25
-  seen: The line of an invented person was taken out. The page for a yes said no after 10 seconds, and Pave and the portal after 13. The last pass that they still held ended 3 minutes and 58 seconds after the merge. An account on GitHub was not part of it, because the person has none
+  seen: The line of an invented person was taken out. The approval page said no after 10 seconds, and Pave and the portal after 13. The last pass that they still held ended 3 minutes and 58 seconds after the merge. An account on GitHub was not part of it, because the person has none
 partners:
   what: Asking for a partner or an exception with `pave`
   runs: no

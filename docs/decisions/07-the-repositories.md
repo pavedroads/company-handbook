@@ -10,7 +10,7 @@ needs: []
 
 ## What we do
 
-All code, all lists and all decisions are public, under the MIT licence. One repository is private: the list of flaws that Porthos, our scanner, has found. Twenty-four repositories in all, and one more for each app that is there for practice.
+All code, all lists and all decisions are public, under the MIT licence. One repository is private: the list of flaws that our scanner has found. Twenty-four repositories in all, and one more for each app that is there for practice.
 
 ## Why
 
@@ -36,4 +36,4 @@ The owner of this organisation.
 
 ## When we look again
 
-When Porthos has run for three months. Then we know whether the private repository is worth its work.
+When the scanner has run for three months. Then we know whether the private repository is worth its work.

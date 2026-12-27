@@ -19,7 +19,7 @@ test('the doors of the front page stand in the drawing, each with its question',
 test('the drawing names every repository that the build reads', () => {
   const words = [...read('docs/drawings/pages.drawio').matchAll(/ (?:value|label)="([^"]*)"/g)].flatMap(([, text]) => text!.replace(/&lt;.*?&gt;/g, ' ').split(/\s+/))
   const code = globSync('site/*.ts', { cwd: root }).map(read).join('\n')
-  // A package of ours is a repository too: @pavedroads/specs lies in company-specs.
+  // company-specs comes as a package, @pavedroads/company-specs, so no call in the code names it.
   const reads = new Set(['company-specs', ...[...code.matchAll(/(?:onMain|folderOf)\('([a-z-]+)'\)/g)].map(([, name]) => name!)])
   assert.ok(reads.size > 4, 'the build reads other repositories in another way now, so this test sees too few')
   // platform-workflows gives no page, only the program that looks for private things.

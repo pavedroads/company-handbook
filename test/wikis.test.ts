@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { after, describe, test } from 'node:test'
-import { robots } from '@pavedroads/specs/words'
+import { robots } from '@pavedroads/company-specs/words'
 import { parse } from 'yaml'
 import type { Page } from '../site/pages.ts'
 import { serve } from '../site/serve.ts'
@@ -178,7 +178,7 @@ test('the job that reads the wikis may change nothing and gets no secret, and an
   assert.equal(jobs.build!.steps.find(({ uses }) => uses?.startsWith('actions/checkout@'))!.with!['persist-credentials'], false)
   assert.deepEqual(Object.keys(jobs).filter(name => jobs[name]!.permissions.pages === 'write'), ['publish'])
   assert.ok(jobs.publish!.steps.every(({ uses }) => uses?.startsWith('actions/deploy-pages@')), 'and that one runs nothing of ours')
-  assert.equal(jobs.build!.if, `github.event_name != 'repository_dispatch' || github.event.sender.id == ${robots.pave}`, 'a call counts from Pave only, by the number that all our programs know it by')
+  assert.equal(jobs.build!.if, `github.event_name != 'repository_dispatch' || github.event.sender.id == ${robots.platform}`, 'a call counts from Pave only, by the number that all our programs know it by')
 })
 
 test("Somebody has Ben's account", { timeout: 180_000 }, () => {

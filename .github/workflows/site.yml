@@ -14,7 +14,7 @@ concurrency: {group: site, cancel-in-progress: false}
 jobs:
   # This job reads what people wrote, so it has no right to change anything.
   build:
-    if: github.event_name != 'repository_dispatch' || github.event.sender.id == 373334347 # the App pave. A name can go to somebody else, its number can't
+    if: github.event_name != 'repository_dispatch' || github.event.sender.id == 373334347 # the App `platform`. A name can go to somebody else, its number can't
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     cache-mode: none

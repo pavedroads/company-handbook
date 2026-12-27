@@ -1,6 +1,6 @@
 // Pages made from the lists of other repositories: every command, exit codes, addresses, repositories, base images.
-import { words } from '@pavedroads/specs'
-import { appOf, appRepository } from '@pavedroads/specs/words'
+import { words } from '@pavedroads/company-specs'
+import { appOf, appRepository } from '@pavedroads/company-specs/words'
 import { parse } from 'yaml'
 import { folderOf, onMain, type Files } from './on-main.ts'
 import { addressOf, plain, type Page } from './pages.ts'
@@ -88,7 +88,7 @@ function addresses(): Page {
     file: 'look-up/addresses.md', kind: 'look-up', title: 'Addresses', says: 'Every address of the demo. They all lead to one computer.', needs: ['portal', 'yes-page', 'create'], madeFrom: { repository: 'company-specs', file: 'words.js' },
     body: ['# Addresses', '', `All pages of the demo stand on one computer, behind one door: ${code(words.address)}. A name that ends with \`.localhost\` always leads to the computer in front of you. So these links work on the machine of the demo only, or while you are connected to it.`, '',
       '## Your apps', '', ...table(['Address', 'What is there'], all.filter(([name]) => name.startsWith('<')).map(row)), 'An app without a page for the public has no address outside. `pave app open` knows where to go.', '',
-      '## Ours', '', ...table(['Address', 'What is there'], all.filter(([name]) => people.has(name)).map(row)), 'The page for a yes is the only one that ever asks for your key.', '',
+      '## Ours', '', ...table(['Address', 'What is there'], all.filter(([name]) => people.has(name)).map(row)), 'The approval page is the only one that ever asks for your key.', '',
       '## Between our own programs', '', 'You never open these. They stand here so that nobody has to guess.', '', ...table(['Address', 'What is there'], all.filter(([name]) => !name.startsWith('<') && !people.has(name)).map(row)),
       '## In your program', '', 'Never write an address into your code. Each component gets what it needs as settings: `PAYMENTS_URL` for an app that it calls, and one for each database, topic and folder that it uses. They differ in each environment, and your code does not.', ''].join('\n')
   }
@@ -104,7 +104,7 @@ const inside: Record<string, [group: 'use' | 'make', what: string]> = {
   'platform-clusters': ['make', 'the three clusters, and how to start them on one computer'],
   'platform-deployments': ['make', 'what runs where, written by Pave and read by the clusters'], 'platform-images': ['make', 'which base images and tools we use, copied and signed'],
   'platform-workflows': ['make', 'the shared build, the check and the release for every repository'],
-  'security-guardrails': ['make', 'the ten rules, partners, exceptions, and the page for a yes'], 'security-scanning': ['make', 'Porthos, our scanner. It looks for flaws in our images'],
+  'security-guardrails': ['make', 'the ten rules, partners, exceptions, and the approval page'], 'security-scanning': ['make', 'our scanner. It looks for flaws in our images'],
   'security-scanning-results': ['make', 'what our scanner finds. The only private one, because an open list of flaws helps the wrong people first']
 }
 
@@ -122,7 +122,7 @@ const called = [
   ]),
   `Only ${code('.github')} has nothing in front, because GitHub asks for it by that name. Which team answers for which repository stands in [company-org](https://github.com/pavedroads/company-org/blob/main/repositories.yaml), and in the tables below.`, '',
   '- **The app keeps its short name.** You type `payments`, and it stands like that in `app.yaml`, in addresses and in run records. The long name is only for what lies on GitHub: links, the folder of a clone, and the images of a build.',
-  '- **What Platform and Security build can have a name of its own.** The name of the repository says what is in it. So Pave, with its command `pave`, lies in `platform-cli`, and Porthos, our scanner, in `security-scanning`.',
+  '- **A repository of Platform or Security says what is in it.** So Pave, with its command `pave`, lies in `platform-cli`, and our scanner in `security-scanning`.',
   '- **The [type](types.md) is the one that the app was made with.** It stays, also when the app gets other parts later, such as a page beside its api. A new name would leave images and texts behind that still say the old one.', ''
 ]
 

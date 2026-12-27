@@ -1,7 +1,7 @@
 // Our other repositories lead people here: a refusal, an alarm, a front page. Each address that they name has to have a page.
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { appOf } from '@pavedroads/specs/words'
+import { appOf } from '@pavedroads/company-specs/words'
 import { parse } from 'yaml'
 import { made } from '../site/made.ts'
 import { onMain } from '../site/on-main.ts'

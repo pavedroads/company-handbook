@@ -1,13 +1,13 @@
 // The page about Pave's API, made from its description in company-specs. The description itself lies beside it, for programs.
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { calls, description, examplesOf, follow, formOf, nameOfForm, type Call } from '@pavedroads/specs/api'
+import { calls, description, examplesOf, follow, formOf, nameOfForm, type Call } from '@pavedroads/company-specs/api'
 import { cell, specs, tablesOfSchema } from './contracts.ts'
 import type { Page } from './pages.ts'
 
 const who: Record<string, string> = {
   everybody: 'everybody, without a pass', person: 'everybody of ours', guest: 'a guest too', team: 'an engineer or an approver of the team', 'on-call': 'whoever is on call', approver: 'an approver', security: 'Security', agent: 'an agent',
-  'pave-approval': 'the approval machine', letterbox: 'a letterbox'
+  approval: 'the approval machine', letterbox: 'a letterbox'
 }
 const place = ({ method, path }: Call) => `${method} ${path}`
 const link = (call: Call) => place(call).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-$/, '')

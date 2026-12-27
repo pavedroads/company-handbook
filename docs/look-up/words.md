@@ -29,6 +29,7 @@ We use one word for one thing. If two words mean the same, a new colleague looks
 | **permit** | the signature behind a yes. Production starts nothing without it | |
 | **build record** | the signature that says who built an image, and from what | provenance, attestation |
 | **parts list** | everything that is inside an image | SBOM |
+| **scanner** | our program that looks for flaws in our images, those that run and those that will. It says which one breaks a rule | |
 | **run record** | who asked, who agreed, what came out. Its number begins with `R-` | audit log |
 | **ready** | it runs, it is healthy and it can be used. "Accepted" is not ready | deployed |
 | **alarm** | something that calls a person | alert |
@@ -41,6 +42,5 @@ We use one word for one thing. If two words mean the same, a new colleague looks
 | Name | What it is |
 |---|---|
 | **Pave** | the program behind the command `pave` and the portal. It asks for you, and waits for you. Its code lies in [platform-cli](https://github.com/pavedroads/platform-cli) |
-| **Porthos** | our scanner. It looks for flaws in our images, those that run and those that will, and says which one breaks a rule |
 | **OpenRiti** | the engine below Pave. It turns descriptions into running programs. Not made by us |
 | **Kubernetes, Flux, Kyverno, Cilium** | parts below the engine. You can work here for years without them |

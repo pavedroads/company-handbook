@@ -12,7 +12,7 @@ needs: [yes-page, rollback, stop]
 
 Somebody else in the team or its buddy team reads each change. Then any approver of the team may put it live, also the one who wrote it or read it. Going back or stopping something takes one person.
 
-Every yes is given on the page of `pave-approval`, with a second factor. "Approve" on GitHub is only a comment.
+Every yes is given on the approval page, with a second factor. "Approve" on GitHub is only a comment.
 
 ## Why
 
