@@ -54,9 +54,6 @@ People write the pages in six repositories: this one, and the wiki of each of ou
 
 ## Not tried yet
 
-- Zensical with pages from six repositories: one search, and a button that opens the right file in the right one.
-- Ten minutes from a change in a wiki to the site.
-- Whether our reader finds every kind of HTML and every link that starts something.
-- Running the examples of a page by themselves.
+- Running the commands of a page by themselves with a real app. With a small program that plays Pave most of them run by themselves, at each change and once a night.
 - The domain. A `.dev` address opens only with a certificate, and GitHub gets one only after the domain points there.
 - The first day with a real person.
