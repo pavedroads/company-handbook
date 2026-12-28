@@ -23,6 +23,10 @@ Production still checks the permit of that version. The platform then leaves thi
 
 Pave writes into Git what runs, and gives your step a run record. If it does not within an hour, tell Platform.
 
+Did somebody stop the app with the key before you went back? Git still says that it is stopped. So it stops again as soon as Pave has written your step into Git too. Let it go on:
+
+    $ pave app resume refunds
+
 ## If a new version has to go out while Pave is down
 
 That is rare. It takes two people together, one from Security and one from Platform, at the console of the approval machine. This is not there yet. Until then a new version waits for Pave.
