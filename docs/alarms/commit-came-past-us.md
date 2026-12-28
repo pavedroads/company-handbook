@@ -12,7 +12,7 @@ needs: [alarms, more-alarms]
 
 **It means:** the files in `company-org` say who may do what, those in `security-guardrails` what nobody may, and those in `platform-deployments` what runs. Every change of them needs a yes on our own page. This one came another way.
 
-**It can't ring yet.** It begins with the first key of a real person at that page, and nobody has one so far. Until then whatever stands on `main` counts, and no issue tells you.
+**It can ring since 28 December 2026.** On that day the owner of this organisation made the first real key for that page. Before that, whatever stood on `main` counted.
 
 ## Do this first, as Security
 
