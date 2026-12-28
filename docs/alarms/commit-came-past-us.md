@@ -10,9 +10,9 @@ needs: [alarms, more-alarms]
 
 **In public it says** only that Security should look at a repository.
 
-**It means:** the files in `company-org` say who may do what, those in `security-guardrails` what nobody may, and those in `platform-deployments` what runs. Every change of them needs a yes on our own page. This one came another way.
+**It means:** the files in `company-org` say who may do what, those in `security-guardrails` what nobody may, and those in `platform-deployments` what runs. Every change of them comes through a pull request, and our check `approval` lets it in. This one came another way.
 
-**It can ring since 28 December 2026.** On that day the owner of this organisation made the first real key for that page. Before that, whatever stood on `main` counted.
+**It can ring since 28 December 2026.** On that day the owner of this organisation made the first real key for the approval page. Before that, whatever stood on `main` counted.
 
 ## Do this first, as Security
 

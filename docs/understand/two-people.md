@@ -47,4 +47,4 @@ An agent reads text, and text can trick it. If a line in a change could talk its
 
 ## While there is one real person
 
-Today one real person owns this organisation. Waiting for a second one would mean that nothing ever moves. So their own yes is enough. The check `approval` is grey then, not green, because it passed with a note: "no second person". That ends for good on the day a second real person joins, and nobody can switch it on again.
+Today one real person owns this organisation. Waiting for a second one would mean that nothing ever moves. So their own yes is enough, and what they wrote alone in our own repositories needs no key for now. A release needs one, also in a rehearsal. The check `approval` is grey then, not green, because it passed with a note: "no second person". That ends for good on the day a second real person joins, and nobody can switch it on again.

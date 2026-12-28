@@ -31,4 +31,4 @@ There is none. What works in its place:
 
 ## While there is one real person
 
-Today one real person owns this organisation, and the fifteen others are invented. So nothing waits for a second real person, and each change carries the note "no second person". That ends for good when the second one joins. The rule itself is played between the invented people, and each such yes says "rehearsal".
+Today one real person owns this organisation, and the fifteen others are invented. So nothing waits for a second real person, and each change carries the note "no second person". What the owner wrote alone in our own repositories needs no key meanwhile, and a release does. That ends for good when the second one joins. The rule itself is played between the invented people, and each such yes says "rehearsal".
