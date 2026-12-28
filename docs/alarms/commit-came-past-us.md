@@ -20,4 +20,4 @@ needs: [alarms, more-alarms]
 2. Open the commit. Who sent it, and when? Ask that person, by voice.
 3. **It was one of us, [in an emergency](https://github.com/pavedroads/company-org/blob/main/docs/an-owner-in-an-emergency.md):** say yes to it on the page, or take it back with a pull request.
 4. **Nobody knows it:** an account is in wrong hands. Put that person out everywhere, take the commit back, and read GitHub's own log for the last day.
-5. See whether the rule on `main` is still there. Without it nobody could have pushed. `company-org/settings` puts it back within the hour, and somebody should know who took it away.
+5. See whether the rule on `main` is still there. While it stands, nobody can push, and a commit comes only through a pull request. Is it gone? `company-org/settings` puts it back within the hour, and somebody should know who took it away.

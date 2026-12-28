@@ -374,7 +374,7 @@ questions:
     page: do/go-back-by-hand.md
     test: Pave is off. A fix goes live through a pull request, with its signature checked and two people behind it.
     passed: no
-    built: With a key made for the test, one touch took all calls back within 2 seconds. Nobody has a real key yet.
+    built: With a key made for the test, one touch took all calls back within 2 seconds. Nobody has a real emergency key yet.
 
   E11:
     question: Can you say for everything that runs who asked for it, when and why?
