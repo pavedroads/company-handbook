@@ -44,4 +44,4 @@ One list is still written by hand: which team reads which app on OpenRiti's own 
 - put something live, change a rule, or open a door to the outside
 - change or delete a run record. That one nobody can do at all
 
-[Two people are enough](../understand/two-people.md) gives the reasons. Today one real person owns this organisation, so their own yes is enough for their changes. The check `approval` then says "no second person".
+[Two people are enough](../understand/two-people.md) gives the reasons. Today one real person owns this organisation, so nobody else has to read their changes. In our own repositories these need no key either, and a release does. The check `approval` says "no second person" each time.

@@ -118,7 +118,7 @@ release:
 approval-page:
   what: A yes from a real person, with a key of their own
   runs: 2026-12-28
-  seen: The owner of this organisation made the first real key for the approval page, and said yes to three changes with it. Each check says that there was no second person, and all three were merged. Every yes to a version for production was a rehearsal so far, by programs with keys of their own
+  seen: The owner of this organisation made the first real key for the approval page, and said yes to three changes with it. Each check says that there was no second person, and all three were merged. Their own work in our own repositories needs no key any more, until a second real person is there. Every yes to a version for production was a rehearsal so far, by programs with keys of their own
   words: [pave approve, pave refuse]
 rollback:
   what: Going back a version with `pave`
@@ -193,7 +193,7 @@ alarms:
 more-alarms:
   what: The other alarms, such as slow calls, copies that stop or a blocked image that still runs
   runs: no
-  so-far: They are written, and tests ring them. Four of them have opened issues. The one for a timed run is still open. The one for many blocked calls rang for nothing, because a store of files asks for one name in several ways, and each no counted. That is mended. The one about the emergency key rang twice while production was off, because nobody could look at the key then, and it closed by itself. The one for a commit that came past us can ring since 28 December 2026, the day of the first real key. It rang once that day, and closed by itself after five minutes. Nobody has seen one of the others open an issue yet
+  so-far: They are written, and tests ring them. Four of them have opened issues. The one for a timed run is still open. The one for many blocked calls rang for nothing, because a store of files asks for one name in several ways, and each no counted. That is mended. The one about the emergency key rang twice while production was off, because nobody could look at the key then, and it closed by itself. The one for a commit that came past us can ring since 28 December 2026, the day of the first real key. It rang once that day for nothing, because GitHub needs some seconds after a merge until it knows which request the commit came from. That is mended, and the merges since then rang nothing. Nobody has seen one of the others open an issue yet
 agent-switch:
   what: Stopping an agent with `pave`, and letting it go on
   runs: 2026-12-25
