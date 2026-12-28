@@ -90,7 +90,7 @@ $ git push -u origin say-hello
 
 Open the link that `git push` prints, and make the pull request. After a few minutes you see green checks, and a link to a test copy with your change in it. Put `/hello/` and your name behind its address.
 
-For a real app a colleague would read it now. For a practice app the check `approval` passes by itself, and says so.
+For a real app a colleague would read it now. For a practice app the check `approval` passes by itself. It is grey then, not green, and says why.
 
 ## Merge it, and follow it
 

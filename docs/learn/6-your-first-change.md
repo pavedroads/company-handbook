@@ -34,7 +34,7 @@ Small is good: a change that somebody can read in ten minutes gets read today. I
 
 A colleague reads it, on a test copy with its own address. They write what they do not understand. That is no mark for you: the next reader would have asked the same.
 
-When they say yes and every check is green, you merge it yourself.
+When they say yes and every check is green, you merge it yourself. A grey `approval` counts as well: it passed with a note, such as "rehearsal" or "no second person".
 
 ## 16:00 Ask for production
 

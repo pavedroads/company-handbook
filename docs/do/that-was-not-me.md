@@ -25,7 +25,7 @@ Pave tells you when something went live that you wrote, read or put live. If you
 
 ## What happens now
 
-- What waited is refused. If that release is running, every call goes back to the version before.
+- What waited is refused. If that release is running, every call goes back to the version before. Nobody has tried that yet with a version that is live.
 - You are signed out everywhere.
 - Every yes of yours that was not used yet is asked again.
 - The image is blocked until Security has read it.
