@@ -13,6 +13,6 @@ needs: [pave]
 **What to do now**
 
 - Look at the list: `pave app list` shows every app, and who owns it.
-- Was it ended? `pave why` with its name says what became of it. An app keeps its name for good, so it was never renamed.
+- Did the app end? Its line in [our list of repositories](https://github.com/pavedroads/company-org/blob/main/repositories.yaml) says on which day. An app keeps its name for good, so it was never renamed.
 - A number begins with `R-`, `P-`, `E-` or `INC-`. Did you leave that out?
 - Did a colleague make it a minute ago? Then `pave app status` says what it still waits for.
