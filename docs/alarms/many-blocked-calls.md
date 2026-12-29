@@ -19,7 +19,7 @@ needs: [alarms, more-alarms]
     $ pave app logs payouts --env production
     ```
 
-2. **It calls an app that ended a release, or went back, within the last hour. Or that app is paused or stopped:** nobody tries closed doors. The network still uses the addresses of copies that are gone. Go back with neither app. It ends within an hour, or when the paused app runs again.
+2. **It calls an app that is paused or stopped:** nobody tries closed doors. The network still uses the addresses of copies that are gone. Go back with neither app. It ends when that app runs again.
 3. **One name, again and again:** a line is missing, or a setting is wrong. Was there a release today? [Go back a version](../do/go-back-a-version.md), and mend it in the morning.
 4. **Many names, or addresses that nobody knows:** somebody may be inside. Do not restart the app, because that would wipe the traces. Call Security. They pause it.
 

@@ -428,7 +428,7 @@ questions:
     page: alarms/many-blocked-calls.md
     test: A practice app knocks on many closed doors. An alarm names it, and calls its team and Security.
     passed: no
-    built: The doors were tried and hold. What to do when an app knocks on many of them is written down. At first the alarm could not ring. Three programs knocked on about 200 closed doors in a minute, and nobody was called. Now it can. Its first ring was for nothing, and that is mended. Nobody has tried it yet with an app that really knocks.
+    built: The doors were tried and hold. What to do when an app knocks on many of them is written down. At first the alarm could not ring. Three programs knocked on about 200 closed doors in a minute, and nobody was called. Now it can. It has rung only for nothing so far, for three reasons, and all three are mended. Nobody has tried it yet with an app that really knocks.
 
   F6:
     question: Who may let a rule wait, for what exactly, and does it end by itself?
